@@ -162,6 +162,8 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.2; letter-spacing: -.01em
   transition: transform .15s ease, background .15s ease;
 }
 .button:hover { background: #ffffff; color: #0b3f3a; transform: translateY(-1px); }
+.button.secondary { background: transparent; color: var(--hero-ink); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.45); }
+.button.secondary:hover { background: rgba(255,255,255,.1); color: #ffffff; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; align-items: center; }
 .hero-actions .meta { font-family: var(--sans); font-size: .9rem; color: var(--hero-muted); }
 

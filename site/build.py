@@ -15,10 +15,13 @@ Only the Python standard library is needed.
 import datetime
 import html
 import json
+import os
 import pathlib
 import re
 import shutil
+import subprocess
 import sys
+import tempfile
 import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -28,6 +31,7 @@ ASSETS = ROOT / "site" / "assets"
 OUT = ROOT / "docs"
 
 WARNINGS = []
+PDF = None  # file name of the PDF version in docs/, if it could be built
 
 
 def warn(msg):
@@ -332,7 +336,7 @@ document.addEventListener("DOMContentLoaded", function () {{
 def topbar(site):
     return f"""<header class="topbar"><div class="wrap-wide">
   <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">{esc(site["short_title"])}</a>
-  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="{esc(site["editor_url"])}">{esc(site["editor"])}</a></nav>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a>{f'<a href="{PDF}">PDF</a>' if PDF else ""}<a href="{esc(site["editor_url"])}">{esc(site["editor"])}</a></nav>
 </div></header>
 """
 
@@ -341,8 +345,10 @@ def footer(site, updated):
     repo = ""
     if site.get("repo_url"):
         repo = f' · <a href="{esc(site["repo_url"])}">Source</a>'
+    pdf = f'<p>The commentaries are also available as a <a href="{PDF}">PDF</a>.</p>' if PDF else ""
     return f"""<footer><div class="wrap-wide">
   <p>{md_inline(site["footer_credit"])}</p>
+  {pdf}
   <p>{md_inline(site["footer_summaries"])}</p>
   <p>Last updated {updated}{repo}</p>
 </div></footer>
@@ -428,6 +434,7 @@ def render_index(doc, content, pages, updated):
   <p class="lede">{md_inline(site["lede"])}</p>
   <div class="hero-actions">
     <a class="button" href="#commentaries">Read the commentaries <span aria-hidden="true">&darr;</span></a>
+    {f'<a class="button secondary" href="{PDF}" download>Download the PDF</a>' if PDF else ""}
     <span class="meta">Collected by <a href="{esc(site["editor_url"])}" style="color:inherit">{esc(doc["author"] or site["editor"])}</a> · {len(pages)} commentaries</span>
   </div>
 </div></section>
@@ -544,6 +551,36 @@ def render_page(doc, content, pages, k, updated):
     (OUT / f'{p["slug"]}.html').write_text(body, encoding="utf-8")
 
 
+def build_pdf():
+    """Compile the LaTeX file into docs/.  Falls back to a PDF kept next to the .tex file."""
+    name = TEX.stem + ".pdf"
+    if shutil.which("pdflatex"):
+        env = dict(os.environ, FORCE_SOURCE_DATE="1")
+        try:  # date the PDF by the last commit of the .tex file, so rebuilding does not change it
+            env["SOURCE_DATE_EPOCH"] = subprocess.run(["git", "log", "-1", "--format=%ct", "--", TEX.name], cwd=ROOT,
+                                                      capture_output=True, text=True).stdout.strip() or str(int(TEX.stat().st_mtime))
+        except OSError:
+            env["SOURCE_DATE_EPOCH"] = str(int(TEX.stat().st_mtime))
+        with tempfile.TemporaryDirectory() as tmp:
+            ok = True
+            for _ in range(2):  # twice, for the table of contents
+                r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "-output-directory", tmp,
+                                    "-jobname", TEX.stem, r"\pdftrailerid{}\input{%s}" % TEX.name],
+                                   cwd=ROOT, env=env, capture_output=True, text=True)
+                if r.returncode != 0:
+                    ok = False
+                    warn("pdflatex failed; see the log:\n" + "\n".join(l for l in r.stdout.splitlines() if l.startswith("!"))[:2000])
+                    break
+            if ok:
+                shutil.copy(pathlib.Path(tmp) / name, OUT / name)
+                return name
+    if (ROOT / name).exists():
+        shutil.copy(ROOT / name, OUT / name)
+        return name
+    warn("no PDF version: install pdflatex, or put %s next to the .tex file" % name)
+    return None
+
+
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <rect width="64" height="64" rx="14" fill="#23397e"/>
 <g fill="#ffffff"><circle cx="20" cy="42" r="6"/><circle cx="44" cy="42" r="6"/></g>
@@ -555,7 +592,7 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 def main():
     """Options: --out DIR (default docs/); --cdn loads KaTeX and the fonts from public CDNs
     instead of the self-hosted copies (for previews where only the pages are uploaded)."""
-    global OUT, ASSET_LINKS
+    global OUT, ASSET_LINKS, PDF
     args = sys.argv[1:]
     if "--out" in args:
         OUT = pathlib.Path(args[args.index("--out") + 1]).resolve()
@@ -576,6 +613,7 @@ def main():
         shutil.copytree(ASSETS, OUT / "assets")
     (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    PDF = build_pdf()
     updated = datetime.date.today().strftime("%-d %B %Y")
     render_index(doc, content, pages, updated)
     for k in range(len(pages)):

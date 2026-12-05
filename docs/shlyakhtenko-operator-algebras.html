@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dimitri Shlyakhtenko · Operator algebras · AI-generated proofs commentary</title>
+<meta name="description" content="Dimitri Shlyakhtenko on Operator algebras. There is a separable unital C*-algebra that has normalized 2-quasitraces, none of which is a trace.">
+<meta property="og:title" content="Dimitri Shlyakhtenko · Operator algebras · AI-generated proofs commentary">
+<meta property="og:description" content="Dimitri Shlyakhtenko on Operator algebras. There is a separable unital C*-algebra that has normalized 2-quasitraces, none of which is a trace.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 08 of 10</p>
+  <h1>Operator algebras</h1>
+  <p class="byline"><a href="https://www.math.ucla.edu/~shlyakht/">Dimitri Shlyakhtenko</a> <span class="affil">· UCLA</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about entries #294, 287, 296 in OpenAI’s catalogue.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proofs</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf">A counterexample to Kaplansky’s quasitrace conjecture and failure of tensor-product stable finiteness</a> <span class="ln">(OpenAI catalogue family 294)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/294.md">Lean formalization (scope page for family 294)</a></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf">An isomorphism of the free group factors</a> <span class="ln">(family 287)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/287.md">Lean formalization (scope page for family 287)</a></span></li>
+<li><span class="kind">Reasoning</span><span><a href="https://github.com/openai/math/blob/main/reasoning_traces/free-group-factor-isomorphism.pdf">Abridged reasoning summary for family 287</a> <span class="ln">(released by OpenAI)</span></span></li>
+<li><span class="kind">Human write-up</span><span><a href="https://arxiv.org/abs/2610.19590">D. Shlyakhtenko, On the isomorphism of semicircular algebras (arXiv:2610.19590)</a> <span class="ln">(a self-contained proof based on the family 287 manuscript)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Relative-generation-and-the-generator-problem-for-finite-factors-September-23-2026/paper.pdf">Relative generation and the generator problem for finite factors</a> <span class="ln">(family 296)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/296.md">Lean formalization (scope page for family 296)</a></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>There have been several very important results in the OpenAI “dump” related to operator algebras (von Neumann algebras / \(C^*\)-algebras). The ones I know most about are:</p>
+<p>#294: “A counterexample to Kaplansky’s quasi trace conjecture”</p>
+<p>#287: “An isomorphism of free group factors”</p>
+<p>#296: “Single generation of von Neumann algebras”</p>
+<p>(There are several more that are at least as spectacular).</p>
+<p>In all 3 cases this resolved long-standing conjectures and questions. Especially for #287, there have been several people actively working on trying to solve it, although everybody’s thought was that the factors should be non-isomorphic, and various tools were set up to try to do that. Interestingly, these very same tools turned out useful for the opposite purpose and remain useful for further developments (the power of math!)</p>
+<p>In all cases there have been talks by mathematicians about these papers: Mikael Rørdam (#294), Sorin Popa (#296), and me (#287). It is very helpful that there is currently a trimester program on operator algebras at IHP; Sorin and Mikael were there (I think for the entire time) and I visited for about 10 days. We are by now sure that the results are correct.</p>
+<p>Let me say more about #287 and #296, which I know the most about. In both cases there are now human proofs available which are considerably more conceptual than the OpenAI approach. In the human proof, there is a more adaptable “main trick lemma” (which turns out to be a modification of past work, but which we did not think about to use in the way OpenAI found). If one proves this more general “main trick”, you get, for example, a unified treatment of #287 and #296; new results on free complementation of abelian subalgebras, and a whole bunch of \(C^*\)-algebra results that OpenAI did not look at. None of this diminishes OpenAI’s breakthroughs; the approach they took was to prove the results they wanted to prove, and not to create more reusable tools. This is fine, and I think this is where humans get to contribute a lot, at this point at least. So for me at least, the mood is rather upbeat!</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>A counterexample to Kaplansky’s quasitrace conjecture</h3>
+  <p class="headline">There is a separable unital C*-algebra that has normalized 2-quasitraces, none of which is a trace.</p>
+  <div class="statement"><p>There exist a separable unital complex \(C^*\)-algebra \(A\) that admits a normalized 2-quasitrace, and positive contractions \(a,b\in A\), such that every normalized 2-quasitrace \(\tau\) on \(A\) satisfies
+\[\tau(a+b)-\tau(a)-\tau(b)\ \ge\ \tfrac{1}{144}.\]
+Hence no normalized 2-quasitrace on \(A\) is additive, and \(A\) has no tracial state. Consequences: there are two unital simple stably finite \(C^*\)-algebras whose minimal tensor product is properly infinite, one of them \(C_r^*(\mathbb F_2)\); there is a separable unital stably finite \(C^*\)-algebra with no tracial state; and, through known equivalences, there is a type \(\mathrm{II}_1\) AW\(^*\)-factor that is not a von Neumann algebra.</p></div>
+  <div class="context"><p>Kaplansky introduced AW\(^*\)-algebras in 1951 and asked whether every AW\(^*\)-factor of type \(\mathrm{II}_1\) is a von Neumann algebra; by work of Blackadar and Handelman this is equivalent to asking whether every 2-quasitrace on a unital \(C^*\)-algebra is a trace. Haagerup proved that this holds for exact \(C^*\)-algebras (first draft 1991, published 2014), so any counterexample must be nonexact. Milhøj and Rørdam showed the problem equivalent to whether minimal tensor products of unital simple stably finite \(C^*\)-algebras stay stably finite.</p></div>
+</article>
+<article class="result">
+  <h3>The free group factors are isomorphic</h3>
+  <p class="headline">The free group factors \(L(\mathbb F_2)\) and \(L(\mathbb F_3)\) are isomorphic, so all interpolated free group factors are isomorphic.</p>
+  <div class="statement"><p>For every integer \(n\ge 3\) there is a unital normal trace-preserving \(*\)-isomorphism \(L(\mathbb F_n)\cong L(\mathbb F_{n+1})\), and there is such an isomorphism
+\[L(\mathbb F_2)\cong L(\mathbb F_3).\]
+Combined with the Dykema–Rădulescu dichotomy, this gives \(L(\mathbb F_r)\cong L(\mathbb F_s)\) for all \(1&lt;r,s\le\infty\) (interpolated free group factors, including \(L(\mathbb F_\infty)\)), and the fundamental group of this factor is \(\mathbb R_{&gt;0}\). The manuscript also shows that Voiculescu's free entropy dimensions \(\delta,\delta_0,\delta^*,\delta^\star\) are not invariants of the generated von Neumann algebra: each takes every integer value \(n\ge 2\) on suitable finite self-adjoint generating tuples of \(L(\mathbb F_2)\).</p></div>
+  <div class="context"><p>Murray and von Neumann introduced the group factors \(L(\mathbb F_n)\); whether \(L(\mathbb F_m)\cong L(\mathbb F_n)\) for distinct \(m,n\ge 2\) (a question credited to Kadison) became a central problem on finite factors. Through Voiculescu's free probability, Rădulescu and Dykema constructed interpolated free group factors \(L(\mathbb F_r)\), \(1&lt;r\le\infty\), and showed they are either all isomorphic or pairwise non-isomorphic. Non-isomorphism was widely expected, and free entropy dimension was developed in part to prove it.</p></div>
+</article>
+<article class="result">
+  <h3>Every separable \(\mathrm{II}_1\) factor is singly generated</h3>
+  <p class="headline">Every type \(\mathrm{II}_1\) factor with separable predual is generated by a single operator; this resolves the generator problem for von Neumann algebras with separable predual.</p>
+  <div class="statement"><p>Let \(P\subset M\) be an irreducible inclusion (\(P'\cap M=\mathbb C1\)) of type \(\mathrm{II}_1\) factors, with \(M\) of separable predual. Then
+\[\{u\in\mathcal U(M):\ W^*(P,u)=M\}\]
+is a dense \(G_\delta\) subset of the unitary group \(\mathcal U(M)\) for the trace 2-norm topology. Consequently every type \(\mathrm{II}_1\) factor \(M\) with separable predual is generated by two self-adjoint elements, equivalently \(M=W^*(x)\) for a single \(x\in M\). Combined with Willig's direct-integral reduction to \(\mathrm{II}_1\) factors, this gives single generation of every von Neumann algebra with separable predual.</p></div>
+  <div class="context"><p>The generator problem, from Kadison's 1967 problem list, asks whether every von Neumann algebra with separable predual is generated by one operator. The type I, hyperfinite and properly infinite cases were settled by Pearcy, Suzuki–Saitô and Wogen, and Willig reduced the general case to \(\mathrm{II}_1\) factors. Before this manuscript, single generation of \(\mathrm{II}_1\) factors was known only under extra structure, for example tensor products (Behncke), Cartan subalgebras (Popa) and property \(\Gamma\) (Ge–Popa).</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://indico.math.cnrs.fr/event/14373/">IHP thematic trimester “Operator Algebras: Approximation, Rigidity and Dynamics” (autumn 2026)</a></span></li>
+<li><span><a href="https://indico.math.cnrs.fr/event/14373/contributions/16735/">D. Shlyakhtenko, “OpenAI’s proof of isomorphism of free group factors, and further developments” (IHP, October 22, 2026)</a> <span class="ln">(talk abstract)</span></span></li>
+<li><span><a href="https://indico.math.cnrs.fr/event/14373/contributions/16788/">S. Popa, reading seminar “The generator problem for von Neumann algebras” (IHP, November 10 and 17, 2026)</a></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="guth-kakeya-restriction.html"><span class="dir">&larr; Previous</span><span class="t">Kakeya and Fourier restriction</span><span class="w">Larry Guth</span></a><a class="next" href="leble-crystallization.html"><span class="dir">Next &rarr;</span><span class="t">Crystallization for 2D logarithmic interactions</span><span class="w">Thomas Leblé</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-generated proofs commentary</title>
+<meta name="description" content="Commentaries by mathematicians on recent AI-generated proofs (OpenAI, Anthropic), collected by Sylvia Serfaty, with links to the proofs and short statements of the results.">
+<meta property="og:title" content="AI-generated proofs commentary">
+<meta property="og:description" content="Commentaries by mathematicians on recent AI-generated proofs (OpenAI, Anthropic), collected by Sylvia Serfaty, with links to the proofs and short statements of the results.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-home"><div class="wrap-wide">
+  <p class="kicker">Expert commentaries · 2026</p>
+  <h1>AI-generated proofs commentary</h1>
+  <p class="lede">Mathematicians who have studied recent AI-generated proofs describe what they found in them.</p>
+  <div class="hero-actions">
+    <a class="button" href="#commentaries">Read the commentaries <span aria-hidden="true">&darr;</span></a>
+    <span class="meta">Collected by <a href="https://courant.nyu.edu/~serfaty/" style="color:inherit">Sylvia Serfaty</a> · 10 commentaries</span>
+  </div>
+</div></section>
+<main id="main">
+  <div class="wrap">
+    <section class="intro" aria-labelledby="about-h">
+      <h2 class="section-title" id="about-h">About this project</h2>
+      <p>The goal of this project is to discuss the AI-generated solutions of various mathematical conjectures and problems that have appeared in recent months: the forced Navier-Stokes blowup proof by OpenAI, the OpenAI “dump” release of October 6, and also a proof by Anthropic’s Levent Alpöge. These releases have led to a lot of uproar and diverse instant reactions in the mathematical community and beyond. The papers themselves have been labelled many things including “incomprehensible”, “alien”, “toxic waste”...</p>
+<p>After these initial reactions, I thought it was useful to get feedback from experts after they had time to look into these papers and understand and assess more precisely what they contain. To prepare a talk on AI that I was giving, I contacted some that I knew had been looking into such papers and asked them by email the same open-ended questions, requesting only fairly informal answers. I thank them very much for their time putting together these answers, and for their willingness to help. They agreed to let me reproduce their commentaries that are below.</p>
+<p>I am aware that we’re only at the beginning of this reading and digestion process, and so I plan on adding some others (if you wish to contribute, please contact me directly). I hope this will help the community form an independent and informed opinion on these papers.</p>
+    </section>
+    <section class="takeaways" aria-labelledby="takeaways-h">
+  <h2 class="section-title" id="takeaways-h">Takeaways</h2>
+  <p>Below are a few of my own takeaways – they are mine only and do not necessarily reflect the thoughts of the experts who participated.</p>
+  <ol>
+<li>The results vary in level of importance, difficulty, readability, and originality of ideas.</li>
+<li>These proofs are not always very well written or in a way that makes the ideas transparent for a human on a first reading.</li>
+<li>Yet, these proofs can be understood and there is something to learn from each of them.</li>
+<li>AI models are themselves useful in helping humans understand these proofs.</li>
+<li>The proofs, as expected, relied on combining theories and arguments designed by humans in the mathematical literature, sometimes combined in unexpected ways or borrowed from distant areas.</li>
+<li>The AI did find arguments that appeared original to experts, even beautiful, elegant, and “creative”. They were sometimes counter-intuitive to humans. The AI also designed new proof architectures.</li>
+<li>They conceived proofs that sometimes were too technically complex for humans to possibly carry through, even if their basic concepts were known to humans.</li>
+<li>The AI is very good at “tricks”. It seems not true that “there are no tricks, just things to understand”, and being stuck for missing the right trick has been an important blocker of human mathematicians on the way to these results.</li>
+<li>The AI proofs reveal that sometimes humans had blind spots and preconceived ideas that could lead them to trying to prove wrong statements, search in the wrong directions or miss something that was “in front of their eyes”. The LLMs seem more immune to such blind spots and can thus think in new ways.</li>
+<li>These proofs provide very valuable raw material for mathematicians to study, analyze, and learn from. They lead to new tools that humans can recognize and reuse, noting that the AI models themselves didn’t seem to aim at reusability.</li>
+</ol>
+</section>
+
+  </div>
+  <section class="toc" id="commentaries" aria-labelledby="toc-h">
+    <h2 class="section-title" id="toc-h">The commentaries</h2>
+    <ol class="toc-grid">
+<li><article class="toc-card">
+  <span class="num">01</span>
+  <span class="who">Étienne Ghys</span>
+  <h3><a href="ghys-six-sphere.html">The complex structure on \(\mathbb{S}^6\)</a></h3>
+  <p class="headline">The six-sphere carries a complex structure, fibred by complex 2-tori over the Riemann sphere.</p>
+  <div class="tags"><span class="tag">Alpöge &amp; Claude (Anthropic)</span><span class="tag alt">Complex geometry</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">02</span>
+  <span class="who">Vlad Vicol</span>
+  <h3><a href="vicol-navier-stokes.html">Forced Navier–Stokes blowup</a></h3>
+  <p class="headline">A smooth, compactly supported force makes the 3D Navier–Stokes equations, started from rest, blow up in finite time with bounded energy.</p>
+  <div class="tags"><span class="tag">OpenAI</span><span class="tag alt">Fluid dynamics</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">03</span>
+  <span class="who">Matt Novack</span>
+  <h3><a href="novack-navier-stokes.html">Forced Navier–Stokes blowup</a></h3>
+  <p class="headline">The same paper, read by a specialist of convex integration: self-similar coordinates, amplified then dissipated waves, and a smooth outcome.</p>
+  <div class="tags"><span class="tag">OpenAI</span><span class="tag alt">Fluid dynamics</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">04</span>
+  <span class="who">Antoine Lemenant</span>
+  <h3><a href="lemenant-mumford-shah.html">The Mumford–Shah conjecture</a></h3>
+  <p class="headline">Near each point, the discontinuity set of a planar Mumford–Shah minimizer is a regular arc, a crack tip, or a 120° triple junction.</p>
+  <div class="tags"><span class="tag">OpenAI #366</span><span class="tag alt">Calculus of variations</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">05</span>
+  <span class="who">Christophe Garban</span>
+  <h3><a href="garban-on-model.html">Correlation decay in the \(O(n)\) model</a></h3>
+  <p class="headline">Spin correlations of the 2D \(O(n)\) model, \(n\ge 3\), decay exponentially at every temperature: Polyakov’s 1975 prediction.</p>
+  <div class="tags"><span class="tag">OpenAI #215</span><span class="tag alt">Statistical mechanics</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">06</span>
+  <span class="who">Roland Bauerschmidt</span>
+  <h3><a href="bauerschmidt-polyakov.html">Polyakov’s conjecture</a></h3>
+  <p class="headline">The whole family: exponential decay on the lattice, a massive continuum limit of the \(O(3)\) model, and the exact mass of the \(O(4)\) model.</p>
+  <div class="tags"><span class="tag">OpenAI #215</span><span class="tag alt">Quantum field theory</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">07</span>
+  <span class="who">Larry Guth</span>
+  <h3><a href="guth-kakeya-restriction.html">Kakeya and Fourier restriction</a></h3>
+  <p class="headline">Local smoothing for the wave equation in every dimension, with the Kakeya and restriction conjectures among its consequences.</p>
+  <div class="tags"><span class="tag">OpenAI #74 · #77 · #79</span><span class="tag alt">Harmonic analysis</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">08</span>
+  <span class="who">Dimitri Shlyakhtenko</span>
+  <h3><a href="shlyakhtenko-operator-algebras.html">Operator algebras</a></h3>
+  <p class="headline">Kaplansky’s quasitrace conjecture fails, the free group factors are isomorphic, and every separable \(\mathrm{II}_1\) factor is singly generated.</p>
+  <div class="tags"><span class="tag">OpenAI #287 · #294 · #296</span><span class="tag alt">Operator algebras</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">09</span>
+  <span class="who">Thomas Leblé</span>
+  <h3><a href="leble-crystallization.html">Crystallization for 2D logarithmic interactions</a></h3>
+  <p class="headline">The triangular lattice minimizes the Sandier–Serfaty renormalized energy, and is universally optimal in the plane.</p>
+  <div class="tags"><span class="tag">OpenAI #90</span><span class="tag alt">Mathematical physics</span></div>
+</article></li>
+<li><article class="toc-card">
+  <span class="num">10</span>
+  <span class="who">François Charles</span>
+  <h3><a href="charles-irrationality-bloch.html">Irrationality and Bloch’s conjecture</a></h3>
+  <p class="headline">The irrationality exponent of \(\pi\) is \(2\), \(\zeta(5)\) is irrational, and Bloch’s conjecture holds for surfaces with \(p_g=0\).</p>
+  <div class="tags"><span class="tag">OpenAI #17 · #40</span><span class="tag alt">Number theory · Algebraic geometry</span></div>
+</article></li>
+    </ol>
+  </section>
+</main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

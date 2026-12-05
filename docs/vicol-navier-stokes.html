@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vlad Vicol · Forced Navier–Stokes blowup · AI-generated proofs commentary</title>
+<meta name="description" content="Vlad Vicol on Forced Navier–Stokes blowup. For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.">
+<meta property="og:title" content="Vlad Vicol · Forced Navier–Stokes blowup · AI-generated proofs commentary">
+<meta property="og:description" content="Vlad Vicol on Forced Navier–Stokes blowup. For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 02 of 10</p>
+  <h1>Forced Navier–Stokes blowup</h1>
+  <p class="byline"><a href="https://courant.nyu.edu/~vicol/">Vlad Vicol</a> <span class="affil">· Courant Institute, NYU</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about the construction, announced by OpenAI on September 8, 2026, of a solution of the Navier-Stokes equation with smooth force, that blows up in finite time.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The proof</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf">OpenAI, Finite time blowup for Navier–Stokes</a> <span class="ln">(166 pages)</span></span></li>
+<li><span class="kind">Announcement</span><span><a href="https://openai.com/index/navier-stokes-solution/">OpenAI announcement, “On the Navier–Stokes Millennium Prize Problem”</a> <span class="ln">(September 8, 2026)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/NavierStokesAndEuler">Lean formalization (openai/NavierStokesAndEuler)</a> <span class="ln">(whole-space and periodic statements)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>The paper is very original: had a human come up with this, they would be showered with accolades.</p>
+<p>Roughly, the proof goes through the following steps. Go to a strange set of self-similar coordinates (normally you do \(x/(T-t)^s\)... this is not like that... it is anisotropic in the sense that \((x_1,x_2)\) and \(x_3\) scale differently; but the interesting part is that the scaling factor is not a function of time alone, it is a function of \(t\) and \(x_3\)... I have never seen anything like that). This has a powerful consequence. In normal self-similar coordinates, all but one point, so all the “interesting” stuff gets sent to space infinity (due to the rescaling, as you zoom in). In these new coordinates, all interesting stuff happens in a compact set, all the way to blowup. This is weird.</p>
+<p>In these new coordinates they find an axi-symmetric self-similar solution, but this solution is only valid near the \(\{r = 0\}\) axis in cylindrical coordinates. It cannot be extended globally. Away from the axis, far away, they find another exact solution which is axisymmetric (pure swirl driven by the heat equation), so after gluing (the gluing is very tricky) they are left with an initial error (aka “force”) acting in a vertical annular tube in self-similar coordinates. In this annular region the force is too big for usual convex-integration-type-methods to remove it. This is because in convex-integration the amplitude of the new velocity increments have size square root of the stress (written in divergence form), and this is too big.</p>
+<p>So you can’t just do this. Instead... they use an idea rooted in the work of Córdoba–Martínez-Zoroa: you can use an Euler instability mechanism to have an initially small amplitude perturbation become huge, and then once it is huge, try to do convex integration with it. To me, this is the only part in the proof where a conceptual similarity with Euler exists. The insane thing they realized is that because the re-scaling was anisotropic, this unstable PDE is Euler-dominated only along a cone around \(\{r = 0\}\); away from that, and in particular near the plane \(\{z=0\}\), it is Navier-Stokes-dominated. The instability remembers the presence of viscosity and then decays back to essentially 0, all by itself (if you used a force to drive it to zero, that force would be huge). So you have a super small “seed” become large due to instability, once it is large you run a version of convex-integration, and then the instability remembers the PDE is parabolic and decays by itself... at the time of the blowup this seed is again exponentially small. Quickly you realize that a vanilla convex-integration doesn’t work. Normally, in this process you go from one induction step to the next by adding waves at a higher frequency. This doesn’t quite work... there are at least three different kind of smaller steps within one convex-integration step, a weird combination of the Euler convex integration in 3D (WKB + Nash lemma), Navier-Stokes convex integration (the time intermittency part), and the Euler convex integration in 2D (the Newton-Nash iteration adapted to Navier-Stokes). Who would put these things ever together??? So many parameters... so many.</p>
+<p>You asked me if the proof is hard to understand. At the macroscopic level - very understandable. Zoom in at the kinetic level - quite understandable. Zoom in at the particle level - pure insanity. I don’t think anyone would have tried convex integration to prove blowup. It was always used to prove non-uniqueness, it is something about backwards cascades, whereas blowup is about forward cascades. And this very weird anisotropic nonlinear self-similar coordinate system... where did it get that from?</p>
+<p>You asked me how the proof advances our knowledge and understanding of NSE. It tells us something that I think is cool: angular oscillations (in the \(\theta\)-variable in cylindrical coordinates), may be tuned to create a powerful-enough Reynolds stress, which itself accelerates the singular inward radial motion along the \(\{z = 0\}\) plane. This is cool. It also tells us that a \(C^\infty\) smooth force is not the same as a force which you can put on a computer (finitely many trig polynomials); I didn’t expect that.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>Finite-time blowup for forced Navier–Stokes, starting from rest</h3>
+  <p class="headline">For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.</p>
+  <div class="statement"><p>For every viscosity \(\nu&gt;0\) there exist a force \(f\in C_c^\infty(\mathbb{R}^3\times(0,\infty);\mathbb{R}^3)\), a compact set \(K\subset\mathbb{R}^3\), and smooth velocity and pressure fields \(u,p\) on \(\mathbb{R}^3\times[0,1)\) solving
+\[\partial_t u+(u\cdot\nabla)u-\nu\Delta u+\nabla p=f,\qquad \nabla\cdot u=0,\qquad u(\cdot,0)=0,\]
+with \(u(\cdot,t)\) and \(p(\cdot,t)\) supported in \(K\) for every \(t&lt;1\), such that
+\[\sup_{0\le t&lt;1}\|u(t)\|_{L^2(\mathbb{R}^3)}&lt;\infty,\qquad \limsup_{t\uparrow 1}\|u(t)\|_{L^\infty(\mathbb{R}^3)}=\infty.\]
+Consequently there is no smooth solution on \(\mathbb{R}^3\times[0,\infty)\) with this force and zero initial velocity whose kinetic energy stays bounded: this is alternative (C) in Fefferman's statement of the Clay Millennium problem. Rescaling the construction into a unit cube and periodizing gives the same breakdown on \(\mathbb{T}^3=\mathbb{R}^3/\mathbb{Z}^3\) (Corollary 10.6), which is alternative (D).</p></div>
+  <div class="context"><p>Fefferman's statement of the Clay Millennium problem asks for one of four alternatives: global smooth solutions on \(\mathbb{R}^3\) (A) or \(\mathbb{T}^3\) (B), or breakdown for some smooth data and force on \(\mathbb{R}^3\) (C) or \(\mathbb{T}^3\) (D). Leray (1934) constructed global weak solutions; whether smooth solutions stay smooth was open. Earlier blowup results concerned modified equations, such as Tao's averaged Navier–Stokes equation, or forced Euler and hypodissipative Navier–Stokes with forces of limited regularity (Córdoba, Martínez-Zoroa, Zheng). OpenAI announced this manuscript on September 8, 2026.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/2309.08495">D. Córdoba and L. Martínez-Zoroa, Blow-up for the incompressible 3D Euler equations with uniform \(C^{1,1/2-\varepsilon}\cap L^2\) force (arXiv:2309.08495)</a> <span class="ln">(the Euler instability mechanism referred to in the commentary)</span></span></li>
+<li><span><a href="https://arxiv.org/abs/2407.06776">D. Córdoba, L. Martínez-Zoroa and F. Zheng, Finite time blow-up for the hypodissipative Navier–Stokes equations with a force in \(L^1_tC^{1,\varepsilon}_x\cap L^\infty_tL^2_x\) (arXiv:2407.06776)</a></span></li>
+<li><span><a href="https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf">C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation (Clay Mathematics Institute problem statement)</a> <span class="ln">(defines the alternatives (C) and (D))</span></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="ghys-six-sphere.html"><span class="dir">&larr; Previous</span><span class="t">The complex structure on \(\mathbb{S}^6\)</span><span class="w">Étienne Ghys</span></a><a class="next" href="novack-navier-stokes.html"><span class="dir">Next &rarr;</span><span class="t">Forced Navier–Stokes blowup</span><span class="w">Matt Novack</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

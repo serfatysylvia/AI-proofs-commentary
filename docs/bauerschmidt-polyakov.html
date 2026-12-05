@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roland Bauerschmidt · Polyakov’s conjecture · AI-generated proofs commentary</title>
+<meta name="description" content="Roland Bauerschmidt on Polyakov’s conjecture. Five manuscripts construct the massive continuum limit of the two-dimensional O(3) model, show that its lowest mass is an isolated particle, find the exact low-temperature mass of the lattice O(4) model, and prove exponential decay for all O(n), n≥3.">
+<meta property="og:title" content="Roland Bauerschmidt · Polyakov’s conjecture · AI-generated proofs commentary">
+<meta property="og:description" content="Roland Bauerschmidt on Polyakov’s conjecture. Five manuscripts construct the massive continuum limit of the two-dimensional O(3) model, show that its lowest mass is an isolated particle, find the exact low-temperature mass of the lattice O(4) model, and prove exponential decay for all O(n), n≥3.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 06 of 10</p>
+  <h1>Polyakov’s conjecture</h1>
+  <p class="byline"><a href="https://courant.nyu.edu/~bauerschmidt/">Roland Bauerschmidt</a> <span class="affil">· Courant Institute, NYU</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about the whole entry #215 in OpenAI’s research catalogue.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proofs (OpenAI catalogue family 215)</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/paper.pdf">Exponential decay in two-dimensional classical \(O(n)\) models</a> <span class="ln">(20 pages; the lattice paper)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf">The canonical massive continuum limit of the two-dimensional \(O(3)\) model</a></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/o3-particle-pole.pdf">An isolated particle pole for the two-dimensional \(O(3)\) spin field</a></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf">Sharp mass bounds for the two-dimensional \(O(4)\) model</a></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf">Exact mass asymptotics for the two-dimensional \(O(4)\) lattice model</a></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/215.md">Lean formalization (scope page for family 215)</a> <span class="ln">(covers the exponential-decay theorem on finite graphs)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>I have looked at a few results, but am focusing on the one that I am most interested in, which is the nonlinear sigma model (Polyakov conjecture). It consists of 5 papers.</p>
+<p>The first one (lattice) is very short (17 pages), very clever, and seems very nice. It is also more or less readable, certainly not so difficult to check line by line, but still mysterious. When I saw it the first time, I thought that someone should have really been able to see this. It is also particularly nice that it does seem to use exactly what one should – the existence of two noncommuting rotations that distinguish \(\mathbb{S}^2\) from \(\mathbb{S}^1\). There was also a human paper by Jian Ding and students a month afterwards. I have not looked at it closely, but my feeling is that the OAI paper probably is the right way to do it. It has also been generalized in various ways always (there is “Vibe-Proved” physics paper with Lean that proves a similar result for the \(\mathbb{CP}^N\) nonlinear sigma model). Certainly, I would say this paper is original. There are a number of existing ideas, but nobody imagined they could be combined in this way, I think.</p>
+<p>The other papers are technically much harder; written extremely badly, but also technically harder. The main renormalization group part is very interesting. It is not completely different from what was done before, but it is a bit different, and probably better (at least in this context). My impression is that the Yang-Mills papers also use these improvements rather than the Balaban method (which the shepherds and OAI stated, but they do not really understand it). It is not totally different from the Balaban method, but not the same as far as I understand.</p>
+<p>The really most surprising achievement is that they managed to combine both the small scale RG with the large scale mass gap. I have not reached a good understanding of this, but it is really an ingenious combination of a lot of available tools, all together (RG, reflection positivity, correlation inequalities, and other things, all combined in just the right way).</p>
+<p>These papers will almost certainly improve our understanding, but it will require quite a lot of work to make all of this understandable. I think it is important to extract the main novelties from a huge amount of technical stuff. As far as I am concerned, doing this by hand still (with AI help of course) seems like the best way to do it. Once there is a good skeleton, the details can likely be completed automatically, but from a point where we understand how (with a lot of time) we would have been able to do it ourselves by hand.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>Massive continuum limit of the \(O(3)\) model and exact mass asymptotics for \(O(4)\)</h3>
+  <p class="headline">Five manuscripts construct the massive continuum limit of the two-dimensional \(O(3)\) model, show that its lowest mass is an isolated particle, find the exact low-temperature mass of the lattice \(O(4)\) model, and prove exponential decay for all \(O(n)\), \(n\ge 3\).</p>
+  <div class="statement"><p>All concern the nearest-neighbour model on \(\mathbb{Z}^2\) with spins in \(\mathbb{S}^{n-1}\) at inverse temperature \(\beta\).</p>
+<ul><li><strong>\(O(3)\) continuum limit.</strong> Rescaled by the susceptibility and the second-moment correlation length, the spin field converges as \(\beta\to\infty\) through all real values. The limit satisfies the Osterwalder–Schrader axioms, has a unique vacuum and a positive mass gap, and is non-Gaussian (nonzero connected four-point function).</li><li><strong>Particle pole.</strong> The two-point spectral measure of this field is \(Z\,\delta_{m_1^2}+\rho_{\mathrm{rest}}\) with \(Z&gt;0\) and \(\operatorname{supp}\rho_{\mathrm{rest}}\subset[(m_1+\delta)^2,\infty)\), \(\delta&gt;0\).</li><li><strong>\(O(4)\) mass.</strong> The full transfer-operator gap is positive for every \(\beta&gt;0\), and
+\[m_{\mathrm{lat}}(\beta)\sim 32\,e^{\pi/4-1/2}\sqrt{\beta}\,e^{-\pi\beta}\qquad(\beta\to\infty).\]</li><li><strong>\(O(n)\), \(n\ge 3\).</strong> Spin correlations decay exponentially at every \(\beta&lt;\infty\).</li></ul></div>
+  <div class="context"><p>Polyakov (1975) predicted that for \(n\ge 3\) the model is massive at every temperature, with correlation length growing exponentially in \(\beta\) (asymptotic freedom). The expected continuum theory is described by the Zamolodchikovs' factorized S-matrix, and Hasenfratz, Maggiore and Niedermayer computed the exact mass-to-\(\Lambda\) ratio for \(O(3)\) and \(O(4)\) non-rigorously from the Bethe ansatz. Earlier rigorous work covered high temperature, large \(n\) and hierarchical models. The four long papers rest on a renormalization-group analysis; the lattice decay paper does not.</p></div>
+</article>
+<article class="result">
+  <h3>Exponential decay in the two-dimensional \(O(n)\) model, \(n\ge 3\)</h3>
+  <p class="headline">For every \(n\ge 3\) and every positive temperature, spin correlations in the two-dimensional nearest-neighbour \(O(n)\) model decay exponentially with distance, as Polyakov predicted in 1975.</p>
+  <div class="statement"><p>Let \(G=(V,E)\) be a finite subgraph of the square lattice \(\mathbb{Z}^2\) with nearest-neighbour edges, and let \(b=(b_e)_{e\in E}\) satisfy \(0\le b_e\le\beta\). Consider the free-boundary measure on spins \(\sigma_x\in\mathbb{S}^{n-1}\)
+\[d\mu_{G,b}(\sigma)=\frac{1}{Z_{G,b}}\exp\Big(\sum_{\{x,y\}\in E} b_{xy}\,\sigma_x\cdot\sigma_y\Big)\prod_{x\in V}d\omega(\sigma_x),\]
+where \(\omega\) is the uniform probability measure on \(\mathbb{S}^{n-1}\).</p>
+<p><strong>Theorem.</strong> For every integer \(n\ge 3\) and every finite \(\beta&gt;0\) there are constants \(A&lt;\infty\) and \(m&gt;0\), depending only on \(n\) and \(\beta\), such that for every such \(G\), every \(b\in[0,\beta]^E\) and all \(x,y\in V\),
+\[0\le\langle\sigma_x\cdot\sigma_y\rangle_{G,b}\le A\,e^{-m\|x-y\|_2}.\]
+Consequently every subsequential infinite-volume limit of the free-boundary measures on the boxes \([-L,L]^2\) with constant coupling \(\beta\) satisfies the same bound.</p></div>
+  <div class="context"><p>The Mermin–Wagner theorem excludes spontaneous magnetization in two dimensions but not slow decay; for \(n=2\) correlations decay only polynomially at low temperature (Fröhlich–Spencer). In 1975 Polyakov predicted, by a renormalization-group argument, exponential decay at every temperature for \(n\ge 3\). Rigorous results covered high temperature (Aizenman–Simon) and large \(n\) (Kupiainen); Aru, Garban and Sepúlveda listed the all-temperature statement as open in 2025. The 20-page proof does not use the renormalization group: it combines a fourth-order rotation inequality for the partition function with a sign-cluster representation.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/2611.04908">J. Ding, F. Huang, P. Yang, Exponential decay for the two-dimensional Heisenberg model (arXiv:2611.04908)</a> <span class="ln">(the proof without AI assistance mentioned in the commentary)</span></span></li>
+<li><span><a href="https://arxiv.org/abs/2610.41256">M. Oshikawa, Faster-than-power-law decay of order parameter correlations in the two-dimensional \(\mathbb{RP}^2\) model: a rigorous result by vibe-proving (arXiv:2610.41256)</a> <span class="ln">(a physics paper with a Lean formalization; possibly the “vibe-proved” paper mentioned in the commentary, which treats the \(\mathbb{RP}^2\) rather than the \(\mathbb{CP}^N\) model)</span></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="garban-on-model.html"><span class="dir">&larr; Previous</span><span class="t">Correlation decay in the \(O(n)\) model</span><span class="w">Christophe Garban</span></a><a class="next" href="guth-kakeya-restriction.html"><span class="dir">Next &rarr;</span><span class="t">Kakeya and Fourier restriction</span><span class="w">Larry Guth</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

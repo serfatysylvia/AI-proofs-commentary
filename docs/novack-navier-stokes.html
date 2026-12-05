@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matt Novack · Forced Navier–Stokes blowup · AI-generated proofs commentary</title>
+<meta name="description" content="Matt Novack on Forced Navier–Stokes blowup. For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.">
+<meta property="og:title" content="Matt Novack · Forced Navier–Stokes blowup · AI-generated proofs commentary">
+<meta property="og:description" content="Matt Novack on Forced Navier–Stokes blowup. For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 03 of 10</p>
+  <h1>Forced Navier–Stokes blowup</h1>
+  <p class="byline"><a href="https://sites.google.com/view/mnovackmath/home">Matt Novack</a> <span class="affil">· University of Notre Dame</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about the same paper as above.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The proof</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf">OpenAI, Finite time blowup for Navier–Stokes</a> <span class="ln">(166 pages)</span></span></li>
+<li><span class="kind">Announcement</span><span><a href="https://openai.com/index/navier-stokes-solution/">OpenAI announcement, “On the Navier–Stokes Millennium Prize Problem”</a> <span class="ln">(September 8, 2026)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/NavierStokesAndEuler">Lean formalization (openai/NavierStokesAndEuler)</a> <span class="ln">(whole-space and periodic statements)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>I have really enjoyed trying to digest and understand the OpenAI proof of blow-up for forced Navier-Stokes. I have learned quite a bit and have come away with inspirations for my own research. Whenever I try to read a paper, I hope to hit one or both of these targets, and I was pleasantly surprised that the OpenAI proof hit both. While OpenAI’s write-up certainly could be improved in meaningful ways, and I have only been able to digest the document with the aid of AI, I still view the proof as an important contribution to the mathematical literature.</p>
+<p>The proof does not proceed along a blow-up program which was previously known to me, but rather introduces what I would describe as a new program for proving blow-up. The proof incorporates self-similar coordinates, amplification/dissipation mechanisms for the linearized Navier-Stokes equations, convex integration techniques, careful asymptotic expansions, and more. Each of these ingredients certainly has precedents in the literature, although in each case I would describe the OpenAI implementation as fairly novel. I am most familiar with the convex integration literature, but what I read in the OpenAI paper was surprising and different in important ways from what I am familiar with. First of all, convex integration always produces solutions which are not smooth. Using convex integration (in conjunction with other tools!) to produce something smooth is undoubtedly original and creative, and different from what human mathematicians had been able to achieve with these techniques. Second of all, the waves used in the convex integration part of the construction have dynamical properties which distinguish them from other waves used in convex integration constructions. The OpenAI waves solve linearized Navier-Stokes to leading order; they are first amplified, then dissipated, by a background flow. While these are well-studied mechanisms in hydrodynamics, I was amazed at the implementation of them in the context of the larger construction. Finally, I found the usage of anisotropy in the self-similar change of coordinates to be very interesting. The anisotropy plays a fundamental role in numerous places throughout the construction, and thus the design of the self-similar coordinates, and the corresponding anisotropically self-similar profile, appears to require a very large amount of foresight.</p>
+<p>Alpöge and Buckmaster have recently announced a proof of blow-up for the unforced Navier-Stokes equations, which is a stronger result than the OpenAI result. But in my opinion, the ideas from the OpenAI proof should not be relegated to the mathematical dustbin already. I still find it plausible, maybe even probable, that if we fully understand the OpenAI proof, we will come away with useful tools to attack other problems.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>Finite-time blowup for forced Navier–Stokes, starting from rest</h3>
+  <p class="headline">For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.</p>
+  <div class="statement"><p>For every viscosity \(\nu&gt;0\) there exist a force \(f\in C_c^\infty(\mathbb{R}^3\times(0,\infty);\mathbb{R}^3)\), a compact set \(K\subset\mathbb{R}^3\), and smooth velocity and pressure fields \(u,p\) on \(\mathbb{R}^3\times[0,1)\) solving
+\[\partial_t u+(u\cdot\nabla)u-\nu\Delta u+\nabla p=f,\qquad \nabla\cdot u=0,\qquad u(\cdot,0)=0,\]
+with \(u(\cdot,t)\) and \(p(\cdot,t)\) supported in \(K\) for every \(t&lt;1\), such that
+\[\sup_{0\le t&lt;1}\|u(t)\|_{L^2(\mathbb{R}^3)}&lt;\infty,\qquad \limsup_{t\uparrow 1}\|u(t)\|_{L^\infty(\mathbb{R}^3)}=\infty.\]
+Consequently there is no smooth solution on \(\mathbb{R}^3\times[0,\infty)\) with this force and zero initial velocity whose kinetic energy stays bounded: this is alternative (C) in Fefferman's statement of the Clay Millennium problem. Rescaling the construction into a unit cube and periodizing gives the same breakdown on \(\mathbb{T}^3=\mathbb{R}^3/\mathbb{Z}^3\) (Corollary 10.6), which is alternative (D).</p></div>
+  <div class="context"><p>Fefferman's statement of the Clay Millennium problem asks for one of four alternatives: global smooth solutions on \(\mathbb{R}^3\) (A) or \(\mathbb{T}^3\) (B), or breakdown for some smooth data and force on \(\mathbb{R}^3\) (C) or \(\mathbb{T}^3\) (D). Leray (1934) constructed global weak solutions; whether smooth solutions stay smooth was open. Earlier blowup results concerned modified equations, such as Tao's averaged Navier–Stokes equation, or forced Euler and hypodissipative Navier–Stokes with forces of limited regularity (Córdoba, Martínez-Zoroa, Zheng). OpenAI announced this manuscript on September 8, 2026.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://github.com/tristanbuckmaster/navier-stokes">L. Alpöge and T. Buckmaster, Finite-time blow-up for the Navier–Stokes equations (paper and Lean code)</a> <span class="ln">(blowup without force on \(\mathbb{R}^3\) and \(\mathbb{T}^3\), mentioned in the commentary)</span></span></li>
+<li><span><a href="https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf">C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation (Clay Mathematics Institute problem statement)</a> <span class="ln">(defines the alternatives (C) and (D))</span></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="vicol-navier-stokes.html"><span class="dir">&larr; Previous</span><span class="t">Forced Navier–Stokes blowup</span><span class="w">Vlad Vicol</span></a><a class="next" href="lemenant-mumford-shah.html"><span class="dir">Next &rarr;</span><span class="t">The Mumford–Shah conjecture</span><span class="w">Antoine Lemenant</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

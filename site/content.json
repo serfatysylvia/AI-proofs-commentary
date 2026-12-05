@@ -1,0 +1,749 @@
+{
+ "site": {
+  "title": "AI-generated proofs commentary",
+  "short_title": "AI-generated proofs commentary",
+  "kicker": "Expert commentaries · 2026",
+  "lede": "Mathematicians who have studied recent AI-generated proofs describe what they found in them.",
+  "description": "Commentaries by mathematicians on recent AI-generated proofs (OpenAI, Anthropic), collected by Sylvia Serfaty, with links to the proofs and short statements of the results.",
+  "editor": "Sylvia Serfaty",
+  "editor_url": "https://courant.nyu.edu/~serfaty/",
+  "repo_url": null,
+  "takeaways_heading": "Takeaways",
+  "footer_credit": "Commentaries collected by [Sylvia Serfaty](https://courant.nyu.edu/~serfaty/) and reproduced with the permission of their authors.",
+  "footer_summaries": "The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.",
+  "result_fineprint": "Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary."
+ },
+ "commentaries": [
+  {
+   "match": "Ghys",
+   "slug": "ghys-six-sphere",
+   "author": "Étienne Ghys",
+   "title": "The complex structure on $\\mathbb{S}^6$",
+   "tags": [
+    "Alpöge & Claude (Anthropic)",
+    "Complex geometry"
+   ],
+   "results": [
+    "s6"
+   ],
+   "original_from_tail": true,
+   "original_label": "Texte original en français",
+   "original_lang": "fr",
+   "affiliation": "CNRS and ENS de Lyon",
+   "homepage": "https://perso.ens-lyon.fr/ghys/",
+   "card_text": "The six-sphere carries a complex structure, fibred by complex 2-tori over the Riemann sphere.",
+   "sources_heading": "The proof",
+   "ai_proof_links": [
+    {
+     "label": "Claude and L. Alpöge, A compact complex threefold fibred by tori over the projective line, and the six-sphere",
+     "url": "https://alpo.ge/s6.pdf",
+     "kind": "Manuscript",
+     "note": "108 pages, on Alpöge's website"
+    },
+    {
+     "label": "Announcement by Levent Alpöge on X",
+     "url": "https://x.com/__alpoge__/status/2091639597193368014",
+     "kind": "Announcement",
+     "note": "August 23, 2026"
+    },
+    {
+     "label": "P. Engel, Complex structures on $S^6$ (arXiv:2609.38442)",
+     "url": "https://arxiv.org/abs/2609.38442",
+     "kind": "Human write-up",
+     "note": "25 pages"
+    },
+    {
+     "label": "B. Alexeev, HopfProblem",
+     "url": "https://github.com/plby/HopfProblem",
+     "kind": "Lean",
+     "note": "formal proof that the 6-sphere admits a complex manifold structure"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "F. Campana, J.-P. Demailly, T. Peternell, The algebraic dimension of compact complex threefolds with vanishing second Betti number (arXiv:math/9607215)",
+     "url": "https://arxiv.org/abs/math/9607215",
+     "note": "the paper that seemed to rule out nonconstant meromorphic functions"
+    },
+    {
+     "label": "M. Atiyah, The non-existent complex 6-sphere (arXiv:1610.09366)",
+     "url": "https://arxiv.org/abs/1610.09366"
+    },
+    {
+     "label": "Quanta Magazine, “Elusive complex structure found for S6, the six-dimensional sphere”",
+     "url": "https://www.quantamagazine.org/update/166811/",
+     "note": "September 10, 2026"
+    }
+   ]
+  },
+  {
+   "match": "Vicol",
+   "slug": "vicol-navier-stokes",
+   "author": "Vlad Vicol",
+   "title": "Forced Navier–Stokes blowup",
+   "tags": [
+    "OpenAI",
+    "Fluid dynamics"
+   ],
+   "results": [
+    "ns"
+   ],
+   "affiliation": "Courant Institute, NYU",
+   "homepage": "https://courant.nyu.edu/~vicol/",
+   "card_text": "A smooth, compactly supported force makes the 3D Navier–Stokes equations, started from rest, blow up in finite time with bounded energy.",
+   "sources_heading": "The proof",
+   "ai_proof_links": [
+    {
+     "label": "OpenAI, Finite time blowup for Navier–Stokes",
+     "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+     "kind": "Manuscript",
+     "note": "166 pages"
+    },
+    {
+     "label": "OpenAI announcement, “On the Navier–Stokes Millennium Prize Problem”",
+     "url": "https://openai.com/index/navier-stokes-solution/",
+     "kind": "Announcement",
+     "note": "September 8, 2026"
+    },
+    {
+     "label": "Lean formalization (openai/NavierStokesAndEuler)",
+     "url": "https://github.com/openai/NavierStokesAndEuler",
+     "kind": "Lean",
+     "note": "whole-space and periodic statements"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "D. Córdoba and L. Martínez-Zoroa, Blow-up for the incompressible 3D Euler equations with uniform $C^{1,1/2-\\varepsilon}\\cap L^2$ force (arXiv:2309.08495)",
+     "url": "https://arxiv.org/abs/2309.08495",
+     "note": "the Euler instability mechanism referred to in the commentary"
+    },
+    {
+     "label": "D. Córdoba, L. Martínez-Zoroa and F. Zheng, Finite time blow-up for the hypodissipative Navier–Stokes equations with a force in $L^1_tC^{1,\\varepsilon}_x\\cap L^\\infty_tL^2_x$ (arXiv:2407.06776)",
+     "url": "https://arxiv.org/abs/2407.06776"
+    },
+    {
+     "label": "C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation (Clay Mathematics Institute problem statement)",
+     "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+     "note": "defines the alternatives (C) and (D)"
+    }
+   ]
+  },
+  {
+   "match": "Novack",
+   "slug": "novack-navier-stokes",
+   "author": "Matt Novack",
+   "title": "Forced Navier–Stokes blowup",
+   "tags": [
+    "OpenAI",
+    "Fluid dynamics"
+   ],
+   "results": [
+    "ns"
+   ],
+   "affiliation": "University of Notre Dame",
+   "homepage": "https://sites.google.com/view/mnovackmath/home",
+   "card_text": "The same paper, read by a specialist of convex integration: self-similar coordinates, amplified then dissipated waves, and a smooth outcome.",
+   "sources_heading": "The proof",
+   "ai_proof_links": [
+    {
+     "label": "OpenAI, Finite time blowup for Navier–Stokes",
+     "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+     "kind": "Manuscript",
+     "note": "166 pages"
+    },
+    {
+     "label": "OpenAI announcement, “On the Navier–Stokes Millennium Prize Problem”",
+     "url": "https://openai.com/index/navier-stokes-solution/",
+     "kind": "Announcement",
+     "note": "September 8, 2026"
+    },
+    {
+     "label": "Lean formalization (openai/NavierStokesAndEuler)",
+     "url": "https://github.com/openai/NavierStokesAndEuler",
+     "kind": "Lean",
+     "note": "whole-space and periodic statements"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "L. Alpöge and T. Buckmaster, Finite-time blow-up for the Navier–Stokes equations (paper and Lean code)",
+     "url": "https://github.com/tristanbuckmaster/navier-stokes",
+     "note": "blowup without force on $\\mathbb{R}^3$ and $\\mathbb{T}^3$, mentioned in the commentary"
+    },
+    {
+     "label": "C. L. Fefferman, Existence and smoothness of the Navier–Stokes equation (Clay Mathematics Institute problem statement)",
+     "url": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+     "note": "defines the alternatives (C) and (D)"
+    }
+   ]
+  },
+  {
+   "match": "Lemenant",
+   "slug": "lemenant-mumford-shah",
+   "author": "Antoine Lemenant",
+   "title": "The Mumford–Shah conjecture",
+   "tags": [
+    "OpenAI #366",
+    "Calculus of variations"
+   ],
+   "results": [
+    "ms"
+   ],
+   "affiliation": "Université de Lorraine",
+   "homepage": "https://antoine-lemenant.perso.math.cnrs.fr",
+   "card_text": "Near each point, the discontinuity set of a planar Mumford–Shah minimizer is a regular arc, a crack tip, or a 120° triple junction.",
+   "sources_heading": "The proofs",
+   "ai_proof_links": [
+    {
+     "label": "OpenAI, Interior regularity of planar Mumford–Shah minimizers",
+     "url": "https://github.com/openai/math/blob/main/preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI catalogue family 366; 20 pages"
+    },
+    {
+     "label": "F. Deangelis, Solution of the Mumford–Shah conjecture (arXiv:2609.26732)",
+     "url": "https://arxiv.org/abs/2609.26732",
+     "kind": "AI-assisted paper",
+     "note": "the version read by Lemenant; first version posted September 22, 2026, with an author’s note on how the proof was obtained with ChatGPT"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "C. De Lellis and M. Focardi, The regularity theory for the Mumford–Shah functional on the plane (arXiv:2308.14660)",
+     "url": "https://arxiv.org/abs/2308.14660",
+     "note": "the regularity theory both proofs build on"
+    },
+    {
+     "label": "C. Labourie and A. Lemenant, Finite number of traces for Mumford–Shah minimizers in dimension 2 (C. R. Math. 2026)",
+     "url": "https://comptes-rendus.academie-sciences.fr/mathematique/articles/10.5802/crmath.826/",
+     "note": "cited by both proofs"
+    }
+   ]
+  },
+  {
+   "match": "Garban",
+   "slug": "garban-on-model",
+   "author": "Christophe Garban",
+   "title": "Correlation decay in the $O(n)$ model",
+   "tags": [
+    "OpenAI #215",
+    "Statistical mechanics"
+   ],
+   "results": [
+    "on-decay",
+    "on-family"
+   ],
+   "affiliation": "Université Claude Bernard Lyon 1",
+   "homepage": "https://math.univ-lyon1.fr/~garban/",
+   "card_text": "Spin correlations of the 2D $O(n)$ model, $n\\ge 3$, decay exponentially at every temperature: Polyakov’s 1975 prediction.",
+   "sources_heading": "The AI-generated proofs (OpenAI catalogue family 215)",
+   "ai_proof_links": [
+    {
+     "label": "Exponential decay in two-dimensional classical $O(n)$ models",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "20 pages; the lattice paper"
+    },
+    {
+     "label": "The canonical massive continuum limit of the two-dimensional $O(3)$ model",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "An isolated particle pole for the two-dimensional $O(3)$ spin field",
+     "url": "https://github.com/openai/math/blob/main/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/o3-particle-pole.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Sharp mass bounds for the two-dimensional $O(4)$ model",
+     "url": "https://github.com/openai/math/blob/main/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Exact mass asymptotics for the two-dimensional $O(4)$ lattice model",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Lean formalization (scope page for family 215)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/215.md",
+     "kind": "Lean",
+     "note": "covers the exponential-decay theorem on finite graphs"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "J. Ding, F. Huang, P. Yang, Exponential decay for the two-dimensional Heisenberg model (arXiv:2611.04908)",
+     "url": "https://arxiv.org/abs/2611.04908",
+     "note": "the proof without AI assistance mentioned in the commentary"
+    }
+   ],
+   "split_lines": true
+  },
+  {
+   "match": "Bauerschmidt",
+   "slug": "bauerschmidt-polyakov",
+   "author": "Roland Bauerschmidt",
+   "title": "Polyakov’s conjecture",
+   "tags": [
+    "OpenAI #215",
+    "Quantum field theory"
+   ],
+   "results": [
+    "on-family",
+    "on-decay"
+   ],
+   "affiliation": "Courant Institute, NYU",
+   "homepage": "https://courant.nyu.edu/~bauerschmidt/",
+   "card_text": "The whole family: exponential decay on the lattice, a massive continuum limit of the $O(3)$ model, and the exact mass of the $O(4)$ model.",
+   "sources_heading": "The AI-generated proofs (OpenAI catalogue family 215)",
+   "ai_proof_links": [
+    {
+     "label": "Exponential decay in two-dimensional classical $O(n)$ models",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "20 pages; the lattice paper"
+    },
+    {
+     "label": "The canonical massive continuum limit of the two-dimensional $O(3)$ model",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "An isolated particle pole for the two-dimensional $O(3)$ spin field",
+     "url": "https://github.com/openai/math/blob/main/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/o3-particle-pole.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Sharp mass bounds for the two-dimensional $O(4)$ model",
+     "url": "https://github.com/openai/math/blob/main/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Exact mass asymptotics for the two-dimensional $O(4)$ lattice model",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf",
+     "kind": "Manuscript"
+    },
+    {
+     "label": "Lean formalization (scope page for family 215)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/215.md",
+     "kind": "Lean",
+     "note": "covers the exponential-decay theorem on finite graphs"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "J. Ding, F. Huang, P. Yang, Exponential decay for the two-dimensional Heisenberg model (arXiv:2611.04908)",
+     "url": "https://arxiv.org/abs/2611.04908",
+     "note": "the proof without AI assistance mentioned in the commentary"
+    },
+    {
+     "label": "M. Oshikawa, Faster-than-power-law decay of order parameter correlations in the two-dimensional $\\mathbb{RP}^2$ model: a rigorous result by vibe-proving (arXiv:2610.41256)",
+     "url": "https://arxiv.org/abs/2610.41256",
+     "note": "a physics paper with a Lean formalization; possibly the “vibe-proved” paper mentioned in the commentary, which treats the $\\mathbb{RP}^2$ rather than the $\\mathbb{CP}^N$ model"
+    }
+   ]
+  },
+  {
+   "match": "Guth",
+   "slug": "guth-kakeya-restriction",
+   "author": "Larry Guth",
+   "title": "Kakeya and Fourier restriction",
+   "tags": [
+    "OpenAI #74 · #77 · #79",
+    "Harmonic analysis"
+   ],
+   "results": [
+    "kakeya-079",
+    "kakeya-074",
+    "kakeya-077"
+   ],
+   "affiliation": "MIT",
+   "homepage": "https://math.mit.edu/~lguth/",
+   "card_text": "Local smoothing for the wave equation in every dimension, with the Kakeya and restriction conjectures among its consequences.",
+   "sources_heading": "The AI-generated proofs",
+   "ai_proof_links": [
+    {
+     "label": "Local smoothing for the Euclidean wave equation",
+     "url": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI catalogue family 079, released October 26, 2026"
+    },
+    {
+     "label": "Critical local smoothing for the three-dimensional wave equation",
+     "url": "https://github.com/openai/math/blob/main/preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "family 079"
+    },
+    {
+     "label": "Lean formalization (scope page for family 079)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/079.md",
+     "kind": "Lean"
+    },
+    {
+     "label": "The Kakeya maximal conjecture in three dimensions",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "family 074"
+    },
+    {
+     "label": "Every four-dimensional Kakeya set has full Hausdorff dimension",
+     "url": "https://github.com/openai/math/blob/main/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "family 074"
+    },
+    {
+     "label": "Elliptic capacity propagation and Fourier restriction to the sphere",
+     "url": "https://github.com/openai/math/blob/main/preprints/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026.pdf",
+     "kind": "Manuscript",
+     "note": "family 077"
+    },
+    {
+     "label": "Diagonal Fourier extension for positively curved surfaces in three dimensions",
+     "url": "https://github.com/openai/math/blob/main/preprints/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026.pdf",
+     "kind": "Manuscript",
+     "note": "family 077"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "H. Wang and J. Zahl, Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions (arXiv:2502.17655)",
+     "url": "https://arxiv.org/abs/2502.17655",
+     "note": "the 2025 proof of the Kakeya set conjecture in $\\mathbb{R}^3$"
+    },
+    {
+     "label": "L. Guth, Introduction to the proof of the Kakeya conjecture (arXiv:2505.07695)",
+     "url": "https://arxiv.org/abs/2505.07695"
+    }
+   ]
+  },
+  {
+   "match": "Shly",
+   "slug": "shlyakhtenko-operator-algebras",
+   "author": "Dimitri Shlyakhtenko",
+   "title": "Operator algebras",
+   "tags": [
+    "OpenAI #287 · #294 · #296",
+    "Operator algebras"
+   ],
+   "results": [
+    "opalg-294",
+    "opalg-287",
+    "opalg-296"
+   ],
+   "affiliation": "UCLA",
+   "homepage": "https://www.math.ucla.edu/~shlyakht/",
+   "card_text": "Kaplansky’s quasitrace conjecture fails, the free group factors are isomorphic, and every separable $\\mathrm{II}_1$ factor is singly generated.",
+   "sources_heading": "The AI-generated proofs",
+   "ai_proof_links": [
+    {
+     "label": "A counterexample to Kaplansky’s quasitrace conjecture and failure of tensor-product stable finiteness",
+     "url": "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI catalogue family 294"
+    },
+    {
+     "label": "Lean formalization (scope page for family 294)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/294.md",
+     "kind": "Lean"
+    },
+    {
+     "label": "An isomorphism of the free group factors",
+     "url": "https://github.com/openai/math/blob/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf",
+     "kind": "Manuscript",
+     "note": "family 287"
+    },
+    {
+     "label": "Lean formalization (scope page for family 287)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/287.md",
+     "kind": "Lean"
+    },
+    {
+     "label": "Abridged reasoning summary for family 287",
+     "url": "https://github.com/openai/math/blob/main/reasoning_traces/free-group-factor-isomorphism.pdf",
+     "kind": "Reasoning",
+     "note": "released by OpenAI"
+    },
+    {
+     "label": "D. Shlyakhtenko, On the isomorphism of semicircular algebras (arXiv:2610.19590)",
+     "url": "https://arxiv.org/abs/2610.19590",
+     "kind": "Human write-up",
+     "note": "a self-contained proof based on the family 287 manuscript"
+    },
+    {
+     "label": "Relative generation and the generator problem for finite factors",
+     "url": "https://github.com/openai/math/blob/main/preprints/Relative-generation-and-the-generator-problem-for-finite-factors-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "family 296"
+    },
+    {
+     "label": "Lean formalization (scope page for family 296)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/296.md",
+     "kind": "Lean"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "IHP thematic trimester “Operator Algebras: Approximation, Rigidity and Dynamics” (autumn 2026)",
+     "url": "https://indico.math.cnrs.fr/event/14373/"
+    },
+    {
+     "label": "D. Shlyakhtenko, “OpenAI’s proof of isomorphism of free group factors, and further developments” (IHP, October 22, 2026)",
+     "url": "https://indico.math.cnrs.fr/event/14373/contributions/16735/",
+     "note": "talk abstract"
+    },
+    {
+     "label": "S. Popa, reading seminar “The generator problem for von Neumann algebras” (IHP, November 10 and 17, 2026)",
+     "url": "https://indico.math.cnrs.fr/event/14373/contributions/16788/"
+    }
+   ],
+   "split_lines": true
+  },
+  {
+   "match": "Lebl",
+   "slug": "leble-crystallization",
+   "author": "Thomas Leblé",
+   "title": "Crystallization for 2D logarithmic interactions",
+   "tags": [
+    "OpenAI #90",
+    "Mathematical physics"
+   ],
+   "results": [
+    "tri-ss",
+    "tri-uo"
+   ],
+   "affiliation": "Kyiv School of Economics, on leave from CNRS",
+   "homepage": "https://tleble.perso.math.cnrs.fr",
+   "card_text": "The triangular lattice minimizes the Sandier–Serfaty renormalized energy, and is universally optimal in the plane.",
+   "sources_heading": "The AI-generated proofs (OpenAI catalogue family 090)",
+   "ai_proof_links": [
+    {
+     "label": "Triangular minimality for planar Coulomb renormalized energy",
+     "url": "https://github.com/openai/math/blob/main/preprints/Triangular-minimality-for-planar-Coulomb-renormalized-energy-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "49 pages; the direct geometric proof of the Sandier–Serfaty conjecture"
+    },
+    {
+     "label": "Universal optimality of the triangular lattice",
+     "url": "https://github.com/openai/math/blob/main/preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "70 pages; the Fourier route"
+    },
+    {
+     "label": "An atomic certificate for triangular-lattice universal optimality",
+     "url": "https://github.com/openai/math/blob/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "31 pages; a second proof of universal optimality"
+    },
+    {
+     "label": "A sharp Fourier certificate for planar circle packing",
+     "url": "https://github.com/openai/math/blob/main/preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "the Cohn–Elkies bound is sharp in the plane"
+    },
+    {
+     "label": "Lean formalization (scope page for family 090)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/090.md",
+     "kind": "Lean",
+     "note": "universal optimality (atomic certificate) and the packing certificate"
+    },
+    {
+     "label": "TriangularMinimality",
+     "url": "https://github.com/scottnarmstrong/TriangularMinimality",
+     "kind": "Lean",
+     "note": "formalization of the Coulomb paper, by S. Armstrong and S. Serfaty with Lean code written by AI agents"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "E. Sandier and S. Serfaty, From the Ginzburg–Landau model to vortex lattice problems (arXiv:1011.4617)",
+     "url": "https://arxiv.org/abs/1011.4617",
+     "note": "where the renormalized energy and the conjecture appear"
+    },
+    {
+     "label": "H. Cohn and A. Kumar, Universally optimal distribution of points on spheres (arXiv:math/0607446)",
+     "url": "https://arxiv.org/abs/math/0607446",
+     "note": "the Cohn–Kumar conjecture"
+    },
+    {
+     "label": "H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska, Universal optimality of the $E_8$ and Leech lattices and interpolation formulas (arXiv:1902.05438)",
+     "url": "https://arxiv.org/abs/1902.05438"
+    },
+    {
+     "label": "M. Petrache and S. Serfaty, Crystallization for Coulomb and Riesz interactions as a consequence of the Cohn–Kumar conjecture (arXiv:1908.09714)",
+     "url": "https://arxiv.org/abs/1908.09714"
+    },
+    {
+     "label": "L. Bétermin and E. Sandier, Renormalized energy and asymptotic expansion of optimal logarithmic energy on the sphere (arXiv:1404.4485)",
+     "url": "https://arxiv.org/abs/1404.4485"
+    }
+   ]
+  },
+  {
+   "match": "Charles",
+   "slug": "charles-irrationality-bloch",
+   "author": "François Charles",
+   "title": "Irrationality and Bloch’s conjecture",
+   "tags": [
+    "OpenAI #17 · #40",
+    "Number theory · Algebraic geometry"
+   ],
+   "results": [
+    "pi",
+    "zeta5",
+    "bloch"
+   ],
+   "affiliation": "École normale supérieure and Université Paris-Saclay",
+   "homepage": "https://www.math.ens.psl.eu/~charles/",
+   "card_text": "The irrationality exponent of $\\pi$ is $2$, $\\zeta(5)$ is irrational, and Bloch’s conjecture holds for surfaces with $p_g=0$.",
+   "sources_heading": "The AI-generated proofs",
+   "ai_proof_links": [
+    {
+     "label": "The irrationality exponent of $\\pi$ is 2",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI catalogue family 017"
+    },
+    {
+     "label": "Lean formalization (scope page for family 017)",
+     "url": "https://github.com/openai/math/blob/main/lean/docs/017.md",
+     "kind": "Lean",
+     "note": "the exponent statement"
+    },
+    {
+     "label": "Abridged reasoning summary for family 017",
+     "url": "https://github.com/openai/math/blob/main/reasoning_traces/irrationality-exponent-of-pi.pdf",
+     "kind": "Reasoning",
+     "note": "released by OpenAI"
+    },
+    {
+     "label": "A. Fauzan, $\\zeta(5)$ is irrational (Zenodo)",
+     "url": "https://zenodo.org/records/22826419",
+     "kind": "Manuscript",
+     "note": "posted September 17, 2026"
+    },
+    {
+     "label": "Zeta5",
+     "url": "https://github.com/mo271/Zeta5",
+     "kind": "Lean",
+     "note": "a formalization of the $\\zeta(5)$ proof"
+    },
+    {
+     "label": "Bloch’s conjecture for surfaces with $p_g=0$",
+     "url": "https://github.com/openai/math/blob/main/preprints/Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI catalogue family 040"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "F. Brown and W. Zudilin, On cellular rational approximations to $\\zeta(5)$ (arXiv:2210.03391)",
+     "url": "https://arxiv.org/abs/2210.03391"
+    },
+    {
+     "label": "F. Calegari, V. Dimitrov and Y. Tang, The linear independence of $1$, $\\zeta(2)$, and $L(2,\\chi_{-3})$ (arXiv:2408.15403)",
+     "url": "https://arxiv.org/abs/2408.15403"
+    }
+   ]
+  }
+ ],
+ "results": {
+  "s6": {
+   "title": "A complex structure on the six-sphere",
+   "headline": "The six-sphere carries an integrable complex structure: an explicit compact complex threefold, fibred over the Riemann sphere with complex 2-tori as general fibres, is diffeomorphic to $S^6$.",
+   "statement_md": "There is a compact complex manifold $X$ of complex dimension 3, with a surjective holomorphic map $f\\colon X\\to\\mathbb{P}^1$ with connected fibres, such that:\n\n- away from three points of $\\mathbb{P}^1$ the fibres of $f$ are complex 2-tori; the three special fibres are a degenerate surface obtained from the degree-6 del Pezzo surface by gluing opposite sides of its hexagon of $(-1)$-curves, and two multiple fibres, of multiplicities 3 and 4;\n- $X$ is simply connected and has the integral homology of $S^6$, hence is diffeomorphic to $S^6$;\n- $X$ has algebraic dimension 1, and $f$ is its algebraic reduction.\n\nIn particular $S^6$ admits an integrable complex structure, together with a nonconstant holomorphic map to $\\mathbb{P}^1$.",
+   "context_md": "Borel and Serre (1953) showed that among spheres only $S^2$ and $S^6$ admit almost complex structures. Whether $S^6$ admits an integrable one, a question going back to Hopf, stayed open, with several claimed answers in both directions. Campana, Demailly and Peternell had stated that a complex structure on $S^6$ would have algebraic dimension $0$ (no nonconstant meromorphic functions); the manuscript identifies the step of their argument that fails for $X$. Engel's rewrite constructs a one-parameter family of such threefolds."
+  },
+  "ns": {
+   "title": "Finite-time blowup for forced Navier–Stokes, starting from rest",
+   "headline": "For every positive viscosity there is a smooth force, compactly supported in space and time, for which the three-dimensional Navier–Stokes equations started from rest develop unbounded velocity in finite time while the kinetic energy stays bounded.",
+   "statement_md": "For every viscosity $\\nu>0$ there exist a force $f\\in C_c^\\infty(\\mathbb{R}^3\\times(0,\\infty);\\mathbb{R}^3)$, a compact set $K\\subset\\mathbb{R}^3$, and smooth velocity and pressure fields $u,p$ on $\\mathbb{R}^3\\times[0,1)$ solving\n$$\\partial_t u+(u\\cdot\\nabla)u-\\nu\\Delta u+\\nabla p=f,\\qquad \\nabla\\cdot u=0,\\qquad u(\\cdot,0)=0,$$\nwith $u(\\cdot,t)$ and $p(\\cdot,t)$ supported in $K$ for every $t<1$, such that\n$$\\sup_{0\\le t<1}\\|u(t)\\|_{L^2(\\mathbb{R}^3)}<\\infty,\\qquad \\limsup_{t\\uparrow 1}\\|u(t)\\|_{L^\\infty(\\mathbb{R}^3)}=\\infty.$$\nConsequently there is no smooth solution on $\\mathbb{R}^3\\times[0,\\infty)$ with this force and zero initial velocity whose kinetic energy stays bounded: this is alternative (C) in Fefferman's statement of the Clay Millennium problem. Rescaling the construction into a unit cube and periodizing gives the same breakdown on $\\mathbb{T}^3=\\mathbb{R}^3/\\mathbb{Z}^3$ (Corollary 10.6), which is alternative (D).",
+   "context_md": "Fefferman's statement of the Clay Millennium problem asks for one of four alternatives: global smooth solutions on $\\mathbb{R}^3$ (A) or $\\mathbb{T}^3$ (B), or breakdown for some smooth data and force on $\\mathbb{R}^3$ (C) or $\\mathbb{T}^3$ (D). Leray (1934) constructed global weak solutions; whether smooth solutions stay smooth was open. Earlier blowup results concerned modified equations, such as Tao's averaged Navier–Stokes equation, or forced Euler and hypodissipative Navier–Stokes with forces of limited regularity (Córdoba, Martínez-Zoroa, Zheng). OpenAI announced this manuscript on September 8, 2026."
+  },
+  "ms": {
+   "title": "Interior regularity of planar Mumford–Shah minimizers",
+   "headline": "In the plane, the discontinuity set of a reduced absolute Mumford–Shah minimizer with bounded data is, near each of its points, a regular arc, a regular arc ending at that point, or three regular arcs meeting at 120 degrees.",
+   "statement_md": "Let $\\Omega\\subset\\mathbb{R}^2$ be a bounded Lipschitz domain, $g\\in L^\\infty(\\Omega)$, and\n$$F_g(u,K)=\\int_{\\Omega\\setminus K}|\\nabla u|^2\\,dx+\\mathcal{H}^1(K)+\\int_\\Omega|u-g|^2\\,dx$$\nfor $K\\subset\\Omega$ relatively closed with $\\mathcal{H}^1(K)<\\infty$ (no rectifiability assumed) and $u\\in L^2(\\Omega)\\cap W^{1,2}(\\Omega\\setminus K)$. Let $(u,K)$ be an absolute minimizer (no competitor that differs from it only on a compact subset of $\\Omega$ has smaller energy there) which is reduced ($K$ has positive length in every disk centred on $K$ and compactly contained in $\\Omega$). Then, for some $\\alpha>0$, every $x\\in K$ has a neighbourhood in which $K$ is a single $C^{1,\\alpha}$ arc through $x$, a single $C^{1,\\alpha}$ arc ending at $x$, or three $C^{1,\\alpha}$ arcs meeting only at $x$ at angles of $120^\\circ$. Moreover, only finitely many connected components of $K$ meet any open $U\\Subset\\Omega$, and $\\nabla u\\in L^{4,\\infty}_{\\mathrm{loc}}(\\Omega)$.",
+   "context_md": "Mumford and Shah introduced the functional in 1989 as a model for image segmentation and conjectured that the discontinuity set of a minimizer consists of regular arcs, with only free endpoints and triple junctions at $120^\\circ$. After the existence theory of De Giorgi, Carriero and Leaci (1989), the work of Bonnet, David, Ambrosio–Fusco–Pallara, Bonnet–David, David–Léger and De Lellis–Focardi reduced the conjecture to classifying blow-up limits; the remaining case was a limit set with connected complement and possibly bounded components. Both the OpenAI manuscript and Deangelis's paper exclude such components by translating a compact piece of the set."
+  },
+  "on-decay": {
+   "title": "Exponential decay in the two-dimensional $O(n)$ model, $n\\ge 3$",
+   "headline": "For every $n\\ge 3$ and every positive temperature, spin correlations in the two-dimensional nearest-neighbour $O(n)$ model decay exponentially with distance, as Polyakov predicted in 1975.",
+   "statement_md": "Let $G=(V,E)$ be a finite subgraph of the square lattice $\\mathbb{Z}^2$ with nearest-neighbour edges, and let $b=(b_e)_{e\\in E}$ satisfy $0\\le b_e\\le\\beta$. Consider the free-boundary measure on spins $\\sigma_x\\in\\mathbb{S}^{n-1}$\n$$d\\mu_{G,b}(\\sigma)=\\frac{1}{Z_{G,b}}\\exp\\Big(\\sum_{\\{x,y\\}\\in E} b_{xy}\\,\\sigma_x\\cdot\\sigma_y\\Big)\\prod_{x\\in V}d\\omega(\\sigma_x),$$\nwhere $\\omega$ is the uniform probability measure on $\\mathbb{S}^{n-1}$.\n\n**Theorem.** For every integer $n\\ge 3$ and every finite $\\beta>0$ there are constants $A<\\infty$ and $m>0$, depending only on $n$ and $\\beta$, such that for every such $G$, every $b\\in[0,\\beta]^E$ and all $x,y\\in V$,\n$$0\\le\\langle\\sigma_x\\cdot\\sigma_y\\rangle_{G,b}\\le A\\,e^{-m\\|x-y\\|_2}.$$\nConsequently every subsequential infinite-volume limit of the free-boundary measures on the boxes $[-L,L]^2$ with constant coupling $\\beta$ satisfies the same bound.",
+   "context_md": "The Mermin–Wagner theorem excludes spontaneous magnetization in two dimensions but not slow decay; for $n=2$ correlations decay only polynomially at low temperature (Fröhlich–Spencer). In 1975 Polyakov predicted, by a renormalization-group argument, exponential decay at every temperature for $n\\ge 3$. Rigorous results covered high temperature (Aizenman–Simon) and large $n$ (Kupiainen); Aru, Garban and Sepúlveda listed the all-temperature statement as open in 2025. The 20-page proof does not use the renormalization group: it combines a fourth-order rotation inequality for the partition function with a sign-cluster representation."
+  },
+  "on-family": {
+   "title": "Massive continuum limit of the $O(3)$ model and exact mass asymptotics for $O(4)$",
+   "headline": "Five manuscripts construct the massive continuum limit of the two-dimensional $O(3)$ model, show that its lowest mass is an isolated particle, find the exact low-temperature mass of the lattice $O(4)$ model, and prove exponential decay for all $O(n)$, $n\\ge 3$.",
+   "statement_md": "All concern the nearest-neighbour model on $\\mathbb{Z}^2$ with spins in $\\mathbb{S}^{n-1}$ at inverse temperature $\\beta$.\n\n- **$O(3)$ continuum limit.** Rescaled by the susceptibility and the second-moment correlation length, the spin field converges as $\\beta\\to\\infty$ through all real values. The limit satisfies the Osterwalder–Schrader axioms, has a unique vacuum and a positive mass gap, and is non-Gaussian (nonzero connected four-point function).\n- **Particle pole.** The two-point spectral measure of this field is $Z\\,\\delta_{m_1^2}+\\rho_{\\mathrm{rest}}$ with $Z>0$ and $\\operatorname{supp}\\rho_{\\mathrm{rest}}\\subset[(m_1+\\delta)^2,\\infty)$, $\\delta>0$.\n- **$O(4)$ mass.** The full transfer-operator gap is positive for every $\\beta>0$, and\n$$m_{\\mathrm{lat}}(\\beta)\\sim 32\\,e^{\\pi/4-1/2}\\sqrt{\\beta}\\,e^{-\\pi\\beta}\\qquad(\\beta\\to\\infty).$$\n- **$O(n)$, $n\\ge 3$.** Spin correlations decay exponentially at every $\\beta<\\infty$.",
+   "context_md": "Polyakov (1975) predicted that for $n\\ge 3$ the model is massive at every temperature, with correlation length growing exponentially in $\\beta$ (asymptotic freedom). The expected continuum theory is described by the Zamolodchikovs' factorized S-matrix, and Hasenfratz, Maggiore and Niedermayer computed the exact mass-to-$\\Lambda$ ratio for $O(3)$ and $O(4)$ non-rigorously from the Bethe ansatz. Earlier rigorous work covered high temperature, large $n$ and hierarchical models. The four long papers rest on a renormalization-group analysis; the lattice decay paper does not."
+  },
+  "kakeya-079": {
+   "title": "Local smoothing for the wave equation in all dimensions",
+   "headline": "The manuscript proves Sogge's local smoothing conjecture for the Euclidean wave equation in every dimension and deduces the Bochner–Riesz conjecture, the Kakeya maximal conjecture, and Fourier restriction estimates in the interior of the conjectured range.",
+   "statement_md": "Let $U(t)=e^{-it\\sqrt{-\\Delta}}$ be the half-wave propagator on $\\mathbb{R}^n$ and $s_+(p)=\\max\\{0,\\tfrac{n-1}{2}-\\tfrac{n}{p}\\}$. For $n\\ge 2$, $2\\le p<\\infty$ and $\\varepsilon>0$,\n$$\\|U(t)f\\|_{L^p(\\mathbb{R}^n\\times[1,2])}\\le C_{n,p,\\varepsilon}\\,\\|(1-\\Delta)^{(s_+(p)+\\varepsilon)/2}f\\|_{L^p(\\mathbb{R}^n)}.$$\nAs consequences the manuscript obtains: the Bochner–Riesz means are bounded on $L^p(\\mathbb{R}^n)$ for $\\alpha>\\max\\{0,n|\\tfrac1p-\\tfrac12|-\\tfrac12\\}$; the extension operator of $S^{n-1}$ maps $L^a\\to L^b(\\mathbb{R}^n)$ whenever $b>\\tfrac{2n}{n-1}$ and $b>\\tfrac{n+1}{n-1}a'$; and the Kakeya maximal bound $\\|K_\\delta f\\|_{L^n(S^{n-1})}\\le C_n[\\log(2/\\delta)]^{2(n-1)/n}\\|f\\|_{L^n(\\mathbb{R}^n)}$. In particular every set in $\\mathbb{R}^n$ containing a unit segment in every direction has Hausdorff dimension $n$.",
+   "context_md": "Sogge proposed the local smoothing conjecture in 1991; it implies the Bochner–Riesz and hence the restriction and Kakeya conjectures. It was known for $n=2$ (Guth–Wang–Zhang, 2020) and, by Bourgain–Demeter decoupling, for $p\\ge 2(n+1)/(n-1)$. The proof is built on a conserved current for the wave continued in an imaginary direction along light rays, combined with a determinant (Monge–Ampère type) equation on fibers. A companion manuscript in the same family treats $n=3$, $p=3$ by another method. A Lean formalization of the main statements is available."
+  },
+  "kakeya-074": {
+   "title": "The Kakeya maximal conjecture in three dimensions; Kakeya sets in four dimensions",
+   "headline": "Two manuscripts prove the Kakeya maximal conjecture in three dimensions and the Hausdorff-dimension Kakeya conjecture in four dimensions.",
+   "statement_md": "For $\\omega\\in S^{n-1}$ let $K_\\delta f(\\omega)=\\sup_{a}|T_\\delta(a,\\omega)|^{-1}\\int_{T_\\delta(a,\\omega)}|f|$, the supremum over unit tubes of radius $\\delta$ with axis direction $\\omega$.\n\n**(1)** In $\\mathbb{R}^3$: for every $\\varepsilon>0$ there is $C_\\varepsilon$ with $\\|K_\\delta f\\|_{L^3(S^2)}\\le C_\\varepsilon\\,\\delta^{-\\varepsilon}\\|f\\|_{L^3(\\mathbb{R}^3)}$ for all $0<\\delta<1$.\n\n**(2)** If $K\\subset\\mathbb{R}^4$ contains a unit line segment in every direction, then $\\dim_H K=4$. No measurability or compactness of $K$ is assumed.",
+   "context_md": "Wang and Zahl proved in 2025 that Kakeya sets in $\\mathbb{R}^3$ have full Hausdorff dimension; the maximal version needs the sharp dependence on how densely each tube is filled, which their set estimate did not give. In $\\mathbb{R}^4$ the best previous Hausdorff bound was about $3.059$ (Katz–Zahl). Both manuscripts work within the multiscale tube-geometry tradition, using the Guth–Wang–Zahl volume estimate as an input."
+  },
+  "kakeya-077": {
+   "title": "Fourier restriction for positively curved surfaces in $\\mathbb{R}^3$",
+   "headline": "Two manuscripts prove the Fourier restriction conjecture in three dimensions for the sphere with bounded data and, in diagonal form, for compact positively curved surfaces.",
+   "statement_md": "For a compact smooth surface $\\Sigma\\subset\\mathbb{R}^3$ with surface measure $\\sigma$, let $E_\\Sigma f(x)=\\int_\\Sigma f(\\xi)e^{2\\pi i x\\cdot\\xi}\\,d\\sigma(\\xi)$.\n\n**(1)** For the unit sphere and every $p>3$: $\\|E_{S^2}g\\|_{L^p(\\mathbb{R}^3)}\\le C_p\\|g\\|_{L^\\infty(S^2)}$. The range is sharp ($E1\\notin L^3$).\n\n**(2)** If $\\Sigma$ is positively curved, possibly with smooth boundary, then for every $3<p<\\infty$: $\\|E_\\Sigma f\\|_{L^p(\\mathbb{R}^3)}\\le C_{\\Sigma,p}\\|f\\|_{L^p(\\Sigma)}$. For the compact paraboloid this gives $\\|e^{it\\Delta}f\\|_{L^p(\\mathbb{R}^2\\times[0,1])}\\lesssim\\|f\\|_{W^{s,p}(\\mathbb{R}^2)}$ for $3<p<\\infty$, $s>2-6/p$.",
+   "context_md": "Stein's restriction conjecture for $S^2$ predicts exactly the range $p>3$; it implies the Kakeya conjecture in $\\mathbb{R}^3$. Previous bounds were $p>13/4$ (Guth, polynomial partitioning, 2016), $p>42/13$ for the paraboloid (Wang) and $p>22/7$ (Wang–Wu). The first manuscript propagates an ellipse-weighted concentration quantity (an \"elliptic capacity\") of wave packets across scales, using Bourgain–Demeter decoupling and the Ren–Wang Furstenberg estimate."
+  },
+  "opalg-294": {
+   "title": "A counterexample to Kaplansky’s quasitrace conjecture",
+   "headline": "There is a separable unital C*-algebra that has normalized 2-quasitraces, none of which is a trace.",
+   "statement_md": "There exist a separable unital complex $C^*$-algebra $A$ that admits a normalized 2-quasitrace, and positive contractions $a,b\\in A$, such that every normalized 2-quasitrace $\\tau$ on $A$ satisfies\n$$\\tau(a+b)-\\tau(a)-\\tau(b)\\ \\ge\\ \\tfrac{1}{144}.$$\nHence no normalized 2-quasitrace on $A$ is additive, and $A$ has no tracial state. Consequences: there are two unital simple stably finite $C^*$-algebras whose minimal tensor product is properly infinite, one of them $C_r^*(\\mathbb F_2)$; there is a separable unital stably finite $C^*$-algebra with no tracial state; and, through known equivalences, there is a type $\\mathrm{II}_1$ AW$^*$-factor that is not a von Neumann algebra.",
+   "context_md": "Kaplansky introduced AW$^*$-algebras in 1951 and asked whether every AW$^*$-factor of type $\\mathrm{II}_1$ is a von Neumann algebra; by work of Blackadar and Handelman this is equivalent to asking whether every 2-quasitrace on a unital $C^*$-algebra is a trace. Haagerup proved that this holds for exact $C^*$-algebras (first draft 1991, published 2014), so any counterexample must be nonexact. Milhøj and Rørdam showed the problem equivalent to whether minimal tensor products of unital simple stably finite $C^*$-algebras stay stably finite."
+  },
+  "opalg-287": {
+   "title": "The free group factors are isomorphic",
+   "headline": "The free group factors $L(\\mathbb F_2)$ and $L(\\mathbb F_3)$ are isomorphic, so all interpolated free group factors are isomorphic.",
+   "statement_md": "For every integer $n\\ge 3$ there is a unital normal trace-preserving $*$-isomorphism $L(\\mathbb F_n)\\cong L(\\mathbb F_{n+1})$, and there is such an isomorphism\n$$L(\\mathbb F_2)\\cong L(\\mathbb F_3).$$\nCombined with the Dykema–Rădulescu dichotomy, this gives $L(\\mathbb F_r)\\cong L(\\mathbb F_s)$ for all $1<r,s\\le\\infty$ (interpolated free group factors, including $L(\\mathbb F_\\infty)$), and the fundamental group of this factor is $\\mathbb R_{>0}$. The manuscript also shows that Voiculescu's free entropy dimensions $\\delta,\\delta_0,\\delta^*,\\delta^\\star$ are not invariants of the generated von Neumann algebra: each takes every integer value $n\\ge 2$ on suitable finite self-adjoint generating tuples of $L(\\mathbb F_2)$.",
+   "context_md": "Murray and von Neumann introduced the group factors $L(\\mathbb F_n)$; whether $L(\\mathbb F_m)\\cong L(\\mathbb F_n)$ for distinct $m,n\\ge 2$ (a question credited to Kadison) became a central problem on finite factors. Through Voiculescu's free probability, Rădulescu and Dykema constructed interpolated free group factors $L(\\mathbb F_r)$, $1<r\\le\\infty$, and showed they are either all isomorphic or pairwise non-isomorphic. Non-isomorphism was widely expected, and free entropy dimension was developed in part to prove it."
+  },
+  "opalg-296": {
+   "title": "Every separable $\\mathrm{II}_1$ factor is singly generated",
+   "headline": "Every type $\\mathrm{II}_1$ factor with separable predual is generated by a single operator; this resolves the generator problem for von Neumann algebras with separable predual.",
+   "statement_md": "Let $P\\subset M$ be an irreducible inclusion ($P'\\cap M=\\mathbb C1$) of type $\\mathrm{II}_1$ factors, with $M$ of separable predual. Then\n$$\\{u\\in\\mathcal U(M):\\ W^*(P,u)=M\\}$$\nis a dense $G_\\delta$ subset of the unitary group $\\mathcal U(M)$ for the trace 2-norm topology. Consequently every type $\\mathrm{II}_1$ factor $M$ with separable predual is generated by two self-adjoint elements, equivalently $M=W^*(x)$ for a single $x\\in M$. Combined with Willig's direct-integral reduction to $\\mathrm{II}_1$ factors, this gives single generation of every von Neumann algebra with separable predual.",
+   "context_md": "The generator problem, from Kadison's 1967 problem list, asks whether every von Neumann algebra with separable predual is generated by one operator. The type I, hyperfinite and properly infinite cases were settled by Pearcy, Suzuki–Saitô and Wogen, and Willig reduced the general case to $\\mathrm{II}_1$ factors. Before this manuscript, single generation of $\\mathrm{II}_1$ factors was known only under extra structure, for example tensor products (Behncke), Cartan subalgebras (Popa) and property $\\Gamma$ (Ge–Popa)."
+  },
+  "tri-ss": {
+   "title": "The triangular lattice minimizes the planar Coulomb renormalized energy",
+   "headline": "Among all admissible configurations of planar point charges with a unit neutralizing background, the triangular lattice of covolume one minimizes the Sandier–Serfaty renormalized energy.",
+   "statement_md": "Let $\\Lambda\\subset\\mathbb{R}^2$ be a locally finite set of distinct points with $\\sup_{R>1}\\#(\\Lambda\\cap B_R)/|B_R|<\\infty$, and let $E$ be a vector field with $\\operatorname{div}E=2\\pi\\big(\\sum_{p\\in\\Lambda}\\delta_p-1\\big)$ and $\\operatorname{curl}E=0$. Its renormalized energy is\n$$W(E)=\\limsup_{R\\to\\infty}\\frac{1}{|K_R|}\\lim_{\\eta\\downarrow 0}\\Big(\\frac12\\int_{\\mathbb{R}^2\\setminus\\bigcup_{p}B(p,\\eta)}\\chi_R|E|^2+\\pi\\log\\eta\\sum_{p\\in\\Lambda}\\chi_R(p)\\Big),$$\nwhere the $\\chi_R$ are smooth cutoffs of the squares $K_R=[-R,R]^2$. The manuscript proves that $W(E)\\ge W(E_\\triangle)$, where $E_\\triangle$ is the periodic field generated by the triangular lattice of covolume one, and that this value is finite. Combined with the Bétermin–Sandier equivalence, this gives the Brauchart–Hardin–Saff conjecture on the linear term in the minimal logarithmic energy of $n$ points on the unit sphere $S^2$.",
+   "context_md": "Sandier and Serfaty introduced $W$ (Comm. Math. Phys. 2012) to describe vortex lattices in the Ginzburg–Landau model. They showed that the triangular lattice is the best lattice and conjectured that it minimizes $W$ over all configurations. Bétermin and Sandier showed that this conjecture is equivalent to the Brauchart–Hardin–Saff conjecture on the sphere. Petrache and Serfaty showed that it would follow from the Cohn–Kumar conjecture. The manuscript argues directly: it reduces the problem to point configurations on square tori and compares Voronoi cells with the hexagonal cell, using rigorous interval arithmetic."
+  },
+  "tri-uo": {
+   "title": "Universal optimality of the triangular lattice in the plane",
+   "headline": "Among planar point configurations of density one, the triangular lattice has the least energy per point for every completely monotone interaction of squared distance.",
+   "statement_md": "Let $A$ be the triangular lattice of covolume one, and let $C\\subset\\mathbb{R}^2$ be a locally finite set with $\\#(C\\cap B_R)/(\\pi R^2)\\to 1$ as $R\\to\\infty$. Let $g:(0,\\infty)\\to[0,\\infty)$ be smooth and completely monotone ($(-1)^r g^{(r)}\\ge 0$ for all $r\\ge 0$), and set $E_g(C)=\\liminf_{R\\to\\infty}\\frac{1}{\\#(C\\cap B_R)}\\sum_{x\\ne y\\in C\\cap B_R} g(|x-y|^2)$. The manuscript proves that\n$$E_g(C)\\;\\ge\\;\\sum_{a\\in A\\setminus\\{0\\}} g(|a|^2)=E_g(A)\\quad\\text{in }[0,\\infty].$$\nThis covers all Gaussians and all inverse powers $t^{-p}$, $p>0$. The proof constructs, for each Gaussian, a sharp Fourier auxiliary function (a linear programming bound). As consequences, the triangular lattice also minimizes the planar logarithmic and Riesz ($0<s<2$) renormalized energies and the corresponding jellium energies.",
+   "context_md": "Cohn and Kumar (J. Amer. Math. Soc. 2007) conjectured that the triangular, $E_8$ and Leech lattices are universally optimal. Cohn, Kumar, Miller, Radchenko and Viazovska proved the cases of dimensions 8 and 24 with sharp Gaussian auxiliary functions and Fourier interpolation. In the plane, earlier results covered competitors that were lattices (Rankin, Cassels, Ennola, Diananda; Montgomery for Gaussians) or other restricted classes. A second manuscript in the release proves the same energy theorem with a different, atomic interpolation certificate. A Lean formalization of that energy theorem is available."
+  },
+  "pi": {
+   "title": "The irrationality exponent of π is 2",
+   "headline": "The manuscript proves that for every $\\nu>2$ the inequality $|\\pi-p/q|<q^{-\\nu}$ has only finitely many solutions, so the irrationality exponent of $\\pi$ is $2$.",
+   "statement_md": "For every real $\\nu>2$ there is an integer $Q(\\nu)$ such that\n$$\\left|\\pi-\\frac{p}{q}\\right|\\ge q^{-\\nu}\\qquad\\text{for all } p,q\\in\\mathbb{Z},\\ q\\ge Q(\\nu).$$\nHence the irrationality exponent of $\\pi$ equals $2$. The threshold $Q(\\nu)$ is not effective. As a consequence, the Flint–Hills series $\\sum_{n\\ge1}1/(n^3\\sin^2 n)$ (angles in radians) converges; more generally, for $a,b>0$ the series $\\sum_{n\\ge1}1/(n^a|\\sin n|^b)$ converges if and only if $a>\\max\\{1,b\\}$.",
+   "context_md": "Mahler (1953) gave the first finite bound for the irrationality exponent $\\mu(\\pi)$ (namely $42$); successive improvements by Mignotte, Hata, Salikhov and Zeilberger–Zudilin brought it down to about $7.103$. The value $2$, which holds for almost every real number and for algebraic numbers by Roth's theorem, was conjectured. Alekseyev and Meiburg showed that convergence of the Flint–Hills series follows from $\\mu(\\pi)<5/2$. The proof compares arithmetic and analytic bounds for a nonzero interpolation determinant built along logarithmic curves. A Lean formalization of the exponent statement (not of the Flint–Hills consequence) is published."
+  },
+  "zeta5": {
+   "title": "$\\zeta(5)$ is irrational",
+   "headline": "The preprint proves that $\\zeta(5)=\\sum_{n\\ge1}n^{-5}$ is irrational, with an explicit (if large) bound on its irrationality exponent.",
+   "statement_md": "The number $\\zeta(5)=\\sum_{n\\ge1}n^{-5}$ is irrational. Moreover, there is a positive integer $b_0$ such that\n$$\\left|\\zeta(5)-\\frac{a}{b}\\right|>b^{-260}\\qquad (a\\in\\mathbb{Z},\\ b\\ge b_0),$$\nso the irrationality exponent of $\\zeta(5)$ is at most $260$ (the threshold $b_0$ is not specified). The proof constructs integer polynomials $Q_n$ of degree $37n$, obtained by normalizing Hankel determinants, with $0<Q_n(\\zeta(5))<\\exp(-139n^2/5)$ for all large $n$.",
+   "context_md": "Apéry proved in 1978 that $\\zeta(3)$ is irrational. Ball and Rivoal showed that infinitely many odd zeta values are irrational, and Zudilin that one of $\\zeta(5),\\zeta(7),\\zeta(9),\\zeta(11)$ is, but no individual odd zeta value beyond $\\zeta(3)$ was known to be irrational. Brown and Zudilin constructed rational approximations $p/q$ to $\\zeta(5)$ with $0<|\\zeta(5)-p/q|<q^{-0.86}$, which do not by themselves imply irrationality. The preprint was posted on Zenodo on 17 September 2026; a Lean formalization of its main theorem is public."
+  },
+  "bloch": {
+   "title": "Bloch’s conjecture for surfaces with $p_g=0$",
+   "headline": "The manuscript proves that on a complex projective surface with no holomorphic 2-forms, degree-zero zero-cycles up to rational equivalence are exactly described by the Albanese variety.",
+   "statement_md": "Let $S$ be a smooth connected projective complex surface with $p_g(S)=h^0(S,\\omega_S)=0$. Then the Albanese homomorphism\n$$\\mathrm{alb}_S:\\mathrm{CH}_0(S)^0\\longrightarrow\\mathrm{Alb}(S)(\\mathbb{C})$$\non integral degree-zero zero-cycles modulo rational equivalence is an isomorphism. The new theorem is the case $p_g=q=0$, with no further hypothesis: then $\\deg:\\mathrm{CH}_0(S)\\to\\mathbb{Z}$ is an isomorphism, i.e. any two points of $S$ are rationally equivalent. The remaining cases, surfaces not of general type, are the theorem of Bloch–Kas–Lieberman; for surfaces of general type, $p_g=0$ forces $q=0$.",
+   "context_md": "Mumford (1969) showed that a nonzero holomorphic 2-form makes the group of zero-cycles infinite-dimensional; Bloch conjectured the converse in the 1970s. Bloch, Kas and Lieberman (1976) proved it for surfaces of Kodaira dimension less than $2$. For surfaces of general type with $p_g=q=0$ it was known only for special families, using group actions (Inose–Mizukami, Barlow) or families of surfaces (Voisin, for Catanese and Barlow surfaces). The proof obtains a decomposition of the diagonal in $\\mathrm{CH}^2(X\\times X)_{\\mathbb{Q}}$ by virtual localization on Quot schemes."
+  }
+ }
+}

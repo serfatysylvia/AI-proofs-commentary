@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>François Charles · Irrationality and Bloch’s conjecture · AI-generated proofs commentary</title>
+<meta name="description" content="François Charles on Irrationality and Bloch’s conjecture. The manuscript proves that for every ν&gt;2 the inequality |π-p/q|&lt;q^-ν has only finitely many solutions, so the irrationality exponent of π is 2.">
+<meta property="og:title" content="François Charles · Irrationality and Bloch’s conjecture · AI-generated proofs commentary">
+<meta property="og:description" content="François Charles on Irrationality and Bloch’s conjecture. The manuscript proves that for every ν&gt;2 the inequality |π-p/q|&lt;q^-ν has only finitely many solutions, so the irrationality exponent of π is 2.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 10 of 10</p>
+  <h1>Irrationality and Bloch’s conjecture</h1>
+  <p class="byline"><a href="https://www.math.ens.psl.eu/~charles/">François Charles</a> <span class="affil">· École normale supérieure and Université Paris-Saclay</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This concerns papers #17 and #40 of the OpenAI release, as well as an AI-generated paper posted by a human on the irrationality of \(\zeta(5)\).</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proofs</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf">The irrationality exponent of \(\pi\) is 2</a> <span class="ln">(OpenAI catalogue family 017)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/017.md">Lean formalization (scope page for family 017)</a> <span class="ln">(the exponent statement)</span></span></li>
+<li><span class="kind">Reasoning</span><span><a href="https://github.com/openai/math/blob/main/reasoning_traces/irrationality-exponent-of-pi.pdf">Abridged reasoning summary for family 017</a> <span class="ln">(released by OpenAI)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://zenodo.org/records/22826419">A. Fauzan, \(\zeta(5)\) is irrational (Zenodo)</a> <span class="ln">(posted September 17, 2026)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/mo271/Zeta5">Zeta5</a> <span class="ln">(a formalization of the \(\zeta(5)\) proof)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026/paper.pdf">Bloch’s conjecture for surfaces with \(p_g=0\)</a> <span class="ln">(OpenAI catalogue family 040)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>Among the recent AI-generated papers that I spent the most time with were the ones on the irrationality measure of \(\pi\), proving that it is 2, the irrationality of \(\zeta(5)\), and Bloch’s conjecture regarding zero-cycles on algebraic surfaces. These are all extremely important results on what were considered widely open landmark questions. Each of these papers left a rather different impression. The result on \(\pi\) was very surprising, as proving irrationality measure 2 beyond algebraic numbers (treated by Roth’s theorem) and a few special cases is notoriously very difficult. While the proof as written feels somewhat opaque and ad hoc, further investigation, itself helped by LLMs, turned out to reveal that the field had been mostly subject to a psychological block: the argument can be read and described in a very elegant way inside the existing framework of Diophantine geometry. With the right point of view — that was already available to us! — it can be turned into a very general and natural statement about Diophantine approximation on algebraic groups.</p>
+<p>The \(\zeta(5)\) paper is very impressive at a technical level. It builds on seminal work of Brown–Zudilin but, as it stands, requires extreme technical ingenuity to implement their strategy. At least for me, there is still a great deal to understand and interpret, which will require a fine analysis of several key computations which seem to encode deep geometric phenomena. Tying it to recent advances in irrationality such as the work of Calegari-Dimitrov-Tang seems like a difficult and fruitful project.</p>
+<p>The paper proving the Bloch conjecture, by contrast, is surprisingly understandable — all the more surprising for a far-reaching conjecture that was understood as a gateway to a general theory of mixed motives, and had been explored through very abstract conceptual constructions. Besides its general strategy providing the relevant algebraic cycles in a natural way — that had been explored in the past few years but not with this specific goal in mind, making it very new for me — it uses a very nice and unexpected geometric trick. What I find hard to grasp is what the natural scope of the construction is. This does lead to a natural and intriguing set of research questions.</p>
+<p>The key part to me as a working mathematician is that all three papers are understandable and very readable to a human — even when, as for \(\zeta(5)\), a great deal remains to be understood — and that they contain many new and intriguing ideas. There is real mathematical pleasure in exploring them, and each of them suggests new questions, new avenues and new work to be done. Finally, they shed light on the psychological blocks that the field had been subject to: what was missing was often less a new theory than the conviction that existing frameworks could be pushed this far.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>The irrationality exponent of π is 2</h3>
+  <p class="headline">The manuscript proves that for every \(\nu&gt;2\) the inequality \(|\pi-p/q|&lt;q^{-\nu}\) has only finitely many solutions, so the irrationality exponent of \(\pi\) is \(2\).</p>
+  <div class="statement"><p>For every real \(\nu&gt;2\) there is an integer \(Q(\nu)\) such that
+\[\left|\pi-\frac{p}{q}\right|\ge q^{-\nu}\qquad\text{for all } p,q\in\mathbb{Z},\ q\ge Q(\nu).\]
+Hence the irrationality exponent of \(\pi\) equals \(2\). The threshold \(Q(\nu)\) is not effective. As a consequence, the Flint–Hills series \(\sum_{n\ge1}1/(n^3\sin^2 n)\) (angles in radians) converges; more generally, for \(a,b&gt;0\) the series \(\sum_{n\ge1}1/(n^a|\sin n|^b)\) converges if and only if \(a&gt;\max\{1,b\}\).</p></div>
+  <div class="context"><p>Mahler (1953) gave the first finite bound for the irrationality exponent \(\mu(\pi)\) (namely \(42\)); successive improvements by Mignotte, Hata, Salikhov and Zeilberger–Zudilin brought it down to about \(7.103\). The value \(2\), which holds for almost every real number and for algebraic numbers by Roth's theorem, was conjectured. Alekseyev and Meiburg showed that convergence of the Flint–Hills series follows from \(\mu(\pi)&lt;5/2\). The proof compares arithmetic and analytic bounds for a nonzero interpolation determinant built along logarithmic curves. A Lean formalization of the exponent statement (not of the Flint–Hills consequence) is published.</p></div>
+</article>
+<article class="result">
+  <h3>\(\zeta(5)\) is irrational</h3>
+  <p class="headline">The preprint proves that \(\zeta(5)=\sum_{n\ge1}n^{-5}\) is irrational, with an explicit (if large) bound on its irrationality exponent.</p>
+  <div class="statement"><p>The number \(\zeta(5)=\sum_{n\ge1}n^{-5}\) is irrational. Moreover, there is a positive integer \(b_0\) such that
+\[\left|\zeta(5)-\frac{a}{b}\right|&gt;b^{-260}\qquad (a\in\mathbb{Z},\ b\ge b_0),\]
+so the irrationality exponent of \(\zeta(5)\) is at most \(260\) (the threshold \(b_0\) is not specified). The proof constructs integer polynomials \(Q_n\) of degree \(37n\), obtained by normalizing Hankel determinants, with \(0&lt;Q_n(\zeta(5))&lt;\exp(-139n^2/5)\) for all large \(n\).</p></div>
+  <div class="context"><p>Apéry proved in 1978 that \(\zeta(3)\) is irrational. Ball and Rivoal showed that infinitely many odd zeta values are irrational, and Zudilin that one of \(\zeta(5),\zeta(7),\zeta(9),\zeta(11)\) is, but no individual odd zeta value beyond \(\zeta(3)\) was known to be irrational. Brown and Zudilin constructed rational approximations \(p/q\) to \(\zeta(5)\) with \(0&lt;|\zeta(5)-p/q|&lt;q^{-0.86}\), which do not by themselves imply irrationality. The preprint was posted on Zenodo on 17 September 2026; a Lean formalization of its main theorem is public.</p></div>
+</article>
+<article class="result">
+  <h3>Bloch’s conjecture for surfaces with \(p_g=0\)</h3>
+  <p class="headline">The manuscript proves that on a complex projective surface with no holomorphic 2-forms, degree-zero zero-cycles up to rational equivalence are exactly described by the Albanese variety.</p>
+  <div class="statement"><p>Let \(S\) be a smooth connected projective complex surface with \(p_g(S)=h^0(S,\omega_S)=0\). Then the Albanese homomorphism
+\[\mathrm{alb}_S:\mathrm{CH}_0(S)^0\longrightarrow\mathrm{Alb}(S)(\mathbb{C})\]
+on integral degree-zero zero-cycles modulo rational equivalence is an isomorphism. The new theorem is the case \(p_g=q=0\), with no further hypothesis: then \(\deg:\mathrm{CH}_0(S)\to\mathbb{Z}\) is an isomorphism, i.e. any two points of \(S\) are rationally equivalent. The remaining cases, surfaces not of general type, are the theorem of Bloch–Kas–Lieberman; for surfaces of general type, \(p_g=0\) forces \(q=0\).</p></div>
+  <div class="context"><p>Mumford (1969) showed that a nonzero holomorphic 2-form makes the group of zero-cycles infinite-dimensional; Bloch conjectured the converse in the 1970s. Bloch, Kas and Lieberman (1976) proved it for surfaces of Kodaira dimension less than \(2\). For surfaces of general type with \(p_g=q=0\) it was known only for special families, using group actions (Inose–Mizukami, Barlow) or families of surfaces (Voisin, for Catanese and Barlow surfaces). The proof obtains a decomposition of the diagonal in \(\mathrm{CH}^2(X\times X)_{\mathbb{Q}}\) by virtual localization on Quot schemes.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/2210.03391">F. Brown and W. Zudilin, On cellular rational approximations to \(\zeta(5)\) (arXiv:2210.03391)</a></span></li>
+<li><span><a href="https://arxiv.org/abs/2408.15403">F. Calegari, V. Dimitrov and Y. Tang, The linear independence of \(1\), \(\zeta(2)\), and \(L(2,\chi_{-3})\) (arXiv:2408.15403)</a></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="leble-crystallization.html"><span class="dir">&larr; Previous</span><span class="t">Crystallization for 2D logarithmic interactions</span><span class="w">Thomas Leblé</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

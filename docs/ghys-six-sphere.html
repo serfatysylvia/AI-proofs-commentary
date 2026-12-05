@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Étienne Ghys · The complex structure on S⁶ · AI-generated proofs commentary</title>
+<meta name="description" content="Étienne Ghys on The complex structure on S⁶. The six-sphere carries an integrable complex structure: an explicit compact complex threefold, fibred over the Riemann sphere with complex 2-tori as general fibres, is diffeomorphic to S⁶.">
+<meta property="og:title" content="Étienne Ghys · The complex structure on S⁶ · AI-generated proofs commentary">
+<meta property="og:description" content="Étienne Ghys on The complex structure on S⁶. The six-sphere carries an integrable complex structure: an explicit compact complex threefold, fibred over the Riemann sphere with complex 2-tori as general fibres, is diffeomorphic to S⁶.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 01 of 10</p>
+  <h1>The complex structure on \(\mathbb{S}^6\)</h1>
+  <p class="byline"><a href="https://perso.ens-lyon.fr/ghys/">Étienne Ghys</a> <span class="affil">· CNRS and ENS de Lyon</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This proof was obtained by Levent Alpöge working with Claude’s Fable and announced on August 23, 2026. It shows that there exists a complex structure on the sphere \(\mathbb{S}^6\). Philip Engel published a human-rewritten version of the proof.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The proof</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://alpo.ge/s6.pdf">Claude and L. Alpöge, A compact complex threefold fibred by tori over the projective line, and the six-sphere</a> <span class="ln">(108 pages, on Alpöge's website)</span></span></li>
+<li><span class="kind">Announcement</span><span><a href="https://x.com/__alpoge__/status/2091639597193368014">Announcement by Levent Alpöge on X</a> <span class="ln">(August 23, 2026)</span></span></li>
+<li><span class="kind">Human write-up</span><span><a href="https://arxiv.org/abs/2609.38442">P. Engel, Complex structures on \(S^6\) (arXiv:2609.38442)</a> <span class="ln">(25 pages)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/plby/HopfProblem">B. Alexeev, HopfProblem</a> <span class="ln">(formal proof that the 6-sphere admits a complex manifold structure)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>The Riemann sphere is one of the most familiar objects in mathematics. It is simply an ordinary sphere, but one that can be viewed in two different ways. To a classical geometer, it is a two-dimensional real surface. To a complex analyst, it is a Riemann surface of complex dimension one. Locally, one can use complex coordinates on it, and the changes of coordinates are holomorphic functions. This dual nature is the source of extraordinary mathematical richness.</p>
+<p>A natural question then arises: can the same thing be done with higher-dimensional spheres? Can a sphere be equipped with an atlas of charts taking values in a complex space, in such a way that the transition maps are holomorphic? One restriction is immediately obvious: the real dimension must be even. But a much deeper obstruction appears when one examines the tangent bundle. For a manifold to be complex, it must be possible to define, on each of its tangent spaces, a linear operator whose square is minus the identity, varying continuously from point to point. This is called an almost complex structure. This condition is necessary, but it is not sufficient. An almost complex structure does not always arise from genuine complex coordinates. An additional property is required, known as integrability.</p>
+<p>Now, a classical but far from easy theorem states that, among all spheres, only those of dimensions two and six can admit an almost complex structure. The two-dimensional sphere is already a complex manifold: it is our Riemann sphere. The six-dimensional sphere, meanwhile, does indeed admit an almost complex structure, related to the existence of the octonions, which extend the complex numbers and the quaternions. But no one knew whether this structure, or some other one, could be integrable.</p>
+<p>For decades, the six-dimensional sphere thus remained an enigma. Many geometers tried to prove that it could not be complex, but never succeeded. Others tried to construct a complex structure, with equally little success. Toward the end of his life, Michael Atiyah even announced that he had solved the problem. But his argument did not withstand scrutiny.</p>
+<p>It was also known that any possible complex structure on this sphere could not be algebraic: it could not arise from a system of complex polynomial equations. Several results imposed other severe restrictions. In particular, a paper by Frédéric Campana, Jean-Pierre Demailly, and Thomas Peternell seemed to rule out the existence of nonconstant meromorphic functions—that is, geometrically, nonconstant holomorphic maps to the Riemann sphere.</p>
+<p>It was against this background that, in the summer of 2026, a stunning announcement appeared. The mathematician Levent Alpöge, working at Anthropic, presented a construction developed with the help of the Claude artificial intelligence system that would endow the six-dimensional sphere with a genuine complex structure. Soon afterward, work carried out at OpenAI helped formalize certain aspects of the proof. Philip Engel then published a new presentation of the construction, one more directly accessible to geometers. The surprise lay not only in the claimed existence of a complex structure. The constructed manifold also possessed a nonconstant holomorphic map to the Riemann sphere—precisely the phenomenon that earlier results had seemed to rule out.</p>
+<p>How can such a construction be possible? The general idea is remarkably elegant. It consists in building a complex manifold of dimension three—that is, six real dimensions—by assembling simpler complex objects.</p>
+<p>One begins with a Riemann sphere from which a few points have been removed. This punctured sphere can be described using hyperbolic geometry, as the quotient of the unit disk by a suitably chosen group. The arithmetic groups involved in this description make it possible to control the construction with great precision. Above each point of this punctured sphere, one places a complex torus of dimension two. To visualize such a torus, one can start with two-dimensional complex space, or four-dimensional real space, and identify points that differ by an element of a certain lattice.</p>
+<p>But the tori constructed in this way are not all identical. Their period lattices vary with the point of the sphere over which they lie. In this way, one obtains a family of complex tori organized into a fibration. The total space naturally has three complex dimensions: one from the base and two from the fibers.</p>
+<p>An essential difficulty remains. We removed several points from the original sphere. What happens as we approach them? How can the construction be extended over these missing points? One must understand how the tori degenerate and how the total space can be completed without destroying its complex structure. This is a delicate geometric operation, in which the particular nature of the groups and lattices being used plays a decisive role.</p>
+<p>Once these singular points have been dealt with, one obtains a compact complex manifold of dimension three. But there is still no guarantee that it is a sphere. This is where algebraic topology enters the picture. One must calculate the topological invariants of the space that has been constructed, prove that it is simply connected, and determine its homology groups. These calculations ultimately make it possible, using classification theorems for manifolds in higher dimensions, to recognize the space as a six-dimensional sphere.</p>
+<p>The result is striking. We began with a family of complex tori—objects with rich and complicated topology—and their assembly ultimately produces a space whose topology is that of a sphere. The complexity of the fibers seems to dissolve into the simplicity of the whole.</p>
+<p>Naturally, the proposed proofs must still be examined with all the necessary rigor, as must their compatibility with earlier theorems. An announcement, even one accompanied by a detailed construction and computer verification, is not yet equivalent to a result definitively accepted by the mathematical community. But the story is already remarkable for the nature of the ideas involved. For decades, geometers had primarily tried to understand why the six-dimensional sphere could not be complex. The proposed construction approaches the problem from the opposite direction: it first builds a complex manifold, and then proves that it is topologically a sphere.</p>
+<p>Artificial intelligence plays a particularly interesting role here. This is not simply a matter of calculating faster, nor of mechanically checking thousands of cases. It is a matter of proposing an unexpected mathematical architecture, bringing together hyperbolic geometry, arithmetic groups, complex tori, and algebraic topology. If this discovery withstands every verification, it will represent not only the solution of a longstanding problem, but also a particularly striking example of how artificial intelligence can help renew the mathematical imagination.</p>
+  </article>
+  <details class="original" lang="fr">
+  <summary>Texte original en français</summary>
+  <p>La sphère de Riemann est l’un des objets les plus familiers des mathématiciens. Il s’agit tout simplement d’une sphère ordinaire, mais que l’on peut regarder de deux façons différentes. Pour un géomètre classique, c’est une surface réelle de dimension deux. Pour un analyste complexe, c’est une surface de Riemann de dimension complexe un. Localement, on peut y utiliser des coordonnées complexes, et les changements de coordonnées sont des fonctions holomorphes. Cette double nature est à l’origine d’une extraordinaire richesse mathématique.</p>
+<p>Une question se pose alors naturellement : peut-on faire la même chose avec des sphères de dimension supérieure ? Peut-on munir une sphère d’un atlas de cartes à valeurs dans un espace complexe, de telle sorte que les changements de cartes soient holomorphes ? Une première restriction est évidente : la dimension réelle doit être paire. Mais une obstruction beaucoup plus profonde apparaît lorsqu’on examine le fibré tangent. Pour qu’une variété soit complexe, il faut pouvoir définir, dans chacun de ses espaces tangents, un opérateur linéaire dont le carré soit égal à moins l’identité, et cela de manière continue d’un point à l’autre. On appelle cela une structure presque complexe. Cette condition est nécessaire, mais elle n’est pas suffisante. Une structure presque complexe n’est pas toujours issue de véritables coordonnées complexes. Il lui manque une propriété supplémentaire, appelée intégrabilité.</p>
+<p>Or, un théorème (classique mais pas facile) affirme que, parmi toutes les sphères, seules celles de dimensions deux et six peuvent posséder une structure presque complexe. La sphère de dimension deux est déjà une variété complexe : c’est notre sphère de Riemann. Quant à la sphère de dimension six, elle possède effectivement une structure presque complexe, liée à l’existence des octonions, qui prolongent les nombres complexes et les quaternions. Mais personne ne savait si cette structure, ou une autre, pouvait être intégrable.</p>
+<p>Pendant des décennies, la sphère de dimension six est ainsi demeurée une énigme. Beaucoup de géomètres ont essayé de démontrer qu’elle ne pouvait pas être complexe, sans jamais y parvenir. D’autres ont cherché à construire une structure complexe, avec aussi peu de succès. Vers la fin de sa vie, Michael Atiyah annonça même avoir résolu le problème. Mais son argument ne résista pas à l’examen.</p>
+<p>On savait également qu’une éventuelle structure complexe sur cette sphère ne pourrait pas être algébrique : elle ne pourrait pas provenir d’un système d’équations polynomiales complexes. Plusieurs résultats imposaient d’autres restrictions sévères. En particulier, un article de Frédéric Campana, Jean-Pierre Demailly et Thomas Peternell semblait exclure l’existence de fonctions méromorphes non constantes, c’est-à-dire, géométriquement, d’applications holomorphes non constantes vers la sphère de Riemann.</p>
+<p>C’est dans ce contexte qu’est survenue, à l’été 2026, une annonce stupéfiante. Le mathématicien Levent Alpöge, travaillant chez Anthropic, présenta une construction élaborée avec l’aide de l’intelligence artificielle Claude, qui donnerait à la sphère de dimension six une véritable structure complexe. Peu après, des travaux menés chez OpenAI contribuèrent à formaliser certains aspects de la démonstration. Puis Philip Engel publia une nouvelle présentation, plus directement accessible aux géomètres, de cette construction. La surprise ne venait pas seulement de l’existence annoncée d’une structure complexe. La variété construite possédait également une application holomorphe non constante vers la sphère de Riemann, précisément le phénomène que les résultats antérieurs semblaient interdire.</p>
+<p>Comment une telle construction est-elle possible ? L’idée générale est d’une remarquable élégance. Elle consiste à fabriquer une variété complexe de dimension trois, soit six dimensions réelles, en assemblant des objets complexes plus simples.</p>
+<p>On commence par une sphère de Riemann dont on retire quelques points. Cette sphère privée de ses points exceptionnels peut être décrite à l’aide de la géométrie hyperbolique, comme quotient du disque unité par un groupe convenablement choisi. Les groupes arithmétiques qui interviennent dans cette description permettent de contrôler très précisément la construction. Au-dessus de chaque point de cette sphère épointée, on place un tore complexe de dimension deux. Pour se représenter un tel tore, on peut partir de l’espace complexe à deux dimensions, soit quatre dimensions réelles, et identifier les points qui diffèrent d’un élément d’un certain réseau.</p>
+<p>Mais les tores ainsi construits ne sont pas tous identiques. Leurs réseaux de périodes varient avec le point de la sphère au-dessus duquel ils se trouvent. On obtient de cette manière une famille de tores complexes, organisée en une fibration. L’espace total possède naturellement trois dimensions complexes : une pour la base et deux pour les fibres.</p>
+<p>Reste une difficulté essentielle. Nous avons retiré quelques points de la sphère de départ. Que se passe-t-il lorsqu’on s’en approche ? Comment prolonger la construction au-dessus de ces points manquants ? Il faut alors comprendre comment les tores dégénèrent et comment on peut compléter l’espace total sans détruire sa structure complexe. C’est une opération géométrique délicate, dans laquelle la nature particulière des groupes et des réseaux utilisés joue un rôle décisif.</p>
+<p>Une fois ces points singuliers traités, on obtient une variété complexe compacte de dimension trois. Mais rien ne garantit encore qu’elle soit une sphère. C’est ici qu’intervient la topologie algébrique. Il faut calculer les invariants topologiques de l’espace construit, établir qu’il est simplement connexe et déterminer ses groupes d’homologie. Ces calculs permettent finalement, grâce aux théorèmes de classification des variétés en grande dimension, de reconnaître une sphère de dimension six.</p>
+<p>Le résultat est saisissant. On est parti d’une famille de tores complexes, objets qui possèdent une topologie riche et compliquée, et leur assemblage donne finalement un espace dont la topologie est celle d’une sphère. La complexité des fibres semble s’effacer dans la simplicité de l’ensemble.</p>
+<p>Il reste naturellement à examiner avec toute la rigueur nécessaire les démonstrations proposées, ainsi que leur compatibilité avec les théorèmes antérieurs. Une annonce, même accompagnée d’une construction détaillée et de vérifications informatiques, n’est pas encore l’équivalent d’un résultat définitivement accepté par la communauté mathématique. Mais cette histoire est déjà remarquable par la nature des idées mises en jeu. Pendant des décennies, les géomètres avaient surtout cherché à comprendre pourquoi la sphère de dimension six ne pourrait pas être complexe. La construction proposée prend le problème dans l’autre sens : elle fabrique d’abord une variété complexe, puis démontre qu’elle est topologiquement une sphère.</p>
+<p>Et l’intelligence artificielle intervient ici d’une manière particulièrement intéressante. Il ne s’agit pas seulement de calculer plus vite, ni de vérifier mécaniquement des milliers de cas. Il s’agit de proposer une architecture mathématique inattendue, faisant dialoguer géométrie hyperbolique, groupes arithmétiques, tores complexes et topologie algébrique. Si cette découverte résiste à toutes les vérifications, elle constituera non seulement la résolution d’un problème ancien, mais aussi un exemple particulièrement frappant de la manière dont l’intelligence artificielle peut contribuer à renouveler l’imagination mathématique.</p>
+</details>
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>A complex structure on the six-sphere</h3>
+  <p class="headline">The six-sphere carries an integrable complex structure: an explicit compact complex threefold, fibred over the Riemann sphere with complex 2-tori as general fibres, is diffeomorphic to \(S^6\).</p>
+  <div class="statement"><p>There is a compact complex manifold \(X\) of complex dimension 3, with a surjective holomorphic map \(f\colon X\to\mathbb{P}^1\) with connected fibres, such that:</p>
+<ul><li>away from three points of \(\mathbb{P}^1\) the fibres of \(f\) are complex 2-tori; the three special fibres are a degenerate surface obtained from the degree-6 del Pezzo surface by gluing opposite sides of its hexagon of \((-1)\)-curves, and two multiple fibres, of multiplicities 3 and 4;</li><li>\(X\) is simply connected and has the integral homology of \(S^6\), hence is diffeomorphic to \(S^6\);</li><li>\(X\) has algebraic dimension 1, and \(f\) is its algebraic reduction.</li></ul>
+<p>In particular \(S^6\) admits an integrable complex structure, together with a nonconstant holomorphic map to \(\mathbb{P}^1\).</p></div>
+  <div class="context"><p>Borel and Serre (1953) showed that among spheres only \(S^2\) and \(S^6\) admit almost complex structures. Whether \(S^6\) admits an integrable one, a question going back to Hopf, stayed open, with several claimed answers in both directions. Campana, Demailly and Peternell had stated that a complex structure on \(S^6\) would have algebraic dimension \(0\) (no nonconstant meromorphic functions); the manuscript identifies the step of their argument that fails for \(X\). Engel's rewrite constructs a one-parameter family of such threefolds.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/math/9607215">F. Campana, J.-P. Demailly, T. Peternell, The algebraic dimension of compact complex threefolds with vanishing second Betti number (arXiv:math/9607215)</a> <span class="ln">(the paper that seemed to rule out nonconstant meromorphic functions)</span></span></li>
+<li><span><a href="https://arxiv.org/abs/1610.09366">M. Atiyah, The non-existent complex 6-sphere (arXiv:1610.09366)</a></span></li>
+<li><span><a href="https://www.quantamagazine.org/update/166811/">Quanta Magazine, “Elusive complex structure found for S6, the six-dimensional sphere”</a> <span class="ln">(September 10, 2026)</span></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="next" href="vicol-navier-stokes.html"><span class="dir">Next &rarr;</span><span class="t">Forced Navier–Stokes blowup</span><span class="w">Vlad Vicol</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

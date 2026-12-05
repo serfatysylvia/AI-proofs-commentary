@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larry Guth · Kakeya and Fourier restriction · AI-generated proofs commentary</title>
+<meta name="description" content="Larry Guth on Kakeya and Fourier restriction. The manuscript proves Sogge’s local smoothing conjecture for the Euclidean wave equation in every dimension and deduces the Bochner–Riesz conjecture, the Kakeya maximal conjecture, and Fourier restriction estimates in the interior of the conjectured range.">
+<meta property="og:title" content="Larry Guth · Kakeya and Fourier restriction · AI-generated proofs commentary">
+<meta property="og:description" content="Larry Guth on Kakeya and Fourier restriction. The manuscript proves Sogge’s local smoothing conjecture for the Euclidean wave equation in every dimension and deduces the Bochner–Riesz conjecture, the Kakeya maximal conjecture, and Fourier restriction estimates in the interior of the conjectured range.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 07 of 10</p>
+  <h1>Kakeya and Fourier restriction</h1>
+  <p class="byline"><a href="https://math.mit.edu/~lguth/">Larry Guth</a> <span class="affil">· MIT</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about the Kakeya conjecture in dimensions 3 and 4 and the Fourier restriction conjecture, entries #74 and #77 in the OpenAI catalogue. The Kakeya conjecture in dimension 3 had been proved in 2025 by Hong Wang and Joshua Zahl. The Fourier restriction conjecture implies the Kakeya conjecture and was considered harder, so people had attacked Kakeya first.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proofs</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf">Local smoothing for the Euclidean wave equation</a> <span class="ln">(OpenAI catalogue family 079, released October 26, 2026)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/paper.pdf">Critical local smoothing for the three-dimensional wave equation</a> <span class="ln">(family 079)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/079.md">Lean formalization (scope page for family 079)</a></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/paper.pdf">The Kakeya maximal conjecture in three dimensions</a> <span class="ln">(family 074)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf">Every four-dimensional Kakeya set has full Hausdorff dimension</a> <span class="ln">(family 074)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026/Elliptic-capacity-propagation-and-Fourier-restriction-to-the-sphere-September-24-2026.pdf">Elliptic capacity propagation and Fourier restriction to the sphere</a> <span class="ln">(family 077)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026.pdf">Diagonal Fourier extension for positively curved surfaces in three dimensions</a> <span class="ln">(family 077)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>The Kakeya conjecture and the restriction conjecture and local smoothing problem in the recent open AI preprint are fundamental questions in harmonic analysis. I have only barely started to understand the paper. But my first impression is that the ideas in the recent preprint are very different from previous approaches, and I find that really interesting and exciting.</p>
+<p>The Kakeya conjecture in 3 dimensions was proven in 2025, after 30+ years of work by many mathematicians. Following that proof, it is natural to try to extend the method to higher dimensions and also to related harmonic analysis problems like restriction and local smoothing. But this paper seems completely different. In the previous work, it was crucial to connect the Kakeya problem to number theory and algebraic geometry. Such connections don’t seem to play a role in the recent paper – instead there are some very different connections to the PDE literature.</p>
+<p>A little more technically, the Kakeya conjecture is about a set of tubes with one tube in each direction. Recent human work has put the problem in a more general framework. This more general framework is useful for inductive arguments and interesting in itself. Roughly speaking, the goal is to show that if a bunch of low degree algebraic “tubes” overlap a lot, they must be organized into low degree algebraic surfaces. So far this has only been carried out for straight tubes in \(\mathbb{R}^3\), but it seems like a natural question in general. For this general question, we have to allow curved algebraic surfaces even when the tubes are straight. And if we work over \(\mathbb{C}\), we have to allow real algebraic surfaces and not just complex algebraic surfaces – so the statement is different over the field \(\mathbb{R}\) as opposed to the field \(\mathbb{C}\). Therefore a solution probably has to bring into play some algebraic geometry and/or number theory. In contrast, the open AI paper seems to use the condition of one tube in each direction in a new way, which involves some sort of “conservation law”. I have trouble imagining what the conservation law might be. My first impression is that the method sounds strange and surprising, and therefore interesting.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>Local smoothing for the wave equation in all dimensions</h3>
+  <p class="headline">The manuscript proves Sogge's local smoothing conjecture for the Euclidean wave equation in every dimension and deduces the Bochner–Riesz conjecture, the Kakeya maximal conjecture, and Fourier restriction estimates in the interior of the conjectured range.</p>
+  <div class="statement"><p>Let \(U(t)=e^{-it\sqrt{-\Delta}}\) be the half-wave propagator on \(\mathbb{R}^n\) and \(s_+(p)=\max\{0,\tfrac{n-1}{2}-\tfrac{n}{p}\}\). For \(n\ge 2\), \(2\le p&lt;\infty\) and \(\varepsilon&gt;0\),
+\[\|U(t)f\|_{L^p(\mathbb{R}^n\times[1,2])}\le C_{n,p,\varepsilon}\,\|(1-\Delta)^{(s_+(p)+\varepsilon)/2}f\|_{L^p(\mathbb{R}^n)}.\]
+As consequences the manuscript obtains: the Bochner–Riesz means are bounded on \(L^p(\mathbb{R}^n)\) for \(\alpha&gt;\max\{0,n|\tfrac1p-\tfrac12|-\tfrac12\}\); the extension operator of \(S^{n-1}\) maps \(L^a\to L^b(\mathbb{R}^n)\) whenever \(b&gt;\tfrac{2n}{n-1}\) and \(b&gt;\tfrac{n+1}{n-1}a'\); and the Kakeya maximal bound \(\|K_\delta f\|_{L^n(S^{n-1})}\le C_n[\log(2/\delta)]^{2(n-1)/n}\|f\|_{L^n(\mathbb{R}^n)}\). In particular every set in \(\mathbb{R}^n\) containing a unit segment in every direction has Hausdorff dimension \(n\).</p></div>
+  <div class="context"><p>Sogge proposed the local smoothing conjecture in 1991; it implies the Bochner–Riesz and hence the restriction and Kakeya conjectures. It was known for \(n=2\) (Guth–Wang–Zhang, 2020) and, by Bourgain–Demeter decoupling, for \(p\ge 2(n+1)/(n-1)\). The proof is built on a conserved current for the wave continued in an imaginary direction along light rays, combined with a determinant (Monge–Ampère type) equation on fibers. A companion manuscript in the same family treats \(n=3\), \(p=3\) by another method. A Lean formalization of the main statements is available.</p></div>
+</article>
+<article class="result">
+  <h3>The Kakeya maximal conjecture in three dimensions; Kakeya sets in four dimensions</h3>
+  <p class="headline">Two manuscripts prove the Kakeya maximal conjecture in three dimensions and the Hausdorff-dimension Kakeya conjecture in four dimensions.</p>
+  <div class="statement"><p>For \(\omega\in S^{n-1}\) let \(K_\delta f(\omega)=\sup_{a}|T_\delta(a,\omega)|^{-1}\int_{T_\delta(a,\omega)}|f|\), the supremum over unit tubes of radius \(\delta\) with axis direction \(\omega\).</p>
+<p><strong>(1)</strong> In \(\mathbb{R}^3\): for every \(\varepsilon&gt;0\) there is \(C_\varepsilon\) with \(\|K_\delta f\|_{L^3(S^2)}\le C_\varepsilon\,\delta^{-\varepsilon}\|f\|_{L^3(\mathbb{R}^3)}\) for all \(0&lt;\delta&lt;1\).</p>
+<p><strong>(2)</strong> If \(K\subset\mathbb{R}^4\) contains a unit line segment in every direction, then \(\dim_H K=4\). No measurability or compactness of \(K\) is assumed.</p></div>
+  <div class="context"><p>Wang and Zahl proved in 2025 that Kakeya sets in \(\mathbb{R}^3\) have full Hausdorff dimension; the maximal version needs the sharp dependence on how densely each tube is filled, which their set estimate did not give. In \(\mathbb{R}^4\) the best previous Hausdorff bound was about \(3.059\) (Katz–Zahl). Both manuscripts work within the multiscale tube-geometry tradition, using the Guth–Wang–Zahl volume estimate as an input.</p></div>
+</article>
+<article class="result">
+  <h3>Fourier restriction for positively curved surfaces in \(\mathbb{R}^3\)</h3>
+  <p class="headline">Two manuscripts prove the Fourier restriction conjecture in three dimensions for the sphere with bounded data and, in diagonal form, for compact positively curved surfaces.</p>
+  <div class="statement"><p>For a compact smooth surface \(\Sigma\subset\mathbb{R}^3\) with surface measure \(\sigma\), let \(E_\Sigma f(x)=\int_\Sigma f(\xi)e^{2\pi i x\cdot\xi}\,d\sigma(\xi)\).</p>
+<p><strong>(1)</strong> For the unit sphere and every \(p&gt;3\): \(\|E_{S^2}g\|_{L^p(\mathbb{R}^3)}\le C_p\|g\|_{L^\infty(S^2)}\). The range is sharp (\(E1\notin L^3\)).</p>
+<p><strong>(2)</strong> If \(\Sigma\) is positively curved, possibly with smooth boundary, then for every \(3&lt;p&lt;\infty\): \(\|E_\Sigma f\|_{L^p(\mathbb{R}^3)}\le C_{\Sigma,p}\|f\|_{L^p(\Sigma)}\). For the compact paraboloid this gives \(\|e^{it\Delta}f\|_{L^p(\mathbb{R}^2\times[0,1])}\lesssim\|f\|_{W^{s,p}(\mathbb{R}^2)}\) for \(3&lt;p&lt;\infty\), \(s&gt;2-6/p\).</p></div>
+  <div class="context"><p>Stein's restriction conjecture for \(S^2\) predicts exactly the range \(p&gt;3\); it implies the Kakeya conjecture in \(\mathbb{R}^3\). Previous bounds were \(p&gt;13/4\) (Guth, polynomial partitioning, 2016), \(p&gt;42/13\) for the paraboloid (Wang) and \(p&gt;22/7\) (Wang–Wu). The first manuscript propagates an ellipse-weighted concentration quantity (an "elliptic capacity") of wave packets across scales, using Bourgain–Demeter decoupling and the Ren–Wang Furstenberg estimate.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/2502.17655">H. Wang and J. Zahl, Volume estimates for unions of convex sets, and the Kakeya set conjecture in three dimensions (arXiv:2502.17655)</a> <span class="ln">(the 2025 proof of the Kakeya set conjecture in \(\mathbb{R}^3\))</span></span></li>
+<li><span><a href="https://arxiv.org/abs/2505.07695">L. Guth, Introduction to the proof of the Kakeya conjecture (arXiv:2505.07695)</a></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="bauerschmidt-polyakov.html"><span class="dir">&larr; Previous</span><span class="t">Polyakov’s conjecture</span><span class="w">Roland Bauerschmidt</span></a><a class="next" href="shlyakhtenko-operator-algebras.html"><span class="dir">Next &rarr;</span><span class="t">Operator algebras</span><span class="w">Dimitri Shlyakhtenko</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

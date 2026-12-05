@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Leblé · Crystallization for 2D logarithmic interactions · AI-generated proofs commentary</title>
+<meta name="description" content="Thomas Leblé on Crystallization for 2D logarithmic interactions. Among all admissible configurations of planar point charges with a unit neutralizing background, the triangular lattice of covolume one minimizes the Sandier–Serfaty renormalized energy.">
+<meta property="og:title" content="Thomas Leblé · Crystallization for 2D logarithmic interactions · AI-generated proofs commentary">
+<meta property="og:description" content="Thomas Leblé on Crystallization for 2D logarithmic interactions. Among all admissible configurations of planar point charges with a unit neutralizing background, the triangular lattice of covolume one minimizes the Sandier–Serfaty renormalized energy.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 09 of 10</p>
+  <h1>Crystallization for 2D logarithmic interactions</h1>
+  <p class="byline"><a href="https://tleble.perso.math.cnrs.fr">Thomas Leblé</a> <span class="affil">· Kyiv School of Economics, on leave from CNRS</span></p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This is about paper #90 in the OpenAI catalogue, proving a conjecture of Sandier-Serfaty that the triangular lattice minimizes the logarithmic interaction energy in the plane. The proof provides a direct, geometric proof. The result is a special case of the resolution of the Cohn-Kumar conjecture, which was achieved in dimensions 8 and 24 by Cohn-Kumar-Miller-Radchenko-Viazovska, using linear programming bounds and Fourier analysis. OpenAI’s release also contains a proof of the full conjecture in dimension 2, via this Fourier route.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proofs (OpenAI catalogue family 090)</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Triangular-minimality-for-planar-Coulomb-renormalized-energy-September-23-2026/paper.pdf">Triangular minimality for planar Coulomb renormalized energy</a> <span class="ln">(49 pages; the direct geometric proof of the Sandier–Serfaty conjecture)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/paper.pdf">Universal optimality of the triangular lattice</a> <span class="ln">(70 pages; the Fourier route)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/paper.pdf">An atomic certificate for triangular-lattice universal optimality</a> <span class="ln">(31 pages; a second proof of universal optimality)</span></span></li>
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026/paper.pdf">A sharp Fourier certificate for planar circle packing</a> <span class="ln">(the Cohn–Elkies bound is sharp in the plane)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/openai/math/blob/main/lean/docs/090.md">Lean formalization (scope page for family 090)</a> <span class="ln">(universal optimality (atomic certificate) and the packing certificate)</span></span></li>
+<li><span class="kind">Lean</span><span><a href="https://github.com/scottnarmstrong/TriangularMinimality">TriangularMinimality</a> <span class="ln">(formalization of the Coulomb paper, by S. Armstrong and S. Serfaty with Lean code written by AI agents)</span></span></li>
+</ul>
+  <p class="jump"><a href="#result">What is proved <span aria-hidden="true">&darr;</span></a></p>
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>My first surprise was that the solution fit into so few pages—a few dozen; I’ve written papers that were much longer and far less important! The proof looked relatively elementary: no enormous calculations and no unfamiliar terminology. I skimmed through it once, then used Claude to help me try to understand it. After about an hour of conversation with the LLM, I had a good enough grasp of the strategy to convince myself that, while there are indeed several clever steps, nothing was really beyond our reach.</p>
+<p>The initial step consists of a rather crude inequality, from which it is hard to imagine that anything useful could be extracted; the main pivot is a method that already appears in several papers; the calculations left to the machine are by no means unreasonable; and so on. My feeling is that we were probably looking for solutions that were too sophisticated, when what was needed was “simply” to be bolder, more willing to grind through the hard parts, and daring enough to push existing methods to their limits.</p>
+  </article>
+  
+  <section class="results" id="result" aria-labelledby="res-h">
+  <h2 class="section-title" id="res-h">What is proved</h2>
+  <article class="result">
+  <h3>The triangular lattice minimizes the planar Coulomb renormalized energy</h3>
+  <p class="headline">Among all admissible configurations of planar point charges with a unit neutralizing background, the triangular lattice of covolume one minimizes the Sandier–Serfaty renormalized energy.</p>
+  <div class="statement"><p>Let \(\Lambda\subset\mathbb{R}^2\) be a locally finite set of distinct points with \(\sup_{R&gt;1}\#(\Lambda\cap B_R)/|B_R|&lt;\infty\), and let \(E\) be a vector field with \(\operatorname{div}E=2\pi\big(\sum_{p\in\Lambda}\delta_p-1\big)\) and \(\operatorname{curl}E=0\). Its renormalized energy is
+\[W(E)=\limsup_{R\to\infty}\frac{1}{|K_R|}\lim_{\eta\downarrow 0}\Big(\frac12\int_{\mathbb{R}^2\setminus\bigcup_{p}B(p,\eta)}\chi_R|E|^2+\pi\log\eta\sum_{p\in\Lambda}\chi_R(p)\Big),\]
+where the \(\chi_R\) are smooth cutoffs of the squares \(K_R=[-R,R]^2\). The manuscript proves that \(W(E)\ge W(E_\triangle)\), where \(E_\triangle\) is the periodic field generated by the triangular lattice of covolume one, and that this value is finite. Combined with the Bétermin–Sandier equivalence, this gives the Brauchart–Hardin–Saff conjecture on the linear term in the minimal logarithmic energy of \(n\) points on the unit sphere \(S^2\).</p></div>
+  <div class="context"><p>Sandier and Serfaty introduced \(W\) (Comm. Math. Phys. 2012) to describe vortex lattices in the Ginzburg–Landau model. They showed that the triangular lattice is the best lattice and conjectured that it minimizes \(W\) over all configurations. Bétermin and Sandier showed that this conjecture is equivalent to the Brauchart–Hardin–Saff conjecture on the sphere. Petrache and Serfaty showed that it would follow from the Cohn–Kumar conjecture. The manuscript argues directly: it reduces the problem to point configurations on square tori and compares Voronoi cells with the hexagonal cell, using rigorous interval arithmetic.</p></div>
+</article>
+<article class="result">
+  <h3>Universal optimality of the triangular lattice in the plane</h3>
+  <p class="headline">Among planar point configurations of density one, the triangular lattice has the least energy per point for every completely monotone interaction of squared distance.</p>
+  <div class="statement"><p>Let \(A\) be the triangular lattice of covolume one, and let \(C\subset\mathbb{R}^2\) be a locally finite set with \(\#(C\cap B_R)/(\pi R^2)\to 1\) as \(R\to\infty\). Let \(g:(0,\infty)\to[0,\infty)\) be smooth and completely monotone (\((-1)^r g^{(r)}\ge 0\) for all \(r\ge 0\)), and set \(E_g(C)=\liminf_{R\to\infty}\frac{1}{\#(C\cap B_R)}\sum_{x\ne y\in C\cap B_R} g(|x-y|^2)\). The manuscript proves that
+\[E_g(C)\;\ge\;\sum_{a\in A\setminus\{0\}} g(|a|^2)=E_g(A)\quad\text{in }[0,\infty].\]
+This covers all Gaussians and all inverse powers \(t^{-p}\), \(p&gt;0\). The proof constructs, for each Gaussian, a sharp Fourier auxiliary function (a linear programming bound). As consequences, the triangular lattice also minimizes the planar logarithmic and Riesz (\(0&lt;s&lt;2\)) renormalized energies and the corresponding jellium energies.</p></div>
+  <div class="context"><p>Cohn and Kumar (J. Amer. Math. Soc. 2007) conjectured that the triangular, \(E_8\) and Leech lattices are universally optimal. Cohn, Kumar, Miller, Radchenko and Viazovska proved the cases of dimensions 8 and 24 with sharp Gaussian auxiliary functions and Fourier interpolation. In the plane, earlier results covered competitors that were lattices (Rankin, Cassels, Ennola, Diananda; Montgomery for Gaussians) or other restricted classes. A second manuscript in the release proves the same energy theorem with a different, atomic interpolation certificate. A Lean formalization of that energy theorem is available.</p></div>
+</article>
+  <p class="fineprint">Statement written for this site from the manuscripts, with AI assistance; it is not part of the commentary.</p>
+</section>
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/1011.4617">E. Sandier and S. Serfaty, From the Ginzburg–Landau model to vortex lattice problems (arXiv:1011.4617)</a> <span class="ln">(where the renormalized energy and the conjecture appear)</span></span></li>
+<li><span><a href="https://arxiv.org/abs/math/0607446">H. Cohn and A. Kumar, Universally optimal distribution of points on spheres (arXiv:math/0607446)</a> <span class="ln">(the Cohn–Kumar conjecture)</span></span></li>
+<li><span><a href="https://arxiv.org/abs/1902.05438">H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, M. Viazovska, Universal optimality of the \(E_8\) and Leech lattices and interpolation formulas (arXiv:1902.05438)</a></span></li>
+<li><span><a href="https://arxiv.org/abs/1908.09714">M. Petrache and S. Serfaty, Crystallization for Coulomb and Riesz interactions as a consequence of the Cohn–Kumar conjecture (arXiv:1908.09714)</a></span></li>
+<li><span><a href="https://arxiv.org/abs/1404.4485">L. Bétermin and E. Sandier, Renormalized energy and asymptotic expansion of optimal logarithmic energy on the sphere (arXiv:1404.4485)</a></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="shlyakhtenko-operator-algebras.html"><span class="dir">&larr; Previous</span><span class="t">Operator algebras</span><span class="w">Dimitri Shlyakhtenko</span></a><a class="next" href="charles-irrationality-bloch.html"><span class="dir">Next &rarr;</span><span class="t">Irrationality and Bloch’s conjecture</span><span class="w">François Charles</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 5 December 2026</p>
+</div></footer>
+</body>
+</html>

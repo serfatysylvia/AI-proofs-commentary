@@ -1,0 +1,262 @@
+\documentclass{amsart}
+
+\begin{document}
+\title{AI-generated proofs commentary}
+
+\author{Sylvia Serfaty}
+\maketitle
+
+The goal of this project is to discuss the AI-generated  solutions of various mathematical conjectures and problems that have appeared in recent months: the forced Navier-Stokes blowup proof by OpenAI,  the OpenAI ``dump" release  of October 6, and also a proof by Anthropic's Levent Alp\"oge. These releases have led to a lot of uproar and diverse instant reactions in the mathematical community and beyond. The papers themselves have been labelled many things including ``incomprehensible", ``alien",  ``toxic waste"...
+
+After these initial reactions, I thought it was useful to get feedback from experts after they had time to look into these papers and understand and assess more precisely what they contain. To prepare a talk on AI that I was giving, I contacted some that I knew had been looking into such papers and asked them by email the same open-ended questions, requesting only fairly informal answers. I thank them very much for their time putting together these answers,  and for their willingness to help. They agreed to let me reproduce their commentaries that are below.
+
+I am aware that we're only at the beginning of this reading and digestion process, and so I plan on adding some others (if you wish to contribute, please contact me directly).
+I hope this will help the community form an independent and informed opinion on these papers.
+
+\smallskip
+
+Below are a few of my own takeaways -- they are mine only and do not necessarily reflect the thoughts of the experts who participated.
+
+\begin{itemize}
+
+\item The results vary in level of importance, difficulty, readability, and originality of ideas.
+\item These proofs are not always very well written or in a way that makes the ideas transparent for a human on a first reading.
+\item Yet, these proofs can be understood and there is something to learn from each of them.
+\item AI models are themselves useful in helping humans understand these proofs.
+\item The proofs, as expected, relied on combining theories and arguments designed by humans in the mathematical literature, sometimes combined in unexpected ways or borrowed from distant areas.
+
+\item The AI did find arguments that appeared original to experts, even beautiful, elegant, and  ``creative". They were  sometimes  counter-intuitive to humans.  The AI also designed new proof architectures.
+\item They conceived proofs that sometimes were too technically complex for humans to possibly carry through, even if their basic concepts were known to humans.
+\item The AI is very good at ``tricks". It seems not true that ``there are no tricks, just things to understand", and being stuck for missing the right trick has been an important blocker of human mathematicians on the way to these results. 
+
+\item The AI proofs reveal that sometimes humans had  blind spots and preconceived ideas that could lead them to  trying to prove  wrong statements, search in the wrong directions or miss something that was ``in front of their eyes". The LLMs seem more immune to such blind spots and can thus think in new ways.
+\item These proofs provide very valuable raw material for mathematicians to study, analyze, and learn from. They lead to new tools that humans can recognize and reuse, noting that the AI models themselves didn't seem to aim at reusability.
+\end{itemize}
+
+\tableofcontents
+
+\section{Etienne Ghys on the complex structure on $\mathbb{S}^6$}
+{\it This proof was obtained by Levent Alp\"oge working with Claude's Fable and announced on August 23, 2026. It shows that there exists a complex structure on the sphere $\mathbb{S}^6$. Philip Engel published a human-rewritten version of the proof.}
+\smallskip
+
+The Riemann sphere is one of the most familiar objects in mathematics. It is simply an ordinary sphere, but one that can be viewed in two different ways. To a classical geometer, it is a two-dimensional real surface. To a complex analyst, it is a Riemann surface of complex dimension one. Locally, one can use complex coordinates on it, and the changes of coordinates are holomorphic functions. This dual nature is the source of extraordinary mathematical richness.
+
+A natural question then arises: can the same thing be done with higher-dimensional spheres? Can a sphere be equipped with an atlas of charts taking values in a complex space, in such a way that the transition maps are holomorphic? One restriction is immediately obvious: the real dimension must be even. But a much deeper obstruction appears when one examines the tangent bundle. For a manifold to be complex, it must be possible to define, on each of its tangent spaces, a linear operator whose square is minus the identity, varying continuously from point to point. This is called an almost complex structure. This condition is necessary, but it is not sufficient. An almost complex structure does not always arise from genuine complex coordinates. An additional property is required, known as integrability.
+
+Now, a classical but far from easy theorem states that, among all spheres, only those of dimensions two and six can admit an almost complex structure. The two-dimensional sphere is already a complex manifold: it is our Riemann sphere. The six-dimensional sphere, meanwhile, does indeed admit an almost complex structure, related to the existence of the octonions, which extend the complex numbers and the quaternions. But no one knew whether this structure, or some other one, could be integrable.
+
+For decades, the six-dimensional sphere thus remained an enigma. Many geometers tried to prove that it could not be complex, but never succeeded. Others tried to construct a complex structure, with equally little success. Toward the end of his life, Michael Atiyah even announced that he had solved the problem. But his argument did not withstand scrutiny.
+
+It was also known that any possible complex structure on this sphere could not be algebraic: it could not arise from a system of complex polynomial equations. Several results imposed other severe restrictions. In particular, a paper by Frédéric Campana, Jean-Pierre Demailly, and Thomas Peternell seemed to rule out the existence of nonconstant meromorphic functions—that is, geometrically, nonconstant holomorphic maps to the Riemann sphere.
+
+It was against this background that, in the summer of 2026, a stunning announcement appeared. The mathematician Levent Alpöge, working at Anthropic, presented a construction developed with the help of the Claude artificial intelligence system that would endow the six-dimensional sphere with a genuine complex structure. Soon afterward, work carried out at OpenAI helped formalize certain aspects of the proof. Philip Engel then published a new presentation of the construction, one more directly accessible to geometers. The surprise lay not only in the claimed existence of a complex structure. The constructed manifold also possessed a nonconstant holomorphic map to the Riemann sphere—precisely the phenomenon that earlier results had seemed to rule out.
+
+How can such a construction be possible? The general idea is remarkably elegant. It consists in building a complex manifold of dimension three—that is, six real dimensions—by assembling simpler complex objects.
+
+One begins with a Riemann sphere from which a few points have been removed. This punctured sphere can be described using hyperbolic geometry, as the quotient of the unit disk by a suitably chosen group. The arithmetic groups involved in this description make it possible to control the construction with great precision. Above each point of this punctured sphere, one places a complex torus of dimension two. To visualize such a torus, one can start with two-dimensional complex space, or four-dimensional real space, and identify points that differ by an element of a certain lattice.
+
+But the tori constructed in this way are not all identical. Their period lattices vary with the point of the sphere over which they lie. In this way, one obtains a family of complex tori organized into a fibration. The total space naturally has three complex dimensions: one from the base and two from the fibers.
+
+An essential difficulty remains. We removed several points from the original sphere. What happens as we approach them? How can the construction be extended over these missing points? One must understand how the tori degenerate and how the total space can be completed without destroying its complex structure. This is a delicate geometric operation, in which the particular nature of the groups and lattices being used plays a decisive role.
+
+Once these singular points have been dealt with, one obtains a compact complex manifold of dimension three. But there is still no guarantee that it is a sphere. This is where algebraic topology enters the picture. One must calculate the topological invariants of the space that has been constructed, prove that it is simply connected, and determine its homology groups. These calculations ultimately make it possible, using classification theorems for manifolds in higher dimensions, to recognize the space as a six-dimensional sphere.
+
+The result is striking. We began with a family of complex tori—objects with rich and complicated topology—and their assembly ultimately produces a space whose topology is that of a sphere. The complexity of the fibers seems to dissolve into the simplicity of the whole.
+
+Naturally, the proposed proofs must still be examined with all the necessary rigor, as must their compatibility with earlier theorems. An announcement, even one accompanied by a detailed construction and computer verification, is not yet equivalent to a result definitively accepted by the mathematical community. But the story is already remarkable for the nature of the ideas involved. For decades, geometers had primarily tried to understand why the six-dimensional sphere could not be complex. The proposed construction approaches the problem from the opposite direction: it first builds a complex manifold, and then proves that it is topologically a sphere.
+
+Artificial intelligence plays a particularly interesting role here. This is not simply a matter of calculating faster, nor of mechanically checking thousands of cases. It is a matter of proposing an unexpected mathematical architecture, bringing together hyperbolic geometry, arithmetic groups, complex tori, and algebraic topology. If this discovery withstands every verification, it will represent not only the solution of a longstanding problem, but also a particularly striking example of how artificial intelligence can help renew the mathematical imagination.
+
+\section{Vlad Vicol on forced Navier-Stokes blow-up}
+{\it This is about the construction, announced by OpenAI on September 8, 2026, of a solution of the Navier-Stokes equation with smooth force, that blows up in finite time.}
+\smallskip
+
+
+The paper is very original: had a human come up with this, they would be showered with accolades. 
+
+Roughly, the proof goes through the following steps. Go to a strange set of self-similar coordinates (normally you do $x/(T-t)^s$... this is not like that... it is anisotropic in the sense that $(x_1,x_2)$ and $x_3 $ scale differently; but the interesting part is that the scaling factor is not a function of time alone, it is a function of $t$ and $x_3$... I have never seen anything like that). This has a powerful consequence. In normal self-similar coordinates, all but one point, so all the ”interesting” stuﬀ gets sent to space infinity (due to the rescaling, as you zoom in). In these new coordinates, all interesting stuﬀ happens in a compact, set, all the way to blowup. This is weird.
+
+In these new coordinates they find an axi-symmetric self-similar solution, but this solution is only valid near the $\{r = 0\}$ axis in cylindrical coordinates. It cannot be extended globally. Away from the axis, far away, they find another exact solution which is axisymmetric (pure swirl driven by the heat equation), so after gluing (the gluing is very tricky) they are left with an initial error (aka ”force”) acting in a vertical annular tube in self-similar coordinates. In this annular region the force is too big for usual convex-integration-type-methods to remove it. This is because in convex-integration the amplitude of the new velocity increments have size square root of the stress (written in divergence form), and this is too big.
+
+So you can’t just do this. Instead... they use an idea rooted in the work of Cordoba-Martinez Zoroa: you can use an Euler instability mechanism to have an initially small amplitude perturbation become huge, and then once it is huge, try to do convex integration with it. To me, this is the only part in the proof where a conceptual similarity with Euler exists. The insane thing they realized is that because the re-scaling was anisotropic, this unstable PDE is Euler-dominated only along a cone around $\{r = 0\}$; away from that, and in particular near the plane $\{z=0\}$, it is Navier-Stokes-dominated. The instability remembers the presence of viscosity and then decays back to essentially 0, all by itself (if you used a force to drive it to zero, that force would be huge). So you have a super small “seed” become large due to instability, once it is large you run a version of convex-integration, and then the instability remembers the PDE is parabolic and decays by itself... at the time of the blowup this seed is again exponentially small. Quickly you realize that a vanilla convex-integration doesn’t work. Normally, in this process you go from one induction step to the next by adding waves at a higher frequency. This doesn’t quite work... there are at least three diﬀerent kind of smaller steps within one convex-integration step, a weird combination of the Euler convex integration in 3D (WKB + Nash lemma), Navier-Stokes convex integration (the time intermittency part), and the Euler convex integration in 2D (the Newton-Nash iteration adapted to Navier-Stokes). Who would put these things ever together??? So many parameters... so many. 
+
+You asked me if the proof is hard to understand. At the macroscopic level - very understandable. Zoom in at the kinetic level - quite understandable. Zoom in at the particle level - pure insanity. I don’t think anyone would have tried convex integration to prove blowup. It was always used to prove non-uniqueness, it is something about backwards cascades, whereas blowup is about forward cascades. And this very weird anisotropic nonlinear self-similar coordinate system... where did it get that from?
+
+You asked me how the proof advances our knowledge and understanding of NSE. It tells us something that I think is cool: angular oscillations (in the $\theta$-variable in cylindrical coordinates), may be tuned to create a powerful-enough Reynolds stress, which itself accelerates the singular inward radial motion along the $\{z = 0\}$ plane. This is cool. It also tells us that a $C^\infty$ smooth force is not the same as a force which you can put on a computer (finitely many trig polynomials); I didn’t expect that. 
+
+
+
+\section{Matt Novack on  forced Navier-Stokes blowup}
+{\it This is about the same paper as above.}
+\smallskip
+
+I have really enjoyed trying to digest and understand the OpenAI proof of blow-up for forced Navier-Stokes.  I have learned quite a bit and have come away with inspirations for my own research.  Whenever I try to read a paper, I hope to hit one or both of these targets, and I was pleasantly surprised that the OpenAI proof hit both.  While OpenAI's write-up certainly could be improved in meaningful ways, and I have only been able to digest the document with the aid of AI, I still view the proof as an important contribution to the mathematical literature.  
+
+The proof does not proceed along a blow-up program which was previously known to me, but rather introduces what I would describe as a new program for proving blow-up.  The proof incorporates self-similar coordinates, amplification/dissipation mechanisms for the linearized Navier-Stokes equations, convex integration techniques, careful asymptotic expansions, and more.  Each of these ingredients certainly has precedents in the literature, although in each case I would describe the OpenAI implementation as fairly novel.  I am most familiar with the convex integration literature, but what I read in the OpenAI paper was surprising and different in important ways from what I am familiar with.  First of all, convex integration always produces solutions which are not smooth.  Using convex integration (in conjunction with other tools!) to produce something smooth is undoubtedly original and creative, and different from what human mathematicians had been able to achieve with these techniques.  Second of all, the waves used in the convex integration part of the construction have dynamical properties which distinguish them from other waves used in convex integration constructions.  The OpenAI waves solve linearized Navier-Stokes to leading order; they are first amplified, then dissipated, by a background flow.  While these are well-studied mechanisms in hydrodynamics, I was amazed at the implementation of them in the context of the larger construction.  Finally, I found the usage of anisotropy in the self-similar change of coordinates to be very interesting.  The anisotropy plays a fundamental role in numerous places throughout the construction, and thus the design of the self-similar coordinates, and the corresponding anistropically self-similar profile, appears to require a very large amount of foresight.  
+
+Alpoge and Buckmaster have recently announced a proof of blow-up for the unforced Navier-Stokes equations, which is a stronger result than the OpenAI result.  But in my opinion, the ideas from the OpenAI proof should not be relegated to the mathematical dustbin already.  I still find it plausible, maybe even probable, that if we fully understand the OpenAI proof, we will come away with useful tools to attack other problems.  
+
+
+
+\section{Antoine Lemenant on Mumford-Shah}
+
+{\it This  concerns the resolution of the interior regularity conjecture for minimizers of the Mumford–Shah functional, listed as result \#366 in OpenAI’s research catalogue. Antoine Lemenant mainly examined the proof obtained with the assistance of OpenAI and written by Francesco Deangelis (Solution of the Mumford–Shah conjecture, arXiv:2609.26732), whose first version appeared on arXiv two days before OpenAI’s own version.}
+
+\smallskip
+
+So yes, I looked at the proof of Mumford–Shah, though mainly at the version written by Deangelis, which was obtained with the help of OpenAI and announced two days before OpenAI’s version. I actually looked at both, but OpenAI’s version is not easy to read and is, in fact, rather opaque. 
+Deangelis, on the other hand, did a proper job of editing and polishing the write-up, and it is very well written.
+
+I find the proof given by Deangelis very elegant. 
+It is relatively short and uses several quite nice arguments at various points. 
+I don’t think there is any genuinely new or revolutionary idea involved; rather, there are some rather tedious second-order calculations, followed by some clever interpretations and simplifications of those calculations. In the end, all the necessary tools were already at hand, and there was not that much left to do—the problem had already been substantially worked out.
+
+That said, even if someone had given me the main idea of the proof, I’m not sure I would have been able to carry it through. As I said, there are a few clever tricks that one had to spot—and that, I think, is something the machine is very good at.
+
+
+
+\section{Christophe Garban on the  correlation decay in the $O(n)$ model}
+{\it This is the first of the five papers in entry \#215 in Open AI's catalogue.} 
+\smallskip
+
+The day after October 6th, I realised my favorite of all open problems was in the list of problems solved. The problem is known as Polyakov's 1975 prediction. I have been dreaming about this problem since 2018 for several reasons: It is extremely simple to state. I find it quite surprising and counter-intuitive. It is an important "toy-model" for establishing the conjectured mass gap in $SU(3)$ Yang-Mills. And finally, the physics prediction was based on a Renormalization Group heuristic which is very far from rigorous if not convincing. 
+A significant part of my research over the last 5 years has been motivated by this prediction but I have never been close to proving it. 
+On October 6th, not only OpenAI solved that important conjecture, but it achieved much, much more: it corresponds to the 5 Pdfs listed in the paragraph \#215. Massive continuum limits and exact mass asymptotics for planar $O(n)$ models."
+Luckily, what I had been dreaming of corresponds to the first pdf which is "only" 20 pages long. (The others are much longer and seem much harder to go into). I will only comment on the 20 pages one. 
+My first reaction while reading it in a superficial way was that it contained a beautiful and deep new idea, though I could not yet understand well what was going on. One clear upshot was that the proof did not rely at all on Renormalization Group. (The other longer manuscripts from OpenAI in this same topic do!). Shortly after, I decided to go through the manuscript more carefully and already p2 or p3 (probably due to my lack of good knowledge in elementary Lie Algebras), I was already stuck. Also I felt the manuscript did not convey at all what was the overall strategy. At that stage, I had a OpenAI pro account, so I asked the "author" of that breakthrough to help me while reading further. This helped me greatly.  I now have a much better understanding of that proof (and this is also the case of many other people). My feeling about that proof is that a) it is creative b) it is beautiful c) there is still one aspect of the proof I do not yet find fully "human" (at least it is not yet clear to me what is the intuition that led the machine exploring that direction). Let me be specific here: one of the key points of the proof is to control how a partition function changes when it is "turned". So far so good, this could be human as well. Then, the proof is looking for a bound on the second derivative of this partition function. So far still good :) Now comes the less human step (to me at least): OpenAI does not try to analyse the second derivative directly, instead it goes on to consider a fourth partial derivative along four directions which in a way are not physical (they push the spin systems along a non-exact one form). This counter-intuitive step turns out to be brilliant later on (where the fourth derivative is controlled in two different ways and a bound on the desired physically relevant second derivative follows). Yet it seems to me it would have been unlikely for a human being to explore the fourth derivative of an unphysical quantity to then get back on its feet. I mentioned this impression to a friend of mine, and he made this extremely nice reply to me: he had discussed with a colleague of him who tried to understand the proof of the simpler version of Riemann Hypothesis (maybe with 11/12). According to him, it can very well be understood but it starts with the computation of a determinant of a certain operator and it is hard to imagine how OpenAI ever came up with it to start with. If I am faithfully conveying my friend's words, I feel there is a strong parallel with the proof of Polyakov's prediction I have been reading.  
+Finally, let me stress two things:
+1) A proof without AI assistance has been released very recently by Jian Ding, Fenglin Huang and Peng Yang. I find this new proof of Polyakov's prediction extremely impressive as well, and its underlying intuition is indeed much more "human" (even though, of course, their paper has to overcome some very technical mathematical difficulties along the way).
+2) Many other people have also read and understood the 20-page OpenAI manuscript.
+
+\section{Roland Bauerschmidt on Polyakov's conjecture}
+{\it This is about the whole entry \#215 in OpenAI's research catalogue.}
+\smallskip 
+
+I have looked at a few results, but am focusing on the one that I am
+most interested in, which is the nonlinear sigma model (Polyakov
+conjecture). It consists of 5 papers.
+
+The first one (lattice) is very short (17 pages), very clever, and seems
+very nice. It is also more or less readable, certainly not so difficult
+to check line by line, but still mysterious. When I saw it the first
+time, I thought that someone should have really been able to see this.
+It is also particularly nice that it does seem to use exactly what
+one should -- the existence of two noncommuting rotations that
+distinguish $\mathbb{S}^2$ from $\mathbb{S}^1$. There was also a human paper by Jian Ding and
+students a month afterwards. I have not looked at it closely, but my
+feeling is that the OAI paper probably is the right way to do it. It has
+also been generalized in various ways always (there is "Vibe-Proved"
+physics paper with Lean that proves a similarly result for the $\mathbb{CP}^N$
+nonlinear sigma model). Certainly, I would say this paper is original.
+There are a number of existing ideas, but nobody imagined they could be
+combined in this way, I think.
+
+The other papers are technically much harder; written extremely badly,
+but also technically harder. The main renormalization group part is very
+interesting. It is not completely different from what was done before,
+but it is a bit different, and probably better (at least in this
+context). My impression is that that Yang-Mills papers also use these
+improvements rather than the Balaban method (which the shepherds
+and OAI stated, but they do not really understand it). It is not
+totally different from the Balaban method, but not the same as far as
+I understand.
+
+The really most surprising achievement is that they managed to combine
+both the small scale RG with the large scale mass gap. I have not
+reached a good understanding of this, but it is really an ingenious
+combination of a lot of available tools, all together (RG, reflection
+positiivty, correlation inequalities, and other things, all combined in
+just the right way).
+
+These papers will almost certainly improve our understanding, but it will
+require quite a lot of work to make all of this understandable. I think
+it is important to extract the main novelties from a huge amount of
+technical stuff. As far as I am concerned, doing this by hand still
+(with AI help of course)  seems like the best way to do it. Once
+there is a good skeleton, the details can likely be completed
+automatically, but from a point where we understand how (with a lot of
+time) we would have been able to do it ourselves by hand.
+
+\section{Larry Guth on Kakeya and Fourier restriction}
+{\it This is about the Kakeya conjecture in dimensions 3 and 4 and the Fourier restriction conjecture,   entries \#74 and \#77 in the OpenAI catalogue. The Kakeya conjecture in dimension 3 had been proved in 2025 by Hong Wang and Joshua Zahl. The Fourier restriction conjecture implies the Kakeya conjecture and was considered harder, so people had attacked Kakeya first.}
+\smallskip
+
+The Kakeya conjecture and the restriction conjecture and local smoothing problem in the recent open AI preprint are fundamental questions in harmonic analysis.  I have only barely started to understand the paper.  But my first impression is that the ideas in the recent preprint are very different from previous approaches, and I find that really interesting and exciting.
+
+The Kakeya conjecture in 3 dimensions was proven in 2025, after 30+ years of work by many mathematicians.  Following that proof, it is natural to try to extend the method to higher dimensions and also to related harmonic analysis problems like restriction and local smoothing.  But this paper seems completely different. In the previous work, it was crucial to connect the Kakeya problem to number theory and algebraic geometry.  Such connections don't seem to play a role in the recent paper -- instead there are some very different connections to the PDE literature.
+
+A little more technically, the Kakeya conjecture is about a set of tubes with one tube in each direction.  Recent human work has put the problem in a more general framework.  This more general framework is useful for inductive arguments and interesting in itself.  Roughly speaking, the goal is to show that if a bunch of low degree algebraic ``tubes'' overlap a lot, they must be organized into low degree algebraic surfaces.  So far this has only been carried out for straight tubes in $\mathbb{R}^3$, but it seems like a natural question in general.  For this general question, we have to allow curved algebraic surfaces even when the tubes are straight.  And if we work over $\mathbb{C}$, we have to allow real algebraic surfaces and not just complex algebraic surfaces -- so the statement is different over the field $\mathbb{R}$ as opposed to the field $\mathbb{C}$.  Therefore a solution probably has to bring into play some algebraic geometry and/or number theory.  In contrast, the open AI paper seems to use the condition of one tube in each direction in a new way, which involves some sort of ``conservation law''.  I have trouble imagining what the conservation law might be.  My first impression is that the method sounds strange and surprising, and therefore interesting.
+
+
+
+\section{Dimitri Shlyatenkho on operator algebras}
+{\it This is about entries \#294, 287, 296 in OpenAI's catalogue.}
+\smallskip
+
+There have been several very important results in the OpenAI “dump” related to operator algebras (von Neumann algebras / $\mathbb{C}^*$-algebras). The ones I know most about are:
+
+\#294: “A counterexample to Kaplansky’s quasi trace conjecture”
+\#287: “An isomorphism of free group factors”
+\#296: “Single generation of von Neumann algebras”
+
+(There are several more that are at least as spectacular).
+
+In all 3 cases this resolved long-standing conjectures and questions. Especially for \#287, there have been several people actively working on trying to solve it, although everybody’s thought was that the factors should be non-isomorphic, and various tools were set up to try to do that. Interestingly, these very same tools turned out useful for the opposite purpose and remain useful for further developments (the power of math!)
+
+In all cases there have been talks by mathematicians about these papers: Mikael Rørdam (\#294), Sorin Popa (\#296)), and me (\#287).  It is very helpful that there is currently a trimester program on operator algebras at IHP; Sorin and Mikael were there (I think for the entire time) and I visited for about 10 days. We are by now sure that the results are correct.
+
+Let me say more about \#287 and \#296, which I know the most about. In both cases there are now human proofs available which are considerably more conceptual than the OpenAI approach. In the human proof, there is a more adaptable “main trick lemma” (which turns out to be a modification of past work, but which we did not think about to use in the way OpenAI found). If one proves this more general “main trick”, you get, for example, a unified treatment of \#287 and \#296; new results on free complementation of abelian subalgefbras, and a whole bunch of $C^*$-algebra results that OpenAI did not look at. None of this diminishes OpenAI’s breakthroughs; they approach they took was to prove the results they wanted to prove, and not to create more reusable tools.  This is fine, and I think this is where humans get to contribute a lot, at this point at least.  So for me at least, the mood is rather upbeat!
+
+\section{Thomas Lebl\'e on crystallization for 2D log interactions}
+{\it This is about paper \#90 in the OpenAI catalogue, proving a conjecture of Sandier-Serfaty that the triangular lattice minimizes the logarithmic interaction energy in the plane. The proof provides a direct, geometric proof.
+ The result is a special case of the resolution of the Cohn-Kumar conjecture, which was achieved in dimensions 8 and 24 by Cohn-Kumar-Miller-Radchenko-Viazovska, using linear programming bounds and Fourier analysis. OpenAI's release also contains a proof of the full conjecture in dimension 2, via this Fourier route.}
+\smallskip
+
+My first surprise was that the solution fit into so few pages—a few dozen; I’ve written papers that were much longer and far less important! The proof looked relatively elementary: no enormous calculations and no unfamiliar terminology. I skimmed through it once, then used Claude to help me try to understand it. After about an hour of conversation with the LLM, I had a good enough grasp of the strategy to convince myself that, while there are indeed several clever steps, nothing was really beyond our reach.
+
+The initial step consists of a rather crude inequality, from which it is hard to imagine that anything useful could be extracted; the main pivot is a method that already appears in several papers; the calculations left to the machine are by no means unreasonable; and so on. My feeling is that we were probably looking for solutions that were too sophisticated, when what was needed was “simply” to be bolder, more willing to grind through the hard parts, and daring enough to push existing methods to their limits.
+
+\section{François Charles on irrationality and Bloch's conjecture}
+{\it This concerns papers \#17 and \#40 of the OpenAI release, as well as an AI-generated paper posted by a human on the irrationality of  $\zeta(5)$.}
+\smallskip 
+
+
+Among the recent AI-generated papers that I spent the most time with were the ones on the irrationality measure of $ \pi$, proving that it is 2, the irrationality of $\zeta(5)$, and Bloch’s conjecture regarding zero-cycles on algebraic surfaces.  These are all extremely important results on what were considered widely open landmark questions. Each of these papers left a rather different impression. The result on $ \pi$ was very surprising, as proving irrationality measure 2 beyond algebraic numbers (treated by Roth’s theorem) and a few special cases is notoriously very difficult. While the proof as written feels somewhat opaque and ad hoc, further investigation, itself helped by LLMs, turned  out to reveal that the field had been mostly subject to a psychological block: the argument can be read and described in a very elegant way inside the existing framework of Diophantine geometry. With the right point of view — that was already available to us! — it can be turned into a very general and natural statement about Diophantine approximation on algebraic groups. 
+
+The $\zeta(5)$ paper is very impressive at a technical level. It builds on seminal work of Brown–Zudilin but, as it stands, requires extreme technical ingenuity to implement their strategy. At least for me, there is still a great deal to understand and interpret, which will require a fine analysis of several key computations which seem to encode deep geometric phenomena. Tying it to recent advances in irrationality such as the work of Calegari-Dimitrov-Tang seems like a difficult and fruitful project.
+
+The paper proving the Bloch conjecture, by contrast, is surprisingly understandable — all the more surprising for a far-reaching conjecture that was understood as a gateway to a general theory of mixed motives, and had been explored through very abstract conceptual constructions. Besides its general strategy providing the relevant algebraic cycles in a natural way — that had been explored in the past few years but not with this specific goal in mind, making it very new for me — it uses a very nice and unexpected geometric trick. What I find hard to grasp is what the natural scope of the construction is. This does lead to a natural and intriguing set of research questions.
+
+
+The key part to me as a working mathematician is that all three papers are understandable and very readable to a human — even when, as for $\zeta(5)$, a great deal remains to be understood — and that they contain many new and intriguing ideas. There is real mathematical pleasure in exploring them, and each of them suggests new questions, new avenues and new work to be done. Finally, they shed light on the psychological blocks that the field had been subject to: what was missing was often less a new theory than the conviction that existing frameworks could be pushed this far.
+
+\end{document}
+
+
+La sphère de Riemann est l'un des objets les plus familiers des mathématiciens. Il s'agit tout simplement d'une sphère ordinaire, mais que l'on peut regarder de deux façons différentes. Pour un géomètre classique, c'est une surface réelle de dimension deux. Pour un analyste complexe, c'est une surface de Riemann de dimension complexe un. Localement, on peut y utiliser des coordonnées complexes, et les changements de coordonnées sont des fonctions holomorphes. Cette double nature est à l'origine d'une extraordinaire richesse mathématique.
+
+Une question se pose alors naturellement : peut-on faire la même chose avec des sphères de dimension supérieure ? Peut-on munir une sphère d'un atlas de cartes à valeurs dans un espace complexe, de telle sorte que les changements de cartes soient holomorphes ? Une première restriction est évidente : la dimension réelle doit être paire. Mais une obstruction beaucoup plus profonde apparaît lorsqu'on examine le fibré tangent. Pour qu'une variété soit complexe, il faut pouvoir définir, dans chacun de ses espaces tangents, un opérateur linéaire dont le carré soit égal à moins l'identité, et cela de manière continue d'un point à l'autre. On appelle cela une structure presque complexe. Cette condition est nécessaire, mais elle n'est pas suffisante. Une structure presque complexe n'est pas toujours issue de véritables coordonnées complexes. Il lui manque une propriété supplémentaire, appelée intégrabilité.
+
+Or, un théorème (classique mais pas facile) affirme que, parmi toutes les sphères, seules celles de dimensions deux et six peuvent posséder une structure presque complexe. La sphère de dimension deux est déjà une variété complexe : c'est notre sphère de Riemann. Quant à la sphère de dimension six, elle possède effectivement une structure presque complexe, liée à l'existence des octonions, qui prolongent les nombres complexes et les quaternions. Mais personne ne savait si cette structure, ou une autre, pouvait être intégrable.
+
+Pendant des décennies, la sphère de dimension six est ainsi demeurée une énigme. Beaucoup de géomètres ont essayé de démontrer qu'elle ne pouvait pas être complexe, sans jamais y parvenir. D'autres ont cherché à construire une structure complexe, avec aussi peu de succès. Vers la fin de sa vie, Michael Atiyah annonça même avoir résolu le problème. Mais son argument ne résista pas à l'examen.
+
+On savait également qu'une éventuelle structure complexe sur cette sphère ne pourrait pas être algébrique : elle ne pourrait pas provenir d'un système d'équations polynomiales complexes. Plusieurs résultats imposaient d'autres restrictions sévères. En particulier, un article de Frédéric Campana, Jean-Pierre Demailly et Thomas Peternell semblait exclure l'existence de fonctions méromorphes non constantes, c'est-à-dire, géométriquement, d'applications holomorphes non constantes vers la sphère de Riemann.
+
+C'est dans ce contexte qu'est survenue, à l'été 2026, une annonce stupéfiante. Le mathématicien Levent Alpöge, travaillant chez Anthropic, présenta une construction élaborée avec l'aide de l'intelligence artificielle Claude, qui donnerait à la sphère de dimension six une véritable structure complexe. Peu après, des travaux menés chez OpenAI contribuèrent à formaliser certains aspects de la démonstration. Puis Philip Engel publia une nouvelle présentation, plus directement accessible aux géomètres, de cette construction. La surprise ne venait pas seulement de l'existence annoncée d'une structure complexe. La variété construite possédait également une application holomorphe non constante vers la sphère de Riemann, précisément le phénomène que les résultats antérieurs semblaient interdire.
+
+Comment une telle construction est-elle possible ? L'idée générale est d'une remarquable élégance. Elle consiste à fabriquer une variété complexe de dimension trois, soit six dimensions réelles, en assemblant des objets complexes plus simples.
+
+On commence par une sphère de Riemann dont on retire quelques points. Cette sphère privée de ses points exceptionnels peut être décrite à l'aide de la géométrie hyperbolique, comme quotient du disque unité par un groupe convenablement choisi. Les groupes arithmétiques qui interviennent dans cette description permettent de contrôler très précisément la construction. Au-dessus de chaque point de cette sphère épointée, on place un tore complexe de dimension deux. Pour se représenter un tel tore, on peut partir de l'espace complexe à deux dimensions, soit quatre dimensions réelles, et identifier les points qui diffèrent d'un élément d'un certain réseau. 
+
+Mais les tores ainsi construits ne sont pas tous identiques. Leurs réseaux de périodes varient avec le point de la sphère au-dessus duquel ils se trouvent. On obtient de cette manière une famille de tores complexes, organisée en une fibration. L'espace total possède naturellement trois dimensions complexes : une pour la base et deux pour les fibres.
+
+Reste une difficulté essentielle. Nous avons retiré quelques points de la sphère de départ. Que se passe-t-il lorsqu'on s'en approche ? Comment prolonger la construction au-dessus de ces points manquants ? Il faut alors comprendre comment les tores dégénèrent et comment on peut compléter l'espace total sans détruire sa structure complexe. C'est une opération géométrique délicate, dans laquelle la nature particulière des groupes et des réseaux utilisés joue un rôle décisif.
+
+Une fois ces points singuliers traités, on obtient une variété complexe compacte de dimension trois. Mais rien ne garantit encore qu'elle soit une sphère. C'est ici qu'intervient la topologie algébrique. Il faut calculer les invariants topologiques de l'espace construit, établir qu'il est simplement connexe et déterminer ses groupes d'homologie. Ces calculs permettent finalement, grâce aux théorèmes de classification des variétés en grande dimension, de reconnaître une sphère de dimension six.
+
+Le résultat est saisissant. On est parti d'une famille de tores complexes, objets qui possèdent une topologie riche et compliquée, et leur assemblage donne finalement un espace dont la topologie est celle d'une sphère. La complexité des fibres semble s'effacer dans la simplicité de l'ensemble.
+
+Il reste naturellement à examiner avec toute la rigueur nécessaire les démonstrations proposées, ainsi que leur compatibilité avec les théorèmes antérieurs. Une annonce, même accompagnée d'une construction détaillée et de vérifications informatiques, n'est pas encore l'équivalent d'un résultat définitivement accepté par la communauté mathématique. Mais cette histoire est déjà remarquable par la nature des idées mises en jeu. Pendant des décennies, les géomètres avaient surtout cherché à comprendre pourquoi la sphère de dimension six ne pourrait pas être complexe. La construction proposée prend le problème dans l'autre sens : elle fabrique d'abord une variété complexe, puis démontre qu'elle est topologiquement une sphère.
+
+Et l'intelligence artificielle intervient ici d'une manière particulièrement intéressante. Il ne s'agit pas seulement de calculer plus vite, ni de vérifier mécaniquement des milliers de cas. Il s'agit de proposer une architecture mathématique inattendue, faisant dialoguer géométrie hyperbolique, groupes arithmétiques, tores complexes et topologie algébrique. Si cette découverte résiste à toutes les vérifications, elle constituera non seulement la résolution d'un problème ancien, mais aussi un exemple particulièrement frappant de la manière dont l'intelligence artificielle peut contribuer à renouveler l'imagination mathématique.

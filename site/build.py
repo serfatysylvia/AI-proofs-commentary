@@ -288,6 +288,19 @@ def esc(s):
     return html.escape(s or "", quote=True)
 
 
+LOCAL_LINKS = """<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>"""
+CDN_LINKS = """<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js"></script>"""
+ASSET_LINKS = LOCAL_LINKS
+
+
 def head(title, description):
     return f"""<!doctype html>
 <html lang="en">
@@ -301,11 +314,7 @@ def head(title, description):
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#121d40">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
-<link rel="stylesheet" href="assets/style.css">
-<script defer src="assets/vendor/katex/katex.min.js"></script>
-<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+{ASSET_LINKS}
 <script>
 document.addEventListener("DOMContentLoaded", function () {{
   if (window.renderMathInElement) renderMathInElement(document.body, {{
@@ -544,20 +553,34 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 
 
 def main():
+    """Options: --out DIR (default docs/); --cdn loads KaTeX and the fonts from public CDNs
+    instead of the self-hosted copies (for previews where only the pages are uploaded)."""
+    global OUT, ASSET_LINKS
+    args = sys.argv[1:]
+    if "--out" in args:
+        OUT = pathlib.Path(args[args.index("--out") + 1]).resolve()
+    cdn = "--cdn" in args
     content = json.loads(CONTENT.read_text(encoding="utf-8"))
     doc = read_tex()
     pages = match_entries(doc, content)
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    shutil.copytree(ASSETS, OUT / "assets")
+    if cdn:
+        ASSET_LINKS = CDN_LINKS
+        (OUT / "assets").mkdir()
+        css = (ASSETS / "style.css").read_text(encoding="utf-8")
+        css = re.sub(r"@font-face \{.*?\}\n", "", css, flags=re.S)
+        (OUT / "assets" / "style.css").write_text(css, encoding="utf-8")
+    else:
+        shutil.copytree(ASSETS, OUT / "assets")
     (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     updated = datetime.date.today().strftime("%-d %B %Y")
     render_index(doc, content, pages, updated)
     for k in range(len(pages)):
         render_page(doc, content, pages, k, updated)
-    print(f"built {len(pages)} commentary pages + index into {OUT.relative_to(ROOT)}/")
+    print(f"built {len(pages)} commentary pages + index into {OUT}")
     for w in sorted(set(WARNINGS)):
         print("warning:", w)
 

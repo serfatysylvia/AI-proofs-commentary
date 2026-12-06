@@ -182,17 +182,15 @@ main { padding: 3rem 0 4rem; }
   box-shadow: var(--shadow); padding: 1.8rem 1.9rem 1.4rem; margin: 0 0 3.4rem;
 }
 .takeaways > p { color: var(--muted); font-style: italic; margin-bottom: 1.2rem; }
-.takeaways ol { list-style: none; counter-reset: tk; margin: 0; padding: 0; }
-.takeaways li {
-  counter-increment: tk; position: relative; padding: .1rem 0 .85rem 2.6rem; margin: 0;
+.takeaways ul, .takeaways ol { margin: 0; padding: 0; }
+.takeaways ul { list-style: none; }
+.takeaways ul > li { position: relative; padding: .1rem 0 .85rem 1.6rem; margin: 0; }
+.takeaways ul > li::before {
+  content: ""; position: absolute; left: .2rem; top: .68em;
+  width: .5rem; height: .5rem; border-radius: 50%; background: var(--accent);
 }
-.takeaways li::before {
-  content: counter(tk); position: absolute; left: 0; top: .2rem;
-  width: 1.75rem; height: 1.75rem; border-radius: 50%;
-  display: grid; place-items: center;
-  font-family: var(--sans); font-size: .8rem; font-weight: 700;
-  color: var(--accent); background: var(--accent-soft);
-}
+.takeaways ol { padding-left: 1.6rem; }
+.takeaways ol > li { padding: .1rem 0 .85rem .3rem; }
 
 /* ---------- Table of contents ---------- */
 .toc { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }

@@ -409,7 +409,7 @@ def render_index(doc, content, pages, updated):
         takeaways = f"""<section class="takeaways" aria-labelledby="takeaways-h">
   <h2 class="section-title" id="takeaways-h">{esc(site["takeaways_heading"])}</h2>
   <p>{inline(lead)}</p>
-  {tex_list("enumerate", m.group(2))}
+  {tex_list(m.group(1), m.group(2))}
 </section>
 """ + (tex_blocks(rest) if rest else "")
     else:

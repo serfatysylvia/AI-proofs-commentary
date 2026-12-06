@@ -223,9 +223,9 @@
   },
   {
    "match": "Garban",
-   "slug": "garban-on-model",
+   "slug": "garban-polyakov",
    "author": "Christophe Garban",
-   "title": "Correlation decay in the $O(n)$ model",
+   "title": "Polyakov’s conjecture",
    "tags": [
     "OpenAI #215",
     "Statistical mechanics"
@@ -236,7 +236,7 @@
    ],
    "affiliation": "Université Claude Bernard Lyon 1",
    "homepage": "https://math.univ-lyon1.fr/~garban/",
-   "card_text": "Spin correlations of the 2D $O(n)$ model, $n\\ge 3$, decay exponentially at every temperature: Polyakov’s 1975 prediction.",
+   "card_text": "The short lattice paper: spin correlations of the 2D $O(n)$ model, $n\\ge 3$, decay exponentially at every temperature.",
    "sources_heading": "The AI-generated proofs (OpenAI catalogue family 215)",
    "ai_proof_links": [
     {

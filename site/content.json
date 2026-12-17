@@ -656,7 +656,9 @@
     "OpenAI #62",
     "Algebraic geometry"
    ],
-   "results": [],
+   "results": [
+    "fano-contact"
+   ],
    "card_text": "Every Fano contact manifold is homogeneous; this settles the LeBrun–Salamon conjecture.",
    "affiliation": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
    "sources_heading": "The proof",
@@ -665,7 +667,7 @@
      "label": "Contact Fano manifolds and the LeBrun–Salamon conjecture",
      "url": "https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf",
      "kind": "Manuscript",
-     "note": "OpenAI catalogue family 062"
+     "note": "40 pages; OpenAI catalogue family 062"
     },
     {
      "label": "B. Fu, The classification of Fano contact manifolds revisited (arXiv:2611.01423)",
@@ -691,7 +693,18 @@
      "src": "figures/fano-4.svg",
      "alt": "Two flags on one sheet of tracing paper move to the right by the same amount. The dashed lines show their initial positions."
     }
-   }
+   },
+   "related_links": [
+    {
+     "label": "Z. Hu, K. Liu and X. Wan, Transverse rational curves and the LeBrun–Salamon conjecture (arXiv:2610.10410)",
+     "url": "https://arxiv.org/abs/2610.10410"
+    },
+    {
+     "label": "Z. Hu, K. Liu and X. Wan, Transverse rational curves and the homogeneity of contact Fano manifolds (arXiv:2610.38736)",
+     "url": "https://arxiv.org/abs/2610.38736",
+     "note": "their own account of the homogeneity proof"
+    }
+   ]
   }
  ],
  "results": {
@@ -790,6 +803,12 @@
    "headline": "The manuscript proves that on a complex projective surface with no holomorphic 2-forms, degree-zero zero-cycles up to rational equivalence are exactly described by the Albanese variety.",
    "statement_md": "Let $S$ be a smooth connected projective complex surface with $p_g(S)=h^0(S,\\omega_S)=0$. Then the Albanese homomorphism\n$$\\mathrm{alb}_S:\\mathrm{CH}_0(S)^0\\longrightarrow\\mathrm{Alb}(S)(\\mathbb{C})$$\non integral degree-zero zero-cycles modulo rational equivalence is an isomorphism. The new theorem is the case $p_g=q=0$, with no further hypothesis: then $\\deg:\\mathrm{CH}_0(S)\\to\\mathbb{Z}$ is an isomorphism, i.e. any two points of $S$ are rationally equivalent. The remaining cases, surfaces not of general type, are the theorem of Bloch–Kas–Lieberman; for surfaces of general type, $p_g=0$ forces $q=0$.",
    "context_md": "Mumford (1969) showed that a nonzero holomorphic 2-form makes the group of zero-cycles infinite-dimensional; Bloch conjectured the converse in the 1970s. Bloch, Kas and Lieberman (1976) proved it for surfaces of Kodaira dimension less than $2$. For surfaces of general type with $p_g=q=0$ it was known only for special families, using group actions (Inose–Mizukami, Barlow) or families of surfaces (Voisin, for Catanese and Barlow surfaces). The proof obtains a decomposition of the diagonal in $\\mathrm{CH}^2(X\\times X)_{\\mathbb{Q}}$ by virtual localization on Quot schemes."
+  },
+  "fano-contact": {
+   "title": "Fano contact manifolds are adjoint varieties",
+   "headline": "The manuscript proves that every Fano contact manifold is an adjoint variety, hence homogeneous, and deduces the LeBrun–Salamon conjecture: positive quaternionic-Kähler manifolds are symmetric.",
+   "statement_md": "Let $(X,F)$ be a smooth connected complex projective contact manifold of dimension $2n+1$, $n\\ge1$, with $-K_X$ ample, and let $L=T_X/F$. Then there are a simple complex Lie algebra $\\mathfrak g$ and an isomorphism\n$$\\varphi: X\\xrightarrow{\\ \\sim\\ } Y_{\\mathfrak g}=\\mathbb{P}(\\mathcal O_{\\min}(\\mathfrak g))\\subset\\mathbb{P}(\\mathfrak g)$$\nonto the adjoint variety, the unique closed orbit of the adjoint action on $\\mathbb{P}(\\mathfrak g)$, whose differential carries $F$ to its canonical contact distribution; moreover $L\\simeq\\varphi^*\\mathcal O(1)$. Consequences proved in the manuscript: every Fano contact manifold carries a Kähler–Einstein metric; every projective contact manifold is either an adjoint variety (if $b_2=1$) or a projectivized cotangent bundle $\\mathbb{P}(T^*Z)$ (if $b_2\\ge2$); and every closed connected positive quaternionic-Kähler manifold of real dimension $4m\\ge8$ satisfies $\\nabla\\mathrm{Rm}=0$ and is homothetic to a Wolf space (the LeBrun–Salamon conjecture).",
+   "context_md": "Through the twistor construction of Salamon and Bérard-Bergery and LeBrun's converse, the classification of Fano contact manifolds implies the LeBrun–Salamon conjecture. Earlier cases: complex dimensions $3$ (Ye) and $5$ (Druel); real dimensions $8$ (Poon–Salamon), $12$ and $16$ (Buczyński–Wiśniewski); Beauville's theorem when the map given by $|L|$ is generically finite and the contact automorphism group is reductive; Occhetta–Romano–Solá Conde–Wiśniewski under reductivity and a rank bound; Brendle–Semmelmann under nonnegative sectional curvature; Daura Serrano–Gohr–Lawn–Schedler up to dimension $56$. The proof smooths a suitable pair of intersecting contact lines into conics, an approach that goes back to an unpublished preprint of Wiśniewski, and descends the resulting data to a tensor on $X\\times X$ whose behaviour along the diagonal gives enough global vector fields to prove homogeneity. Hu, Liu and Wan independently proved the LeBrun–Salamon conjecture building on Beauville's theorem."
   }
  }
 }

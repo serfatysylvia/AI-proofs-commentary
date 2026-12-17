@@ -254,6 +254,8 @@ main { padding: 3rem 0 4rem; }
 }
 .commentary ul, .commentary ol, .intro ul { padding-left: 1.4rem; }
 .commentary li, .intro li { margin-bottom: .45em; }
+.commentary figure.drawing { margin: 1.4em auto 1.6em; }
+.commentary figure.drawing img { display: block; width: 100%; height: auto; }
 
 .results { margin: 0 0 2.6rem; }
 .result {

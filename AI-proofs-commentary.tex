@@ -1,4 +1,129 @@
 \documentclass{amsart}
+\usepackage{graphicx,tikz}
+
+% Colors and drawings for Baohua Fu's commentary
+\definecolor{figink}{HTML}{193041}
+\definecolor{fignavy}{HTML}{183C57}
+\definecolor{figblue}{HTML}{196AB5}
+\definecolor{figred}{HTML}{C23C30}
+\definecolor{figfade}{HTML}{90A7B3}
+\definecolor{figguide}{HTML}{B8CAD0}
+\definecolor{figsea}{HTML}{087B76}
+\definecolor{figochre}{HTML}{AD531A}
+\definecolor{figwhite}{HTML}{FFFFFF}
+\definecolor{figlight}{HTML}{EDF5F6}
+\definecolor{figsoft}{HTML}{D0DDE0}
+\newcommand{\drawing}[2]{\par\begingroup\centering\resizebox{#1\linewidth}{!}{#2}\par\endgroup}
+
+% Two ways to move a flag
+\newcommand{\flagone}{%
+\begin{tikzpicture}[x=1pt,y=-1pt,line cap=round,line join=round]
+\path[use as bounding box] (0,0) rectangle (450,95);
+\draw[figsoft,line width=0.75pt] (225,11) -- (225,83);
+\draw[fignavy,line width=1.6pt] (26.059,55.453) -- (195.941,28.547);
+\fill[figwhite] (69.517,48.57) circle[radius=4.65pt];
+\fill[figsea] (69.517,48.57) circle[radius=3.65pt];
+\fill[figwhite] (69.517,48.57) circle[radius=2.4pt];
+\fill[figwhite] (152.483,35.43) circle[radius=4.65pt];
+\fill[fignavy] (152.483,35.43) circle[radius=3.65pt];
+\draw[figsea,line width=1.45pt] (76.48,41.393) -- (140.048,31.325);
+\fill[figsea] (143.643,30.755) -- (137.706,34.465) -- (138.319,31.598) -- (136.851,29.062) -- cycle;
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{10.2}{11.7}\selectfont\sffamily \bfseries ] at (111,81) {\strut Slide the point};
+\draw[figfade,line width=1.4pt,dash pattern=on 3.3pt off 3.5pt] (259.658,60.188) -- (410.342,19.812);
+\draw[fignavy,line width=1.65pt] (268.724,11.867) -- (401.276,68.133);
+\draw[figsea,line width=1.32pt] (385.455,27.42) -- (385.767,28.745) -- (386.045,30.078) -- (386.287,31.418) -- (386.494,32.763) -- (386.666,34.113) -- (386.802,35.468) -- (386.903,36.825) -- (386.968,38.185) -- (386.998,39.546) -- (386.992,40.908) -- (386.951,42.268) -- (386.873,43.627) -- (386.761,44.984) -- (386.612,46.337) -- (386.429,47.686) -- (386.21,49.03) -- (385.956,50.367) -- (385.667,51.697) -- (385.344,53.02) -- (384.986,54.333) -- (384.593,55.637) -- (384.167,56.93);
+\fill[figsea] (383.214,59.48) -- (382.926,52.886) -- (384.993,54.719) -- (387.757,54.692) -- cycle;
+\draw[figsea,line width=1.32pt] (284.545,52.58) -- (284.233,51.255) -- (283.955,49.922) -- (283.713,48.582) -- (283.506,47.237) -- (283.334,45.887) -- (283.198,44.532) -- (283.097,43.175) -- (283.032,41.815) -- (283.002,40.454) -- (283.008,39.092) -- (283.049,37.732) -- (283.127,36.373) -- (283.239,35.016) -- (283.388,33.663) -- (283.571,32.314) -- (283.79,30.97) -- (284.044,29.633) -- (284.333,28.303) -- (284.656,26.98) -- (285.014,25.667) -- (285.407,24.363) -- (285.833,23.07);
+\fill[figsea] (286.786,20.52) -- (287.074,27.114) -- (285.007,25.281) -- (282.243,25.308) -- cycle;
+\fill[figwhite] (335,40) circle[radius=4.7pt];
+\fill[fignavy] (335,40) circle[radius=3.7pt];
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{10.2}{11.7}\selectfont\sffamily \bfseries ] at (335,81) {\strut Turn the line};
+\end{tikzpicture}% 
+}
+
+% A conic through two flags
+\newcommand{\flagtwo}{%
+\begin{tikzpicture}[x=1pt,y=-1pt,line cap=round,line join=round]
+\path[use as bounding box] (0,0) rectangle (450,121);
+\draw[figblue,line width=1.75pt] (26,92) -- (421,92);
+\draw[fignavy,line width=1.44pt] (355,7) -- (355,109);
+\draw[fignavy,line width=1.44pt] (31,102.277) -- (395,13.213);
+\draw[figguide,line width=0.9pt,dash pattern=on 3.3pt off 3.5pt] (129.96,103.04) -- (376.34,15.41);
+\draw[figguide,line width=0.9pt,dash pattern=on 3.3pt off 3.5pt] (297,103.04) -- (360.5,15.41);
+\draw[figsea,line width=1.65pt] (228,104.139) -- (373,11.5);
+\draw[figred,line width=1.6pt] (355,23) -- (355,84);
+\fill[figred] (352,79) -- (355,86) -- (358,79) -- cycle;
+\draw[figsea,line width=1.22pt] (144,102) -- (214.776,102);
+\fill[figsea] (218,102) -- (212.293,104.423) -- (213.226,102) -- (212.293,99.577) -- cycle;
+\fill[figwhite] (73,92) circle[radius=4.25pt];
+\fill[figink] (73,92) circle[radius=3.25pt];
+\fill[figwhite] (247,92) circle[radius=4.25pt];
+\fill[figsea] (247,92) circle[radius=3.25pt];
+\fill[figwhite] (355,92) circle[radius=4.25pt];
+\fill[figink] (355,92) circle[radius=3.25pt];
+\fill[figwhite] (355,23) circle[radius=5.35pt];
+\fill[figred] (355,23) circle[radius=4.35pt];
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{12}{13.5}\selectfont\itshape ] at (73,109) {\strut A};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=figsea,font=\fontsize{12}{13.5}\selectfont\itshape ] at (247,109) {\strut X};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{12}{13.5}\selectfont\itshape ] at (371,106) {\strut B};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=figred,font=\fontsize{12}{13.5}\selectfont\itshape ] at (332,13) {\strut R};
+\end{tikzpicture}% 
+}
+
+% The two contact lines
+\newcommand{\flagthree}{%
+\begin{tikzpicture}[x=1pt,y=-1pt,line cap=round,line join=round]
+\path[use as bounding box] (0,0) rectangle (450,98);
+\draw[figsoft,line width=0.72pt] (225,8) -- (225,90);
+\draw[figblue,line width=1.8pt] (21,42) -- (203,42);
+\fill[figwhite] (47,42) circle[radius=4.6pt];
+\fill[fignavy] (47,42) circle[radius=3.6pt];
+\fill[figwhite] (47,42) circle[radius=2.35pt];
+\fill[figwhite] (174,42) circle[radius=5pt];
+\fill[figred] (174,42) circle[radius=4pt];
+\draw[figsea,line width=1.5pt] (55,33) -- (161.36,33);
+\fill[figsea] (165,33) -- (158.556,35.735) -- (159.61,33) -- (158.556,30.265) -- cycle;
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{11.8}{13.3}\selectfont\itshape ] at (47,57) {\strut A};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=figred,font=\fontsize{11.8}{13.3}\selectfont\itshape ] at (174,57) {\strut B};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{10}{11.5}\selectfont\sffamily \bfseries ] at (111,85) {\strut Slide from A to B};
+\draw[figblue,line width=1.8pt] (250,45) -- (426,45);
+\draw[figfade,line width=1.15pt,dash pattern=on 3.3pt off 3.5pt] (332.308,52.814) -- (397.548,30.349);
+\draw[figfade,line width=1.15pt,dash pattern=on 3.3pt off 3.5pt] (336.615,60.427) -- (389.472,16.075);
+\draw[figfade,line width=1.15pt,dash pattern=on 3.3pt off 3.5pt] (343.733,66.191) -- (376.126,5.267);
+\draw[fignavy,line width=1.55pt] (355,4) -- (355,68);
+\draw[figsea,line width=1.32pt] (388.871,42.037) -- (388.634,40.023) -- (388.277,38.028) -- (387.803,36.057) -- (387.211,34.118) -- (386.506,32.218) -- (385.688,30.363) -- (384.761,28.56) -- (383.728,26.815) -- (382.594,25.136) -- (381.361,23.526) -- (380.034,21.993) -- (378.618,20.542) -- (377.119,19.178) -- (375.541,17.906) -- (373.889,16.73) -- (372.171,15.655) -- (370.392,14.683) -- (368.557,13.82) -- (366.675,13.067) -- (364.751,12.428) -- (362.793,11.905) -- (360.807,11.5);
+\fill[figsea] (356.779,11.047) -- (363.009,9.191) -- (361.753,11.606) -- (362.441,14.239) -- cycle;
+\fill[figwhite] (355,45) circle[radius=5pt];
+\fill[figred] (355,45) circle[radius=4pt];
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=figred,font=\fontsize{11.8}{13.3}\selectfont\itshape ] at (368,57) {\strut B};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,text=fignavy,font=\fontsize{10}{11.5}\selectfont\sffamily \bfseries ] at (335,85) {\strut Turn about B};
+\end{tikzpicture}% 
+}
+
+% Two flags translated by the same amount on a single sheet
+\newcommand{\flagfour}{%
+\begin{tikzpicture}[x=1pt,y=-1pt,line cap=round,line join=round]
+\path[use as bounding box] (0,0) rectangle (450,118);
+\draw[figsoft,line width=.95pt,dash pattern=on 4pt off 4pt,rounded corners=2pt] (17,5) rectangle (323,110);
+\fill[figlight,fill opacity=.48,rounded corners=2pt] (127,5) rectangle (433,110);
+\draw[figfade,line width=.85pt,rounded corners=2pt] (127,5) rectangle (433,110);
+\foreach \x/\y/\a/\b in {72/36/31/-21,253/77/21/25}{
+  \draw[figblue,line width=1.1pt] (\x-35,\y) -- (\x+147,\y);
+  \draw[figfade,line width=1.5pt,dash pattern=on 3.4pt off 3pt] (\x-\a,\y-\b) -- (\x+\a,\y+\b);
+  \draw[fignavy,line width=1.7pt] (\x+110-\a,\y-\b) -- (\x+110+\a,\y+\b);
+  \draw[figsea,line width=1.45pt] (\x+8,\y) -- (\x+98,\y);
+  \fill[figsea] (\x+101,\y) -- (\x+94,\y-3) -- (\x+95,\y) -- (\x+94,\y+3) -- cycle;
+  \fill[figwhite] (\x,\y) circle[radius=5pt];
+  \draw[figsea,line width=1.5pt,fill=figwhite] (\x,\y) circle[radius=3.4pt];
+  \fill[figwhite] (\x+110,\y) circle[radius=5pt];
+  \fill[fignavy] (\x+110,\y) circle[radius=3.55pt];
+}
+\node[inner sep=0pt,text=fignavy,font=\fontsize{10}{12}\selectfont\sffamily\bfseries] at (372,24) {One translation};
+\node[inner sep=0pt,text=fignavy,font=\fontsize{10}{12}\selectfont\sffamily\bfseries] at (81,89) {Two flags};
+\end{tikzpicture}%
+}
+
+\usepackage[colorlinks=true,urlcolor=figblue,linkcolor=black,citecolor=black]{hyperref}
 
 \begin{document}
 \title{AI-generated proofs commentary}
@@ -229,6 +354,63 @@ The paper proving the Bloch conjecture, by contrast, is surprisingly understanda
 
 
 The key part to me as a working mathematician is that all three papers are understandable and very readable to a human — even when, as for $\zeta(5)$, a great deal remains to be understood — and that they contain many new and intriguing ideas. There is real mathematical pleasure in exploring them, and each of them suggests new questions, new avenues and new work to be done. Finally, they shed light on the psychological blocks that the field had been subject to: what was missing was often less a new theory than the conviction that existing frameworks could be pushed this far.
+
+\section{Baohua Fu on Fano contact manifolds}
+{\it This concerns an OpenAI preprint of September 23, 2026, proving that every Fano contact manifold is homogeneous. This also settles the LeBrun--Salamon conjecture in Riemannian geometry.}
+\smallskip
+
+Make a dot on a sheet of paper and draw a line through it. Together they form a \emph{flag}. The dot may glide along its line; the line may pivot about its dot. Can every flag be carried to every other? Of course: turn, slide, and turn again.
+
+\drawing{.87}{\flagone}
+
+And yet there is a quiet puzzle here. A flag has three degrees of freedom, but we have allowed only two independent motions, because the dot may travel only along its own line. This small restriction is what mathematicians call a \emph{contact structure}.
+
+In the complex projective plane, each such move traces out a \emph{contact line} in the space of all flags. That space is a \emph{Fano contact manifold} (``Fano'' names a certain positivity condition). \href{https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf}{OpenAI} has now proved a conjecture that had been open for decades: \emph{every Fano contact manifold is homogeneous.}
+
+For flags, homogeneity says that a projective transformation can carry any flag to any other. But didn't I just say as much? Not quite. Before, I moved a single flag. A projective transformation acts on \emph{all} the flags at once and respects the rule as it does so.
+
+The homogeneous examples were classified long ago. The theorem also settles the LeBrun--Salamon conjecture in Riemannian geometry.
+
+There is another way to meet such manifolds. On a smooth projective variety, consider all pairs consisting of a point and a hyperplane in its tangent space. By results of \href{https://doi.org/10.1007/PL00005791}{Kebekus, Peternell, Sommese and Wi\'sniewski}, and of \href{https://doi.org/10.1007/978-3-642-56202-0_6}{Demailly}, every complex projective contact manifold of dimension at least three either arises in this way or is Fano. Our space of flags is both!
+
+The story of the proof is a long one. In 1998, \href{https://doi.org/10.1007/S000140050069}{Arnaud Beauville} proved homogeneity under two assumptions on the symmetries. \emph{But where do the symmetries come from?} \href{https://doi.org/10.1515/crll.2001.072}{Kebekus} showed that contact lines cover the manifolds still awaiting classification. We hoped to use \href{https://hkumath.hku.hk/~nmok/IMR2005-09.pdf}{Ngaiming Mok}'s theorem to recognize a manifold from the directions of the contact lines at a general point, and \href{https://doi.org/10.5802/aif.3760}{Jun-Muk Hwang} gave several criteria for identifying the known configurations.
+
+In 2000, \href{https://arxiv.org/pdf/2611.01423v2\#page=2}{Wi\'sniewski} suggested studying conics through two points. \href{https://doi.org/10.4171/DM/315}{Buczy\'nski} later tied intersecting contact lines to the symmetries of the known examples.
+
+Let us see such a conic. Take two general flags, and mark in red the point $R$ where their lines meet. Join their points $A$ and $B$ in blue. As $X$ runs along $AB$, let it carry the line~$XR$. The \emph{point} sweeps out a line, but the \emph{flag} sweeps out a~\emph{conic}.
+
+\drawing{.82}{\flagtwo}
+
+
+Now hold the flag at $B$ fixed and turn the line at $A$ until it falls onto $AB$. The red point slides down to $B$. Away from $B$, the point $X$ must carry the line $AB$; at $B$ itself, any line through it will do. Slide, then turn: the conic has split into two contact lines!
+
+\drawing{.77}{\flagthree}
+
+Notice what has happened. On the original conic, $X$ moved along $AB$, not along $XR$. Only when the conic splits do we obey the rule.
+
+Here is a way to feel the difference. Draw two flags on tracing paper at different heights, yours with its line sloping up, mine sloping down. Slide the sheet horizontally. Both flags break the rule. Yet translation is a symmetry: it takes slides to slides and turns to turns.
+
+\drawing{.81}{\flagfour}
+
+For all flags on the sheet to obey the rule, each point would have to move along \emph{every} line through it!
+
+Your point traces a horizontal blue line. Where is your red point? The successive positions of your line are parallel, so they meet at infinity, and there is your conic. My flag traces another. Our blue lines also meet at infinity, where both flags carry the line at infinity. So our two conics share a flag.
+
+Now cut the sheet in two, one flag on each half. I can slide my half twice as fast as you slide yours, and neither conic changes. The paper kept us in step! \emph{What takes the place of the paper?}
+
+This is how I picture OpenAI's proof. Smooth two suitably chosen intersecting contact lines into a conic. Vary it while fixing one point, like our flag at infinity, and then remove that point. Each conic becomes an affine line, along which we are free to translate, and the contact structure at the missing point keeps all the translations in step.
+
+Keep only the part of each motion that our rule forbids. OpenAI shows that these parts fit together across the whole manifold, and in contact geometry such a field determines an infinitesimal symmetry. The construction survives even when a conic splits, precisely because both pieces obey the rule. Letting the fixed point vary yields enough symmetries to prove homogeneity.
+
+We can now move all the flags at once.
+
+I found OpenAI's paper quite readable, though long; many of its results could simply have been cited. Writing \href{https://arxiv.org/abs/2611.01423}{my own account}, I was struck by how often the proof leans on contact lines. Yet how their directions are arranged is something we learn only \emph{after} homogeneity has been proved!
+
+Much as we admire the proof, some of us felt a faint twinge of disappointment. We had expected something formidable. After all these years, could the idea really be so simple? Perhaps I had mistaken the difficulty of our road for the difficulty of the mountain itself.
+
+\smallskip
+
+\emph{Note.} This text was prepared with the help of ChatGPT, which also suggested sliding a sheet of tracing paper to illustrate the proof.
 
 \end{document}
 

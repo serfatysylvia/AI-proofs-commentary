@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baohua Fu · The classification of Fano contact manifolds · AI-generated proofs commentary</title>
+<meta name="description" content="Baohua Fu on The classification of Fano contact manifolds. ">
+<meta property="og:title" content="Baohua Fu · The classification of Fano contact manifolds · AI-generated proofs commentary">
+<meta property="og:description" content="Baohua Fu on The classification of Fano contact manifolds. ">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#121d40">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/vendor/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.renderMathInElement) renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+});
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap-wide">
+  <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="22" height="22">AI-generated proofs commentary</a>
+  <nav aria-label="Site"><a href="index.html#commentaries">Commentaries</a><a href="AI-proofs-commentary.pdf">PDF</a><a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a></nav>
+</div></header>
+<section class="hero hero-page"><div class="wrap">
+  <p class="crumbs"><a href="index.html#commentaries">&larr; All commentaries</a></p>
+  <p class="kicker">Commentary 11 of 11</p>
+  <h1>The classification of Fano contact manifolds</h1>
+  <p class="byline">Baohua Fu</p>
+</div></section>
+<main id="main"><div class="wrap">
+  <aside class="panel note" aria-label="Editor's note">
+  <h2>Editor's note</h2>
+  <p>This concerns an OpenAI preprint of September 23, 2026, proving that every Fano contact manifold is homogeneous. This also settles the LeBrun–Salamon conjecture in Riemannian geometry.</p>
+</aside>
+  <section class="panel" aria-labelledby="src-h">
+  <h2 id="src-h">The AI-generated proof</h2>
+  <ul class="links">
+<li><span class="kind">Manuscript</span><span><a href="https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf">Contact Fano manifolds and the LeBrun–Salamon conjecture</a> <span class="ln">(OpenAI, September 23, 2026)</span></span></li>
+</ul>
+  
+</section>
+  <h2 class="section-title">Commentary</h2>
+  <article class="commentary">
+    <p>Make a dot on a sheet of paper and draw a line through it. Together they form a <em>flag</em>. The dot may glide along its line; the line may pivot about its dot. Can every flag be carried to every other? Of course: turn, slide, and turn again.</p>
+<figure class="drawing" style="max-width:87%"><img src="assets/figures/fano-1.svg" alt="Two allowed motions. Slide the point along its line or turn the line about the point."></figure>
+<p>And yet there is a quiet puzzle here. A flag has three degrees of freedom, but we have allowed only two independent motions, because the dot may travel only along its own line. This small restriction is what mathematicians call a <em>contact structure</em>.</p>
+<p>In the complex projective plane, each such move traces out a <em>contact line</em> in the space of all flags. That space is a <em>Fano contact manifold</em> (“Fano” names a certain positivity condition). <a href="https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf">OpenAI</a> has now proved a conjecture that had been open for decades: <em>every Fano contact manifold is homogeneous.</em></p>
+<p>For flags, homogeneity says that a projective transformation can carry any flag to any other. But didn’t I just say as much? Not quite. Before, I moved a single flag. A projective transformation acts on <em>all</em> the flags at once and respects the rule as it does so.</p>
+<p>The homogeneous examples were classified long ago. The theorem also settles the LeBrun–Salamon conjecture in Riemannian geometry.</p>
+<p>There is another way to meet such manifolds. On a smooth projective variety, consider all pairs consisting of a point and a hyperplane in its tangent space. By results of <a href="https://doi.org/10.1007/PL00005791">Kebekus, Peternell, Sommese and Wiśniewski</a>, and of <a href="https://doi.org/10.1007/978-3-642-56202-0_6">Demailly</a>, every complex projective contact manifold of dimension at least three either arises in this way or is Fano. Our space of flags is both!</p>
+<p>The story of the proof is a long one. In 1998, <a href="https://doi.org/10.1007/S000140050069">Arnaud Beauville</a> proved homogeneity under two assumptions on the symmetries. <em>But where do the symmetries come from?</em> <a href="https://doi.org/10.1515/crll.2001.072">Kebekus</a> showed that contact lines cover the manifolds still awaiting classification. We hoped to use <a href="https://hkumath.hku.hk/~nmok/IMR2005-09.pdf">Ngaiming Mok</a>’s theorem to recognize a manifold from the directions of the contact lines at a general point, and <a href="https://doi.org/10.5802/aif.3760">Jun-Muk Hwang</a> gave several criteria for identifying the known configurations.</p>
+<p>In 2000, <a href="https://arxiv.org/pdf/2611.01423v2#page=2">Wiśniewski</a> suggested studying conics through two points. <a href="https://doi.org/10.4171/DM/315">Buczyński</a> later tied intersecting contact lines to the symmetries of the known examples.</p>
+<p>Let us see such a conic. Take two general flags, and mark in red the point \(R\) where their lines meet. Join their points \(A\) and \(B\) in blue. As \(X\) runs along \(AB\), let it carry the line \(XR\). The <em>point</em> sweeps out a line, but the <em>flag</em> sweeps out a <em>conic</em>.</p>
+<figure class="drawing" style="max-width:82%"><img src="assets/figures/fano-2.svg" alt="A point X moves along the blue line AB and carries the line XR through the fixed red point R."></figure>
+<p>Now hold the flag at \(B\) fixed and turn the line at \(A\) until it falls onto \(AB\). The red point slides down to \(B\). Away from \(B\), the point \(X\) must carry the line \(AB\); at \(B\) itself, any line through it will do. Slide, then turn: the conic has split into two contact lines!</p>
+<figure class="drawing" style="max-width:77%"><img src="assets/figures/fano-3.svg" alt="The limiting flags form two contact lines. Slide from A to B on the blue line, then turn the line about B."></figure>
+<p>Notice what has happened. On the original conic, \(X\) moved along \(AB\), not along \(XR\). Only when the conic splits do we obey the rule.</p>
+<p>Here is a way to feel the difference. Draw two flags on tracing paper at different heights, yours with its line sloping up, mine sloping down. Slide the sheet horizontally. Both flags break the rule. Yet translation is a symmetry: it takes slides to slides and turns to turns.</p>
+<figure class="drawing" style="max-width:81%"><img src="assets/figures/fano-4.svg" alt="Two flags on one sheet of tracing paper move to the right by the same amount. The dashed lines show their initial positions."></figure>
+<p>For all flags on the sheet to obey the rule, each point would have to move along <em>every</em> line through it!</p>
+<p>Your point traces a horizontal blue line. Where is your red point? The successive positions of your line are parallel, so they meet at infinity, and there is your conic. My flag traces another. Our blue lines also meet at infinity, where both flags carry the line at infinity. So our two conics share a flag.</p>
+<p>Now cut the sheet in two, one flag on each half. I can slide my half twice as fast as you slide yours, and neither conic changes. The paper kept us in step! <em>What takes the place of the paper?</em></p>
+<p>This is how I picture OpenAI’s proof. Smooth two suitably chosen intersecting contact lines into a conic. Vary it while fixing one point, like our flag at infinity, and then remove that point. Each conic becomes an affine line, along which we are free to translate, and the contact structure at the missing point keeps all the translations in step.</p>
+<p>Keep only the part of each motion that our rule forbids. OpenAI shows that these parts fit together across the whole manifold, and in contact geometry such a field determines an infinitesimal symmetry. The construction survives even when a conic splits, precisely because both pieces obey the rule. Letting the fixed point vary yields enough symmetries to prove homogeneity.</p>
+<p>We can now move all the flags at once.</p>
+<p>I found OpenAI’s paper quite readable, though long; many of its results could simply have been cited. Writing <a href="https://arxiv.org/abs/2611.01423">my own account</a>, I was struck by how often the proof leans on contact lines. Yet how their directions are arranged is something we learn only <em>after</em> homogeneity has been proved!</p>
+<p>Much as we admire the proof, some of us felt a faint twinge of disappointment. We had expected something formidable. After all these years, could the idea really be so simple? Perhaps I had mistaken the difficulty of our road for the difficulty of the mountain itself.</p>
+<p><em>Note.</em> This text was prepared with the help of ChatGPT, which also suggested sliding a sheet of tracing paper to illustrate the proof.</p>
+  </article>
+  
+  
+  <section class="panel" aria-labelledby="rel-h">
+  <h2 id="rel-h">Related reading</h2>
+  <ul class="links">
+<li><span><a href="https://arxiv.org/abs/2611.01423">B. Fu, an account of the proof (arXiv:2611.01423)</a></span></li>
+</ul>
+</section>
+  <nav class="pager" aria-label="Commentaries"><a class="prev" href="charles-irrationality-bloch.html"><span class="dir">&larr; Previous</span><span class="t">Irrationality and Bloch’s conjecture</span><span class="w">François Charles</span></a></nav>
+</div></main>
+<footer><div class="wrap-wide">
+  <p>Commentaries collected by <a href="https://courant.nyu.edu/~serfaty/">Sylvia Serfaty</a> and reproduced with the permission of their authors.</p>
+  <p>The commentaries are also available as a <a href="AI-proofs-commentary.pdf">PDF</a>.</p>
+  <p>The short statements of results on each page were written for this site with AI assistance, from the manuscripts; they are not part of the commentaries.</p>
+  <p>Last updated 17 December 2026</p>
+</div></footer>
+</body>
+</html>

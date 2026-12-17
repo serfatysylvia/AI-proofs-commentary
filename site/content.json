@@ -646,6 +646,51 @@
      "url": "https://arxiv.org/abs/2408.15403"
     }
    ]
+  },
+  {
+   "match": "Baohua Fu",
+   "slug": "fu-fano-contact",
+   "author": "Baohua Fu",
+   "title": "The classification of Fano contact manifolds",
+   "tags": [
+    "OpenAI",
+    "Algebraic geometry"
+   ],
+   "results": [],
+   "card_text": "Every Fano contact manifold is homogeneous; this settles the LeBrun–Salamon conjecture.",
+   "sources_heading": "The AI-generated proof",
+   "ai_proof_links": [
+    {
+     "label": "Contact Fano manifolds and the LeBrun–Salamon conjecture",
+     "url": "https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf",
+     "kind": "Manuscript",
+     "note": "OpenAI, September 23, 2026"
+    }
+   ],
+   "related_links": [
+    {
+     "label": "B. Fu, an account of the proof (arXiv:2611.01423)",
+     "url": "https://arxiv.org/abs/2611.01423"
+    }
+   ],
+   "figures": {
+    "flagone": {
+     "src": "figures/fano-1.svg",
+     "alt": "Two allowed motions. Slide the point along its line or turn the line about the point."
+    },
+    "flagtwo": {
+     "src": "figures/fano-2.svg",
+     "alt": "A point X moves along the blue line AB and carries the line XR through the fixed red point R."
+    },
+    "flagthree": {
+     "src": "figures/fano-3.svg",
+     "alt": "The limiting flags form two contact lines. Slide from A to B on the blue line, then turn the line about B."
+    },
+    "flagfour": {
+     "src": "figures/fano-4.svg",
+     "alt": "Two flags on one sheet of tracing paper move to the right by the same amount. The dashed lines show their initial positions."
+    }
+   }
   }
  ],
  "results": {

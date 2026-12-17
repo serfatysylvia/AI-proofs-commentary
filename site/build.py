@@ -31,6 +31,7 @@ ASSETS = ROOT / "site" / "assets"
 OUT = ROOT / "docs"
 
 WARNINGS = []
+FIGURES = {}  # LaTeX macro name -> {"src": ..., "alt": ...}, from the "figures" of content.json entries
 PDF = None  # file name of the PDF version in docs/, if it could be built
 
 
@@ -172,6 +173,7 @@ def inline(s):
     links = []
 
     def keep_link(url, text):
+        url = re.sub(r"\\([#%_&$])", r"\1", url)
         links.append((url, text))
         return "\x01%d\x01" % (len(links) - 1)
     s = re.sub(r"\\href\{([^}]*)\}\{([^}]*)\}", lambda m: keep_link(m.group(1), m.group(2)), s)
@@ -211,11 +213,29 @@ def paragraphs(s, split_lines=False):
     return ["<p>%s</p>" % inline(p) for p in re.split(r"\n\s*\n", s) if p.strip()]
 
 
+def tex_figure(width, macro):
+    """\\drawing{<fraction of the line width>}{\\<macro>} -> <figure>, using the SVG listed in content.json."""
+    fig = FIGURES.get(macro)
+    if fig is None:
+        warn("no figure in content.json for \\drawing{...}{\\%s}" % macro)
+        return ""
+    try:
+        pct = "%g%%" % round(100 * float(width), 1)
+    except ValueError:
+        pct = "100%"
+    return '<figure class="drawing" style="max-width:%s"><img src="assets/%s" alt="%s"></figure>' % (
+        pct, esc(fig["src"]), esc(fig.get("alt", "")))
+
+
 def tex_blocks(s, split_lines=False):
     out, pos = [], 0
-    for m in re.finditer(r"\\begin\{(itemize|enumerate)\}(.*?)\\end\{\1\}", s, re.S):
+    pattern = r"\\begin\{(itemize|enumerate)\}(.*?)\\end\{\1\}|\\drawing\{([^}]*)\}\{\\([A-Za-z]+)\}"
+    for m in re.finditer(pattern, s, re.S):
         out += paragraphs(s[pos:m.start()], split_lines)
-        out.append(tex_list(m.group(1), m.group(2)))
+        if m.group(1):
+            out.append(tex_list(m.group(1), m.group(2)))
+        else:
+            out.append(tex_figure(m.group(3), m.group(4)))
         pos = m.end()
     out += paragraphs(s[pos:], split_lines)
     return "\n".join(out)
@@ -474,9 +494,10 @@ def render_page(doc, content, pages, k, updated):
 
     note = ""
     if p.get("note"):
+        note_html = "".join("<p>%s</p>" % inline(x) for x in re.split(r"\n\s*\n", p["note"]) if x.strip())
         note = f"""<aside class="panel note" aria-label="Editor's note">
   <h2>Editor's note</h2>
-  {"".join("<p>%s</p>" % inline(x) for x in re.split(r"\n\s*\n", p["note"]) if x.strip())}
+  {note_html}
 </aside>"""
 
     sources = ""
@@ -599,6 +620,8 @@ def main():
     cdn = "--cdn" in args
     content = json.loads(CONTENT.read_text(encoding="utf-8"))
     doc = read_tex()
+    for e in content["commentaries"]:
+        FIGURES.update(e.get("figures", {}))
     pages = match_entries(doc, content)
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -609,6 +632,8 @@ def main():
         css = (ASSETS / "style.css").read_text(encoding="utf-8")
         css = re.sub(r"@font-face \{.*?\}\n", "", css, flags=re.S)
         (OUT / "assets" / "style.css").write_text(css, encoding="utf-8")
+        if (ASSETS / "figures").exists():
+            shutil.copytree(ASSETS / "figures", OUT / "assets" / "figures")
     else:
         shutil.copytree(ASSETS, OUT / "assets")
     (OUT / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")

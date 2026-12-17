@@ -658,19 +658,20 @@
    ],
    "results": [],
    "card_text": "Every Fano contact manifold is homogeneous; this settles the LeBrun–Salamon conjecture.",
-   "sources_heading": "The AI-generated proof",
+   "affiliation": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+   "sources_heading": "The proof",
    "ai_proof_links": [
     {
      "label": "Contact Fano manifolds and the LeBrun–Salamon conjecture",
      "url": "https://github.com/openai/math/blob/main/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf",
      "kind": "Manuscript",
      "note": "OpenAI catalogue family 062"
-    }
-   ],
-   "related_links": [
+    },
     {
-     "label": "B. Fu, an account of the proof (arXiv:2611.01423)",
-     "url": "https://arxiv.org/abs/2611.01423"
+     "label": "B. Fu, The classification of Fano contact manifolds revisited (arXiv:2611.01423)",
+     "url": "https://arxiv.org/abs/2611.01423",
+     "kind": "Human write-up",
+     "note": "16 pages"
     }
    ],
    "figures": {
